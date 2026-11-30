@@ -24,6 +24,18 @@ knitr::include_graphics(here::here("figures", "eider-ducks-m-f.jpg"))
 
 An iconic study by Milne and Robertson [-@milne1965] used protein electrophoresis to show that a population of Eider ducks (Somateria mollissima) around the Ythan estuary of north-east Scotland has two codominant alleles of a gene that codes for egg-white protein. One variant of the protein migrates quickly through the gel used in the electrophoresis and one migrates slowly. In the following, we use F to denote the allele that codes for the fast protein and S for the one that codes for the slow.
 
+:::{.callout-note title = "Eider duck albumen polymorphism"}
+Studies on Scottish eider ducks (Somateria mollissima) in the Forvie colony have identified polymorphism in egg albumen proteins, specifically involving two main alleles referred to as F (fast) and S (slow). 
+
+**Key details about the alleles and associated research**:
+* Alleles: The two primary alleles discovered through starch gel electrophoresis are designated F (fast) and S (slow), referring to their migration speed during the process.
+* Genotypes: The polymorphism results in three phenotypes (genotypes): FF, FS, and SS.
+* Population study: The Forvie colony in Scotland was used as a study site, and researchers compared the allele frequencies with eider duck populations from other areas, such as Vlieland (Netherlands). The Vlieland population showed a high frequency of the b-allele (equivalent to one of the above, likely S), suggesting limited genetic mixing between the different eider populations.
+* Behavioral Link: The research also investigated the potential link between these protein patterns and behavioural aspects, such as habitat preference for nesting sites, though no direct relationship was established in the Vlieland population study.
+* Protein Identity: The studies using electrophoresis identified the presence of polymorphic loci in egg white proteins, but did not necessarily identify the specific molecular name (e.g., ovalbumin, ovomucoid) of the protein responsible for this specific F/S polymorphism. 
+
+:::
+
 By studying the frequencies of these alleles and comparing the results with the expectations under Hardy-Weinberg (HW) equilibrium, they could establish whether this population of Eiders met the assumptions of HW - large population, random mating, no mutation, no natural selection, no gene flow in or out of the population.
 
 
