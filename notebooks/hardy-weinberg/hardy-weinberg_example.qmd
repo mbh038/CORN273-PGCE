@@ -158,7 +158,7 @@ Three residuals with two constraints leaves one free residual, hence 1 df.
 
 ```{r, echo = FALSE}
 #| label: fig-chi-square-pdf
-#| fig-cap: "A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of $\\chi^2$ is the probability of $\\chi^2$ being in that range. The area shaded blue is the area under the curve to the right of the $\\chi^2$ value of 0.25. This is the probability of getting a $\\chi^2$ value of 0.25 or greater, and thus is the probability of getting genotype counts as different, or more different, from the Hardy-Weinberg predictions as the ones we got"
+#| fig-cap: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of $\\chi^2$ is the probability of $\\chi^2$ being in that range. The area shaded blue is the area under the curve to the right of the $\\chi^2$ value of 0.25. This is the probability of getting a $\\chi^2$ value of 0.25 or greater, and thus is the probability of getting genotype counts as different, or more different, from the Hardy-Weinberg predictions as the ones we got
 
 ggplot() +
   scale_x_continuous(limits=c(0,8), breaks = seq(0,8,1)) +
