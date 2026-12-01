@@ -30,21 +30,21 @@ An iconic study by Milne and Robertson [-@milne1965] used starch-gel electrophor
 
 * Alleles: The two primary alleles discovered through starch-gel electrophoresis are designated F (fast) and S (slow), referring to their migration speed during the process. (The researchers referred to the alleles as a and b.)
 * Genotypes: The polymorphism results in three phenotypes (genotypes): FF, FS, and SS. The genes are co-dominant so that the phenotype FS is phenotypically distinguishable from the genotype SS.
-* Population study: The Forvie colony in Scotland was used as a study site. It comprised two sub-populations. One, the so-called sedentary ducks that nested on the esturay side of the site and did not migrate annually, and two, the ducks that did migrate and nested on the seaward side of the site. Researchers compared the allele frequencies between these two groups and with eider duck populations from other areas, such as Vlieland (Netherlands). The Vlieland population showed a high frequency of the S-allele, suggesting limited genetic mixing between the different eider populations.
+* Population study: The Forvie colony in Scotland was used as a study site. It comprised two sub-populations. One, the so-called sedentary ducks that nested on the esturay side of the site and did not migrate annually, and two, the ducks that did migrate and nested on the seaward side of the site. Researchers compared the allele frequencies between these two groups and with eider duck populations from other areas, such as Vlieland (Netherlands). 
 * Behavioral Link: The research also investigated the potential link between these protein patterns and behavioural aspects, such as habitat preference for nesting sites, though no direct relationship was established in the Vlieland population study.
 
 :::
 
 ## Questions
 
-Seveal questions about the birds can be answered by aan analysis of the frequencies of the alleles F and S, around whether individual group of the Eider ducks are reproductively isolate from the other groups.
+Seveal questions about the birds can be answered by an analysis of the frequencies of the alleles F and S, around whether individual group of the Eider ducks are reproductively isolated from the other groups.
 
 In particular:
 
 1. Do the sedentary and migratory ducks at Forvie interbreed?
-2. Do the migratoryducks at Forvie interbreed with ducks at the other sites included in the stusy, in Scotland, the Orkneys and in the Netherlands?
+2. Do the migratory ducks at Forvie interbreed with ducks at the other sites included in the study, in Scotland, the Orkneys and in the Netherlands?
 
-In this exercise, we will see how the researchers addressed question 1 by analysing allele frequencies for  the migrant ducks at Forvie. 
+In this exercise, we will see how the researchers addressed question 1 by analysing allele frequencies of F and S for the migrant ducks at Forvie. 
 
 By studying the frequencies of the alleles F and S and comparing the results with the expectations under Hardy-Weinberg (HW) equilibrium, they could hope to establish whether this population of Eiders met the assumptions of HW - large population, random mating, no mutation, no natural selection and no gene flow in or out of the population. They already knew that the population was large, and most likely randomly mating within itself, and knew too that in the short term natural selection and mutation would have a minimal impact, so this analysis really addressed the question - was there evidence for gene flow in or out of this population. If no then the migratory ducks could be said to be reproductively isolated, not only from ducks at other sites that they might meet through migration, but also from the sedentary ducks on theo ther side of their own site.
 
@@ -205,7 +205,7 @@ ggplot() +
 
 ## Conclusion
 
-The Chi-square goodness of fit test gives a p-value of 0.469. This is much greater than 0.05, so we do not reject the null hypothesis, which is that the migratory Eider duck population at Forvie is in Hardy-Weinberg equilibrium. We would normally expect this for any large outbreeding population but this result tells us that the migratory duscks at Fovie are not interbreeding with the sendentary ducks at the same site, or with Eider ducks at any other colony. If mutation or natural selection are occurring (they must be, at some pace or other) then their effects must be small.
+The Chi-square goodness of fit test gives a p-value of 0.469. This is much greater than 0.05, so we do not reject the null hypothesis, which is that the migratory Eider duck population at Forvie is in Hardy-Weinberg equilibrium. We would normally expect this for any large outbreeding population but this result tells us that the migratory duscks at Forvie are not interbreeding with the sedentary ducks at the same site, or with Eider ducks at any other colony. If mutation or natural selection are occurring (they must be, at some pace or other) then their effects must be small.
 
 
 
