@@ -64,7 +64,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../notebooks/hardy-weinberg/hardy-weinberg_example.html" rel="next">
+<link href="../../notebooks/heterozygosity.html" rel="next">
 <link href="../../notebooks/darwins-lizards/darwins-lizards.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -195,44 +195,32 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../notebooks/hardy-weinberg/hardy-weinberg_example.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example one: hedgehog spines</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example two: Eider ducks</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../../notebooks/heterozygosity.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/genetic-drift.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/metapopulations.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/PVA/PVA.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/PVA/PVA_grizzly.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
   </div>
 </li>
     </ul>
@@ -245,30 +233,50 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#violation-of-hw-assumptions" id="toc-violation-of-hw-assumptions" class="nav-link active" data-scroll-target="#violation-of-hw-assumptions"><span class="header-section-number">4.1</span> Violation of HW assumptions</a></li>
-  <li><a href="#evolution-is-the-norm" id="toc-evolution-is-the-norm" class="nav-link" data-scroll-target="#evolution-is-the-norm"><span class="header-section-number">4.2</span> Evolution is the Norm</a></li>
-  <li><a href="#hardy-weinberg-equilibrium" id="toc-hardy-weinberg-equilibrium" class="nav-link" data-scroll-target="#hardy-weinberg-equilibrium"><span class="header-section-number">4.3</span> Hardy-Weinberg Equilibrium</a></li>
-  <li><a href="#beetle-example" id="toc-beetle-example" class="nav-link" data-scroll-target="#beetle-example"><span class="header-section-number">4.4</span> Beetle example</a></li>
-  <li><a href="#allele-frequencies" id="toc-allele-frequencies" class="nav-link" data-scroll-target="#allele-frequencies"><span class="header-section-number">4.5</span> Allele Frequencies</a></li>
-  <li><a href="#hardy-weinberg-equation" id="toc-hardy-weinberg-equation" class="nav-link" data-scroll-target="#hardy-weinberg-equation"><span class="header-section-number">4.6</span> Hardy Weinberg Equation</a></li>
-  <li><a href="#the-next-generation" id="toc-the-next-generation" class="nav-link" data-scroll-target="#the-next-generation"><span class="header-section-number">4.7</span> The next generation?</a></li>
-  <li><a href="#assumptions-made" id="toc-assumptions-made" class="nav-link" data-scroll-target="#assumptions-made"><span class="header-section-number">4.8</span> Assumptions made</a></li>
-  <li><a href="#the-next-generation-1" id="toc-the-next-generation-1" class="nav-link" data-scroll-target="#the-next-generation-1"><span class="header-section-number">4.9</span> The next generation</a></li>
-  <li><a href="#in-summary" id="toc-in-summary" class="nav-link" data-scroll-target="#in-summary"><span class="header-section-number">4.10</span> In summary</a></li>
-  <li><a href="#a-population-in-hardy-weinberg-equilibrium-is-not-evolving" id="toc-a-population-in-hardy-weinberg-equilibrium-is-not-evolving" class="nav-link" data-scroll-target="#a-population-in-hardy-weinberg-equilibrium-is-not-evolving"><span class="header-section-number">4.11</span> A population in Hardy-Weinberg equilibrium is not evolving</a></li>
-  <li><a href="#is-hardy-weinburg-equilibrium-realistic" id="toc-is-hardy-weinburg-equilibrium-realistic" class="nav-link" data-scroll-target="#is-hardy-weinburg-equilibrium-realistic"><span class="header-section-number">4.12</span> Is Hardy-Weinburg equilibrium realistic?</a></li>
-  <li><a href="#hardy-weinberg-assumptions" id="toc-hardy-weinberg-assumptions" class="nav-link" data-scroll-target="#hardy-weinberg-assumptions"><span class="header-section-number">4.13</span> Hardy-Weinberg assumptions</a></li>
-  <li><a href="#what-if-the-assumptions-are-not-met" id="toc-what-if-the-assumptions-are-not-met" class="nav-link" data-scroll-target="#what-if-the-assumptions-are-not-met"><span class="header-section-number">4.14</span> What if the assumptions are not met?</a></li>
-  <li><a href="#would-all-genes-satisfy-h-w" id="toc-would-all-genes-satisfy-h-w" class="nav-link" data-scroll-target="#would-all-genes-satisfy-h-w"><span class="header-section-number">4.15</span> Would all genes satisfy H-W?</a></li>
-  <li><a href="#mechanisms-of-evolution-mutation" id="toc-mechanisms-of-evolution-mutation" class="nav-link" data-scroll-target="#mechanisms-of-evolution-mutation"><span class="header-section-number">4.16</span> Mechanisms of evolution : Mutation</a></li>
-  <li><a href="#non-random-mating." id="toc-non-random-mating." class="nav-link" data-scroll-target="#non-random-mating."><span class="header-section-number">4.17</span> Non-random mating.</a></li>
-  <li><a href="#gene-flow." id="toc-gene-flow." class="nav-link" data-scroll-target="#gene-flow."><span class="header-section-number">4.18</span> Gene flow.</a></li>
-  <li><a href="#non-infinite-population-size-genetic-drift." id="toc-non-infinite-population-size-genetic-drift." class="nav-link" data-scroll-target="#non-infinite-population-size-genetic-drift."><span class="header-section-number">4.19</span> Non-infinite population size (genetic drift).</a></li>
-  <li><a href="#natural-selection." id="toc-natural-selection." class="nav-link" data-scroll-target="#natural-selection."><span class="header-section-number">4.20</span> Natural selection.</a></li>
-  <li><a href="#example-calculations" id="toc-example-calculations" class="nav-link" data-scroll-target="#example-calculations"><span class="header-section-number">4.21</span> Example calculations</a>
+  <li><a href="#the-assummptions-of-hardy-weinberg-equilibrium" id="toc-the-assummptions-of-hardy-weinberg-equilibrium" class="nav-link active" data-scroll-target="#the-assummptions-of-hardy-weinberg-equilibrium"><span class="header-section-number">4.1</span> The assummptions of Hardy-Weinberg Equilibrium</a>
   <ul class="collapse">
-  <li><a href="#calculate-allele-frequencies-from-phenotype-frequencies" id="toc-calculate-allele-frequencies-from-phenotype-frequencies" class="nav-link" data-scroll-target="#calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.21.1</span> Calculate allele frequencies from phenotype frequencies</a></li>
+  <li><a href="#violation-of-hw-assumptions" id="toc-violation-of-hw-assumptions" class="nav-link" data-scroll-target="#violation-of-hw-assumptions"><span class="header-section-number">4.1.1</span> Violation of HW assumptions</a></li>
+  <li><a href="#evolution-is-the-norm" id="toc-evolution-is-the-norm" class="nav-link" data-scroll-target="#evolution-is-the-norm"><span class="header-section-number">4.1.2</span> Evolution is the Norm</a></li>
+  <li><a href="#hardy-weinberg-equilibrium" id="toc-hardy-weinberg-equilibrium" class="nav-link" data-scroll-target="#hardy-weinberg-equilibrium"><span class="header-section-number">4.1.3</span> Hardy-Weinberg Equilibrium</a></li>
+  <li><a href="#beetle-example" id="toc-beetle-example" class="nav-link" data-scroll-target="#beetle-example"><span class="header-section-number">4.1.4</span> Beetle example</a></li>
+  <li><a href="#allele-frequencies" id="toc-allele-frequencies" class="nav-link" data-scroll-target="#allele-frequencies"><span class="header-section-number">4.1.5</span> Allele Frequencies</a></li>
+  <li><a href="#hardy-weinberg-equation" id="toc-hardy-weinberg-equation" class="nav-link" data-scroll-target="#hardy-weinberg-equation"><span class="header-section-number">4.1.6</span> Hardy Weinberg Equation</a></li>
+  <li><a href="#the-next-generation" id="toc-the-next-generation" class="nav-link" data-scroll-target="#the-next-generation"><span class="header-section-number">4.1.7</span> The next generation?</a></li>
+  <li><a href="#assumptions-made" id="toc-assumptions-made" class="nav-link" data-scroll-target="#assumptions-made"><span class="header-section-number">4.1.8</span> Assumptions made</a></li>
+  <li><a href="#the-next-generation-1" id="toc-the-next-generation-1" class="nav-link" data-scroll-target="#the-next-generation-1"><span class="header-section-number">4.1.9</span> The next generation</a></li>
+  <li><a href="#a-population-in-hardy-weinberg-equilibrium-is-not-evolving" id="toc-a-population-in-hardy-weinberg-equilibrium-is-not-evolving" class="nav-link" data-scroll-target="#a-population-in-hardy-weinberg-equilibrium-is-not-evolving"><span class="header-section-number">4.1.10</span> A population in Hardy-Weinberg equilibrium is not evolving</a></li>
+  <li><a href="#is-hardy-weinburg-equilibrium-realistic" id="toc-is-hardy-weinburg-equilibrium-realistic" class="nav-link" data-scroll-target="#is-hardy-weinburg-equilibrium-realistic"><span class="header-section-number">4.1.11</span> Is Hardy-Weinburg equilibrium realistic?</a></li>
+  <li><a href="#hardy-weinberg-assumptions" id="toc-hardy-weinberg-assumptions" class="nav-link" data-scroll-target="#hardy-weinberg-assumptions"><span class="header-section-number">4.1.12</span> Hardy-Weinberg assumptions</a></li>
+  <li><a href="#what-if-the-assumptions-are-not-met" id="toc-what-if-the-assumptions-are-not-met" class="nav-link" data-scroll-target="#what-if-the-assumptions-are-not-met"><span class="header-section-number">4.1.13</span> What if the assumptions are not met?</a></li>
   </ul></li>
+  <li><a href="#would-all-genes-satisfy-h-w" id="toc-would-all-genes-satisfy-h-w" class="nav-link" data-scroll-target="#would-all-genes-satisfy-h-w"><span class="header-section-number">4.2</span> Would all genes satisfy H-W?</a>
+  <ul class="collapse">
+  <li><a href="#mechanisms-of-evolution-mutation" id="toc-mechanisms-of-evolution-mutation" class="nav-link" data-scroll-target="#mechanisms-of-evolution-mutation"><span class="header-section-number">4.2.1</span> Mechanisms of evolution : Mutation</a></li>
+  <li><a href="#non-random-mating." id="toc-non-random-mating." class="nav-link" data-scroll-target="#non-random-mating."><span class="header-section-number">4.2.2</span> Non-random mating.</a></li>
+  <li><a href="#gene-flow." id="toc-gene-flow." class="nav-link" data-scroll-target="#gene-flow."><span class="header-section-number">4.2.3</span> Gene flow.</a></li>
+  <li><a href="#non-infinite-population-size-genetic-drift." id="toc-non-infinite-population-size-genetic-drift." class="nav-link" data-scroll-target="#non-infinite-population-size-genetic-drift."><span class="header-section-number">4.2.4</span> Non-infinite population size (genetic drift).</a></li>
+  <li><a href="#natural-selection." id="toc-natural-selection." class="nav-link" data-scroll-target="#natural-selection."><span class="header-section-number">4.2.5</span> Natural selection.</a></li>
+  <li><a href="#example-calculations" id="toc-example-calculations" class="nav-link" data-scroll-target="#example-calculations"><span class="header-section-number">4.2.6</span> Example calculations</a></li>
+  <li><a href="#calculate-allele-frequencies-from-phenotype-frequencies" id="toc-calculate-allele-frequencies-from-phenotype-frequencies" class="nav-link" data-scroll-target="#calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.2.7</span> Calculate allele frequencies from phenotype frequencies</a></li>
+  </ul></li>
+  <li><a href="#hardy-weinberg-example-one-hedgehog-spines" id="toc-hardy-weinberg-example-one-hedgehog-spines" class="nav-link" data-scroll-target="#hardy-weinberg-example-one-hedgehog-spines"><span class="header-section-number">4.3</span> Hardy-Weinberg example one: hedgehog spines</a>
+  <ul class="collapse">
+  <li><a href="#allele-frequencies-p-and-q" id="toc-allele-frequencies-p-and-q" class="nav-link" data-scroll-target="#allele-frequencies-p-and-q"><span class="header-section-number">4.3.1</span> Allele frequencies <em>p</em> and <em>q</em></a></li>
+  <li><a href="#hardy-weinberg-expected-values-for-the-genotype-counts" id="toc-hardy-weinberg-expected-values-for-the-genotype-counts" class="nav-link" data-scroll-target="#hardy-weinberg-expected-values-for-the-genotype-counts"><span class="header-section-number">4.3.2</span> Hardy-Weinberg expected values for the genotype counts</a></li>
+  <li><a href="#compare-observed-with-expected-numbers" id="toc-compare-observed-with-expected-numbers" class="nav-link" data-scroll-target="#compare-observed-with-expected-numbers"><span class="header-section-number">4.3.3</span> Compare observed with expected numbers</a></li>
+  <li><a href="#chi-square-goodness-of-fit-test" id="toc-chi-square-goodness-of-fit-test" class="nav-link" data-scroll-target="#chi-square-goodness-of-fit-test"><span class="header-section-number">4.3.4</span> Chi-Square Goodness of Fit Test</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">4.3.5</span> Conclusion</a></li>
+  <li><a href="#doing-the-chi-square-analysis-using-r---optional" id="toc-doing-the-chi-square-analysis-using-r---optional" class="nav-link" data-scroll-target="#doing-the-chi-square-analysis-using-r---optional"><span class="header-section-number">4.3.6</span> Doing the chi-square analysis using R - optional</a></li>
+  </ul></li>
+  <li><a href="#hardy-weinberg-example-two-eider-ducks" id="toc-hardy-weinberg-example-two-eider-ducks" class="nav-link" data-scroll-target="#hardy-weinberg-example-two-eider-ducks"><span class="header-section-number">4.4</span> Hardy-Weinberg example two: Eider ducks</a>
+  <ul class="collapse">
+  <li><a href="#questions" id="toc-questions" class="nav-link" data-scroll-target="#questions"><span class="header-section-number">4.4.1</span> Questions</a></li>
+  <li><a href="#calculation-of-frequencies-of-f-and-s-alleles." id="toc-calculation-of-frequencies-of-f-and-s-alleles." class="nav-link" data-scroll-target="#calculation-of-frequencies-of-f-and-s-alleles."><span class="header-section-number">4.4.2</span> Calculation of frequencies of F and S alleles.</a></li>
+  <li><a href="#calculate-expected-number-of-each-genotype-under-h-w" id="toc-calculate-expected-number-of-each-genotype-under-h-w" class="nav-link" data-scroll-target="#calculate-expected-number-of-each-genotype-under-h-w"><span class="header-section-number">4.4.3</span> Calculate expected number of each genotype under H-W</a></li>
+  <li><a href="#compare-observed-and-expected-numbers" id="toc-compare-observed-and-expected-numbers" class="nav-link" data-scroll-target="#compare-observed-and-expected-numbers"><span class="header-section-number">4.4.4</span> Compare observed and expected numbers</a></li>
+  <li><a href="#conclusion-1" id="toc-conclusion-1" class="nav-link" data-scroll-target="#conclusion-1"><span class="header-section-number">4.4.5</span> Conclusion</a></li>
+  </ul></li>
+  <li><a href="#is-christmas-under-threat" id="toc-is-christmas-under-threat" class="nav-link" data-scroll-target="#is-christmas-under-threat"><span class="header-section-number">4.5</span> Is Christmas under threat?</a></li>
   </ul>
 </nav>
     </div>
@@ -294,6 +302,8 @@ window.Quarto = {
 </header>
 
 
+<section id="the-assummptions-of-hardy-weinberg-equilibrium" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="the-assummptions-of-hardy-weinberg-equilibrium"><span class="header-section-number">4.1</span> The assummptions of Hardy-Weinberg Equilibrium</h2>
 <ul>
 <li><p>When a population is in Hardy-Weinberg equilibrium for a gene, it is not evolving for that gene, and allele frequencies for that gene will stay the same across generations.</p></li>
 <li><p>For a population to actually be in Hardy-Weinberg equilibrium, five things must be at least approximately true at once:</p>
@@ -306,8 +316,8 @@ window.Quarto = {
 </ul></li>
 </ul>
 <p>These are often referred to as the Hardy-Weinberg assumptions.</p>
-<section id="violation-of-hw-assumptions" class="level2" data-number="4.1">
-<h2 data-number="4.1" class="anchored" data-anchor-id="violation-of-hw-assumptions"><span class="header-section-number">4.1</span> Violation of HW assumptions</h2>
+<section id="violation-of-hw-assumptions" class="level3" data-number="4.1.1">
+<h3 data-number="4.1.1" class="anchored" data-anchor-id="violation-of-hw-assumptions"><span class="header-section-number">4.1.1</span> Violation of HW assumptions</h3>
 <ul>
 <li><p>If the assumptions are not met for a gene, the population may evolve for that gene (the gene’s allele frequencies may change).</p></li>
 <li><p>Reasons for evolution correspond to violations of different Hardy-Weinberg assumptions. They are:</p>
@@ -320,8 +330,8 @@ window.Quarto = {
 </ul></li>
 </ul>
 </section>
-<section id="evolution-is-the-norm" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="evolution-is-the-norm"><span class="header-section-number">4.2</span> Evolution is the Norm</h2>
+<section id="evolution-is-the-norm" class="level3" data-number="4.1.2">
+<h3 data-number="4.1.2" class="anchored" data-anchor-id="evolution-is-the-norm"><span class="header-section-number">4.1.2</span> Evolution is the Norm</h3>
 <ul>
 <li>In nature, populations are usually evolving.</li>
 <li>All of these populations are likely to be evolving for at least some of their genes.</li>
@@ -329,8 +339,8 @@ window.Quarto = {
 <li>Sometimes, this type of change is due to natural selection. Other times, it comes from migration of new organisms into the population, or from random events—the evolutionary “luck of the draw.”</li>
 </ul>
 </section>
-<section id="hardy-weinberg-equilibrium" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="hardy-weinberg-equilibrium"><span class="header-section-number">4.3</span> Hardy-Weinberg Equilibrium</h2>
+<section id="hardy-weinberg-equilibrium" class="level3" data-number="4.1.3">
+<h3 data-number="4.1.3" class="anchored" data-anchor-id="hardy-weinberg-equilibrium"><span class="header-section-number">4.1.3</span> Hardy-Weinberg Equilibrium</h3>
 <p>What does it look like when a population is not evolving?</p>
 <ul>
 <li>If a population is in a state called <strong>Hardy-Weinberg equilibrium</strong>, the frequencies of alleles, or gene versions, and genotypes, or sets of alleles, in that population will stay the same over generations</li>
@@ -338,8 +348,8 @@ window.Quarto = {
 <li>Evolution is a change in allele frequencies in a population over time - so a population in Hardy-Weinberg equilibrium is not evolving.</li>
 </ul>
 </section>
-<section id="beetle-example" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="beetle-example"><span class="header-section-number">4.4</span> Beetle example</h2>
+<section id="beetle-example" class="level3" data-number="4.1.4">
+<h3 data-number="4.1.4" class="anchored" data-anchor-id="beetle-example"><span class="header-section-number">4.1.4</span> Beetle example</h3>
 <p>Imagine we have a large population of beetles.</p>
 <ul>
 <li>This population is infinitely large. Or, at least, large enough that it can be treated as such.</li>
@@ -348,20 +358,20 @@ window.Quarto = {
 <li><strong>Genotype</strong>: AA and Aa beetles are dark grey, and aa beetles are light grey.</li>
 </ul>
 </section>
-<section id="allele-frequencies" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="allele-frequencies"><span class="header-section-number">4.5</span> Allele Frequencies</h2>
+<section id="allele-frequencies" class="level3" data-number="4.1.5">
+<h3 data-number="4.1.5" class="anchored" data-anchor-id="allele-frequencies"><span class="header-section-number">4.1.5</span> Allele Frequencies</h3>
 <p>Suppose the A allele has a frequency of 0.3, while the a allele has a frequency of 0.7.</p>
 <ul>
 <li>If a population is in Hardy-Weinberg equilibrium, genotype frequencies will be related to allele frequencies by the Hardy-Weinberg equation, which we will soon meet.</li>
 <li>So, we can predict the genotype frequencies we’d expect to see (if the population is in Hardy-Weinberg equilibrium) by plugging in allele frequencies as shown below:</li>
 </ul>
 </section>
-<section id="hardy-weinberg-equation" class="level2" data-number="4.6">
-<h2 data-number="4.6" class="anchored" data-anchor-id="hardy-weinberg-equation"><span class="header-section-number">4.6</span> Hardy Weinberg Equation</h2>
+<section id="hardy-weinberg-equation" class="level3" data-number="4.1.6">
+<h3 data-number="4.1.6" class="anchored" data-anchor-id="hardy-weinberg-equation"><span class="header-section-number">4.1.6</span> Hardy Weinberg Equation</h3>
 <p><img src="images/hardy_weinberg1.png" class="img-fluid"></p>
 </section>
-<section id="the-next-generation" class="level2" data-number="4.7">
-<h2 data-number="4.7" class="anchored" data-anchor-id="the-next-generation"><span class="header-section-number">4.7</span> The next generation?</h2>
+<section id="the-next-generation" class="level3" data-number="4.1.7">
+<h3 data-number="4.1.7" class="anchored" data-anchor-id="the-next-generation"><span class="header-section-number">4.1.7</span> The next generation?</h3>
 <p>Let’s imagine that these are, in fact, the genotype frequencies we see in our beetle population:</p>
 <p><span class="math display">\[9\% \text{AA}, \quad 42\% \text{Aa}, \quad 49\% \text{aa}\]</span></p>
 <ul>
@@ -370,19 +380,17 @@ window.Quarto = {
 <li>What will the allele and genotype frequencies will be in that generation?</li>
 </ul>
 </section>
-<section id="assumptions-made" class="level2" data-number="4.8">
-<h2 data-number="4.8" class="anchored" data-anchor-id="assumptions-made"><span class="header-section-number">4.8</span> Assumptions made</h2>
+<section id="assumptions-made" class="level3" data-number="4.1.8">
+<h3 data-number="4.1.8" class="anchored" data-anchor-id="assumptions-made"><span class="header-section-number">4.1.8</span> Assumptions made</h3>
 <ul>
 <li><p><strong>None of the genotypes is any better than the others at surviving or getting mates</strong>. ie the frequency of A and a alleles in the pool of gametes (sperm and eggs) that meet to make the next</p></li>
 <li><p><strong>The beetles mate randomly (as opposed to, say, black beetles preferring other black beetles)</strong>. ie reproduction is the result of two random events: selection of a sperm from the population’s gene pool and selection of an egg from the same gene pool. The probability of getting any offspring genotype is just the probability of getting the egg and sperm combinations that produce that genotype.</p></li>
 </ul>
 </section>
-<section id="the-next-generation-1" class="level2" data-number="4.9">
-<h2 data-number="4.9" class="anchored" data-anchor-id="the-next-generation-1"><span class="header-section-number">4.9</span> The next generation</h2>
+<section id="the-next-generation-1" class="level3" data-number="4.1.9">
+<h3 data-number="4.1.9" class="anchored" data-anchor-id="the-next-generation-1"><span class="header-section-number">4.1.9</span> The next generation</h3>
 <p><img src="images/hardy_weinberg2.png" class="img-fluid"></p>
-</section>
-<section id="in-summary" class="level2" data-number="4.10">
-<h2 data-number="4.10" class="anchored" data-anchor-id="in-summary"><span class="header-section-number">4.10</span> In summary</h2>
+<p><strong>In summary</strong></p>
 <p>What we’ve just seen is the essence of Hardy-Weinberg equilibrium.</p>
 <ul>
 <li><em>If</em> alleles in the gamete pool exactly mirror those in the parent generation, <em>and</em></li>
@@ -390,23 +398,23 @@ window.Quarto = {
 </ul>
 <p>there is no reason—in fact, no way—for allele and genotype frequencies to change from one generation to the next.</p>
 </section>
-<section id="a-population-in-hardy-weinberg-equilibrium-is-not-evolving" class="level2" data-number="4.11">
-<h2 data-number="4.11" class="anchored" data-anchor-id="a-population-in-hardy-weinberg-equilibrium-is-not-evolving"><span class="header-section-number">4.11</span> A population in Hardy-Weinberg equilibrium is not evolving</h2>
+<section id="a-population-in-hardy-weinberg-equilibrium-is-not-evolving" class="level3" data-number="4.1.10">
+<h3 data-number="4.1.10" class="anchored" data-anchor-id="a-population-in-hardy-weinberg-equilibrium-is-not-evolving"><span class="header-section-number">4.1.10</span> A population in Hardy-Weinberg equilibrium is not evolving</h3>
 <ul>
 <li><p>In the absence of other factors, you can imagine this process repeating over and over, generation after generation, keeping allele and genotype frequencies the same.</p></li>
 <li><p>Since evolution is a change in allele frequencies in a population over generations, a population in Hardy-Weinberg equilibrium is, by definition, not evolving.</p></li>
 </ul>
 </section>
-<section id="is-hardy-weinburg-equilibrium-realistic" class="level2" data-number="4.12">
-<h2 data-number="4.12" class="anchored" data-anchor-id="is-hardy-weinburg-equilibrium-realistic"><span class="header-section-number">4.12</span> Is Hardy-Weinburg equilibrium realistic?</h2>
+<section id="is-hardy-weinburg-equilibrium-realistic" class="level3" data-number="4.1.11">
+<h3 data-number="4.1.11" class="anchored" data-anchor-id="is-hardy-weinburg-equilibrium-realistic"><span class="header-section-number">4.1.11</span> Is Hardy-Weinburg equilibrium realistic?</h3>
 <ul>
 <li><p>Populations are usually not in Hardy-Weinberg equilibrium (at least, not for all of the genes in their genome).</p></li>
 <li><p>Instead, populations tend to evolve: the allele frequencies of at least some of their genes change from one generation to the next.</p></li>
 <li><p>If a population’s allele and genotype frequencies are changing over generations (or if the allele and genotype frequencies don’t match the predictions of the Hardy-Weinberg equation), the question is: why?</p></li>
 </ul>
 </section>
-<section id="hardy-weinberg-assumptions" class="level2" data-number="4.13">
-<h2 data-number="4.13" class="anchored" data-anchor-id="hardy-weinberg-assumptions"><span class="header-section-number">4.13</span> Hardy-Weinberg assumptions</h2>
+<section id="hardy-weinberg-assumptions" class="level3" data-number="4.1.12">
+<h3 data-number="4.1.12" class="anchored" data-anchor-id="hardy-weinberg-assumptions"><span class="header-section-number">4.1.12</span> Hardy-Weinberg assumptions</h3>
 <ul>
 <li><strong>No mutation</strong>. No new alleles are generated by mutation, nor are genes duplicated or deleted.</li>
 <li><strong>Random mating</strong>. Organisms mate randomly with each other, with no preference for particular genotypes.</li>
@@ -415,25 +423,25 @@ window.Quarto = {
 <li><strong>No natural selection</strong>. All alleles confer equal fitness (make organisms equally likely to survive and reproduce).</li>
 </ul>
 </section>
-<section id="what-if-the-assumptions-are-not-met" class="level2" data-number="4.14">
-<h2 data-number="4.14" class="anchored" data-anchor-id="what-if-the-assumptions-are-not-met"><span class="header-section-number">4.14</span> What if the assumptions are not met?</h2>
+<section id="what-if-the-assumptions-are-not-met" class="level3" data-number="4.1.13">
+<h3 data-number="4.1.13" class="anchored" data-anchor-id="what-if-the-assumptions-are-not-met"><span class="header-section-number">4.1.13</span> What if the assumptions are not met?</h3>
 <ul>
 <li>If any one of these assumptions is not met, the population will not be in Hardy-Weinberg equilibrium.</li>
 <li>Instead, it may evolve: allele frequencies may change from one generation to the next.</li>
 <li>Allele and genotype frequencies within a single generation may also fail to satisfy the Hardy-Weinberg equation</li>
 </ul>
 </section>
-<section id="would-all-genes-satisfy-h-w" class="level2 smaller" data-number="4.15">
-<h2 class="smaller anchored" data-number="4.15" data-anchor-id="would-all-genes-satisfy-h-w"><span class="header-section-number">4.15</span> Would all genes satisfy H-W?</h2>
+</section>
+<section id="would-all-genes-satisfy-h-w" class="level2 smaller" data-number="4.2">
+<h2 class="smaller anchored" data-number="4.2" data-anchor-id="would-all-genes-satisfy-h-w"><span class="header-section-number">4.2</span> Would all genes satisfy H-W?</h2>
 <p>We can think about Hardy-Weinberg equilibrium in two ways: for just one gene, or for all the genes in the genome.</p>
 <ul>
 <li>For just one gene, we could check whether the above criteria are true. For example, we would ask if there were mutations in that gene, or if organisms mated randomly with regards to their genotype for that gene.</li>
 <li>If we look at all the genes in the genome, the conditions have to be met for every single gene. While it’s possible that the conditions will be more or less met for a single gene under certain circumstances, it’s very unlikely that they would be met for all the genes in the genome.</li>
 </ul>
 <p>So, while a population may be in Hardy-Weinberg equilibrium for some genes (not evolving for those genes), it’s unlikely to be in Hardy-Weinberg equilibrium for all of its genes (not evolving at all).</p>
-</section>
-<section id="mechanisms-of-evolution-mutation" class="level2 smaller" data-number="4.16">
-<h2 class="smaller anchored" data-number="4.16" data-anchor-id="mechanisms-of-evolution-mutation"><span class="header-section-number">4.16</span> Mechanisms of evolution : Mutation</h2>
+<section id="mechanisms-of-evolution-mutation" class="level3 smaller" data-number="4.2.1">
+<h3 class="smaller anchored" data-number="4.2.1" data-anchor-id="mechanisms-of-evolution-mutation"><span class="header-section-number">4.2.1</span> Mechanisms of evolution : Mutation</h3>
 <p><img src="images/hardy_weinburg3.png" class="img-fluid"></p>
 <ul>
 <li>Mutation is the original source of all genetic variation, but the mutation rate for most organisms is pretty low.</li>
@@ -441,30 +449,31 @@ window.Quarto = {
 <li>However, natural selection acting on the results of a mutation can be a powerful mechanism of evolution!</li>
 </ul>
 </section>
-<section id="non-random-mating." class="level2 smaller" data-number="4.17">
-<h2 class="smaller anchored" data-number="4.17" data-anchor-id="non-random-mating."><span class="header-section-number">4.17</span> Non-random mating.</h2>
+<section id="non-random-mating." class="level3 smaller" data-number="4.2.2">
+<h3 class="smaller anchored" data-number="4.2.2" data-anchor-id="non-random-mating."><span class="header-section-number">4.2.2</span> Non-random mating.</h3>
 <p><img src="images/hardy_weinburg4.png" class="img-fluid"></p>
 <p>In non-random mating, organisms may prefer to mate with others of the same genotype or of different genotypes. Non-random mating won’t make allele frequencies in the population change by itself, though it can alter genotype frequencies. This keeps the population from being in Hardy-Weinberg equilibrium, but it’s debatable whether it counts as evolution, since the allele frequencies are staying the same.</p>
 </section>
-<section id="gene-flow." class="level2 smaller" data-number="4.18">
-<h2 class="smaller anchored" data-number="4.18" data-anchor-id="gene-flow."><span class="header-section-number">4.18</span> Gene flow.</h2>
+<section id="gene-flow." class="level3 smaller" data-number="4.2.3">
+<h3 class="smaller anchored" data-number="4.2.3" data-anchor-id="gene-flow."><span class="header-section-number">4.2.3</span> Gene flow.</h3>
 <p>Gene flow involves the movement of genes into or out of a population, due to either the movement of individual organisms or their gametes (eggs and sperm, e.g., through pollen dispersal by a plant). Organisms and gametes that enter a population may have new alleles, or may bring in existing alleles but in different proportions than those already in the population. Gene flow can be a strong agent of evolution.</p>
 <p><img src="images/hardy_weinburg5.png" class="img-fluid"></p>
 </section>
-<section id="non-infinite-population-size-genetic-drift." class="level2 smaller" data-number="4.19">
-<h2 class="smaller anchored" data-number="4.19" data-anchor-id="non-infinite-population-size-genetic-drift."><span class="header-section-number">4.19</span> Non-infinite population size (genetic drift).</h2>
+<section id="non-infinite-population-size-genetic-drift." class="level3 smaller" data-number="4.2.4">
+<h3 class="smaller anchored" data-number="4.2.4" data-anchor-id="non-infinite-population-size-genetic-drift."><span class="header-section-number">4.2.4</span> Non-infinite population size (genetic drift).</h3>
 <p>Genetic drift involves changes in allele frequency due to chance events – literally, “sampling error” in selecting alleles for the next generation. Drift can occur in any population of non-infinite size, but it has a stronger effect on small populations.</p>
 <p><img src="images/hardy_weinberg6.png" class="img-fluid"></p>
 </section>
-<section id="natural-selection." class="level2 smaller" data-number="4.20">
-<h2 class="smaller anchored" data-number="4.20" data-anchor-id="natural-selection."><span class="header-section-number">4.20</span> Natural selection.</h2>
+<section id="natural-selection." class="level3 smaller" data-number="4.2.5">
+<h3 class="smaller anchored" data-number="4.2.5" data-anchor-id="natural-selection."><span class="header-section-number">4.2.5</span> Natural selection.</h3>
 <p>Finally, the most famous mechanism of evolution! Natural selection occurs when one allele (or combination of alleles of different genes) makes an organism more or less fit, that is, able to survive and reproduce in a given environment. If an allele reduces fitness, its frequency will tend to drop from one generation to the next.</p>
 <p><img src="images/hardy_weinberg7.png" class="img-fluid"></p>
 </section>
-<section id="example-calculations" class="level2" data-number="4.21">
-<h2 data-number="4.21" class="anchored" data-anchor-id="example-calculations"><span class="header-section-number">4.21</span> Example calculations</h2>
-<section id="calculate-allele-frequencies-from-phenotype-frequencies" class="level3" data-number="4.21.1">
-<h3 data-number="4.21.1" class="anchored" data-anchor-id="calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.21.1</span> Calculate allele frequencies from phenotype frequencies</h3>
+<section id="example-calculations" class="level3" data-number="4.2.6">
+<h3 data-number="4.2.6" class="anchored" data-anchor-id="example-calculations"><span class="header-section-number">4.2.6</span> Example calculations</h3>
+</section>
+<section id="calculate-allele-frequencies-from-phenotype-frequencies" class="level3" data-number="4.2.7">
+<h3 data-number="4.2.7" class="anchored" data-anchor-id="calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.2.7</span> Calculate allele frequencies from phenotype frequencies</h3>
 <p>Suppose in tigers there is a gene for fur colour with alleles <em>O</em> and <em>w</em>, <em>O</em> being dominant and <em>w</em> being recessive. Individuals with genotype <em>OO</em> or <em>Ow</em> have orange fur, while only those individuals that are homozygous in the recessive gene <em>ww</em> have white fur.</p>
 <p>Consider a small population of 15 of these tigers, 10 of which have orange fur, while 5 have white fur.</p>
 <ol type="1">
@@ -483,52 +492,590 @@ window.Quarto = {
 <li>If this population were in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes <em>OO</em>, <em>Ow</em> and <em>ww</em>?</li>
 </ol>
 <p>If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be <span class="math inline">\(p^2\)</span>, <span class="math inline">\(2pq\)</span> and <span class="math inline">\(q^2\)</span> respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele <span class="math inline">\(q^2 = 5/15 = 0.333\)</span>. Hence <span class="math inline">\(q=\sqrt{5/15} = 0.5774\)</span>. In turn, this means that <span class="math inline">\(p = 1- q = 1 - 0.5774 = 0.4226\)</span>. Thus the frequency of the OO genotype <span class="math inline">\(= p^2 = 0.179\)</span> and that of the Ow genotype <span class="math inline">\(= 2pq = 0.488\)</span>.</p>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>pf <span class="ot">=</span> <span class="fl">0.8</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>qf <span class="ot">=</span> <span class="dv">1</span><span class="sc">-</span>pf</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>pm <span class="ot">=</span> <span class="fl">0.4</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>qm <span class="ot">=</span> <span class="dv">1</span> <span class="sc">-</span> pm</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</div>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>p_pop <span class="ot">=</span> (pf <span class="sc">+</span> pm) <span class="sc">/</span> <span class="dv">2</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>q_pop <span class="ot">=</span> (qf <span class="sc">+</span> qm) <span class="sc">/</span> <span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-</div>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>p_pop<span class="sc">^</span><span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.36</code></pre>
-</div>
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dv">2</span><span class="sc">*</span>p_pop<span class="sc">*</span>q_pop</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.48</code></pre>
-</div>
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>q_pop<span class="sc">^</span><span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.16</code></pre>
-</div>
-</div>
-<p>gen 1</p>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>pAA <span class="ot">=</span> pm<span class="sc">*</span>pf</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>paa <span class="ot">=</span> qm <span class="sc">*</span>qf</span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>pAa <span class="ot">=</span> pm<span class="sc">*</span>qf <span class="sc">+</span> qm<span class="sc">*</span>pf</span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>pAA</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.32</code></pre>
-</div>
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>pAa</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.56</code></pre>
-</div>
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>paa</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.12</code></pre>
-</div>
-</div>
-
-
 </section>
+</section>
+<section id="hardy-weinberg-example-one-hedgehog-spines" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="hardy-weinberg-example-one-hedgehog-spines"><span class="header-section-number">4.3</span> Hardy-Weinberg example one: hedgehog spines</h2>
+<p>Suppose hedgehogs have a gene for spine colouration that has two alleles, A and a. Let allele A be dominant and give dark coloured spines, while allele a is recessive and gives light coloured spines.</p>
+<p>Hence there are two <strong>phenotypes</strong> - hedgehogs with dark spines and hedgehogs with light coloured spines.</p>
+<p>A sample of <em>N</em> = 50 hedgehogs is gathered, through arrivals at a local rescue centre. Of these it is found that 39 have dark spines and 11 have light spines.</p>
+<p>What about the <strong>genotypes</strong> of these hedgehogs? Given that there are two alleles of this gene, and that each individual has two copies of the allele, three genotypes are possible: Homozygous AA, heterozygous Aa and homozygous aa. Further, the total number of alleles in the sample must be 2* <em>N</em> = 100</p>
+<p>We know that the hedgehogs with light coloured spines must be homozygous in the recessive allele aa. If they had even a single copy of the dominant A allele, they would have dark coloured spines.</p>
+<p>The 39 dark coloured hedgehogs must have genotype AA or Aa, but we cannot tell from simple observation how many of each there are among all 39.</p>
+<p>To determine the genotype counts among the dark hedgehogs, we send genetic material away to a genetics lab. They tell us that there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs. We know already that the other 11 hedgehogs, the ones that have light coloured spines, are of genotype aa, the only possible other genotype. So, in summary, our populations consists of</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Genotype</th>
+<th style="text-align: center;">Phenotype</th>
+<th style="text-align: center;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">AA</td>
+<td style="text-align: center;">dark</td>
+<td style="text-align: center;">16</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Aa</td>
+<td style="text-align: center;">dark</td>
+<td style="text-align: center;">23</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">aa</td>
+<td style="text-align: center;">light</td>
+<td style="text-align: center;">11</td>
+</tr>
+</tbody>
+</table>
+<section id="allele-frequencies-p-and-q" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="allele-frequencies-p-and-q"><span class="header-section-number">4.3.1</span> Allele frequencies <em>p</em> and <em>q</em></h3>
+<div class="callout callout-style-default callout-note callout-titled" title="Frequency">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Frequency
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In this context, ‘frequency’ means proportion and we will sometimes use the terms interchangeably. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one.</p>
+</div>
+</div>
+<p>Nor do we know how many alleles of type A there are, and how many of type a there are among the total of 100 alleles altogether. We will find it more useful to think anyway not of the number of A or of a alleles in the sample, but of the <em>proportion</em> of all of them that are A and the proportion that are a. Following convention, we will use <em>p</em> to denote the proportion of all the alleles that is the dominant one, A in this case, and <em>q</em> to denote the proportion of all alleles that are the recessive allele (a, in this case). Since every allele is either A or a, we know that the two proportions must add up to 1:</p>
+<p><span class="math display">\[p+q = 1\]</span></p>
+<p>To determine each of p and q, we need to divide the total number of A alleles by the total number of alleles of either type. This latter number, we know, is 2N = 100, since each hedgehog has two alleles, either AA, Aa or aa. To determine the number of A alleles, we recall that each dark hedgehog that is homozygous AA will have two of these, while each hedgehog that is heterozygous Aa will have one. Thus,</p>
+<p><span class="math display">\[
+\begin{align*}
+p&amp;=\frac{\text{Total number of A alleles}}{\text{Total number of alleles}}\\
+&amp;=\frac{2 AA + Aa}{2N}\\
+&amp;=\frac{2\times 16 + 23}{2\times 50}\\
+&amp;=\frac{55}{100}\\
+&amp;=0.55
+\end{align*}
+\]</span></p>
+<p>where, here, AA denotes the number of individuals with genotype AA, Aa the number with genotype Aa and aa the number with genotype aa. A similar calculation for the a allele yields:</p>
+<p><span class="math display">\[
+\begin{align*}
+q&amp;=\frac{\text{Total number of a alleles}}{\text{Total number of alleles}}\\
+&amp;=\frac{2 aa + Aa}{2N}\\
+&amp;=\frac{2\times 11 + 23}{2\times 50}\\
+&amp;=\frac{45}{100}\\
+&amp;=0.45
+\end{align*}
+\]</span> We note that our values for p and q do add up to one, as they should..</p>
+</section>
+<section id="hardy-weinberg-expected-values-for-the-genotype-counts" class="level3" data-number="4.3.2">
+<h3 data-number="4.3.2" class="anchored" data-anchor-id="hardy-weinberg-expected-values-for-the-genotype-counts"><span class="header-section-number">4.3.2</span> Hardy-Weinberg expected values for the genotype counts</h3>
+<p>So far, all the numberss observed or calculated are true for this population of hedgehogs, whether that is the number of each phenotype or genotype, or the allele propotions p and q.</p>
+<p>Now we calculate the genotype numbers we would <em>expect</em> if the Hardy-Weinberg assumptions hold. To imagine what this means, it helps here to think of the population of hedgehogs as arising from two big bags, one full of <em>N</em> male gametes, the other full of <em>N</em> female gametes. Each of the gametes will contain one copy of the chromosome on which our gene for spine colour sits (and also one copy of all the other chromosomes, but we can ignore them here). A proportion p of these gametes will have the A allele for our gene and a proportion q will have the a allele. This is true overall, and if the population is very large (another Hardy-Weinberg assumption) this will be separately true for both the female and the male gametes. Each hedgehog arises from the union of one female and one male gamete. Under the Hardy-Weinberg assumption of random mating throughout the population, each of these gametes is chosen randomly from its respective bag. The probability that any female gamete drawn from its bag has allele A is p.&nbsp;The same is true for the male gamete. Hence the probability that a hedgehog in our population has genotype AA is p<sup>2</sup>. Hence the proportion of the population that we can <em>expect</em> to have this genotype is also p<sup>2</sup>, and hence too, the number of hedgehogs we would expect to have this genotype is this proportion multiplied by the total size N of the population.</p>
+<p>Hence, if the Hardy-Weinberg assumptions hold, we would <em>expect</em> to have <em>N</em> x <em>p</em><sup>2</sup> = 50 x 0.55 x 0.55 = 15.125 homozygous AA hedgehogs.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Meaning of the term 'expected' ">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Meaning of the term ‘expected’
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Note the usage of the word <em>expected</em>. Just because we say we <em>expect</em> 15.1 homozygous AA hedgehogs, that does not mean we would necessarily get exactly that many (even if fractional hedgehogs were possible!) even if the Hardy-Weinberg assumptions were met. It works probablistically. If a proportion p of the gametes of each sex contain allele A, then the probability that an individual hedgehog will have genotype AA is p<sup>2</sup> = 0.303, assuming the H-W assumptions apply. In an infinitely large population of hedgehogs, the proportion that actually had that genotype would also be <em>p</em><sup>2</sup>, but in a finate population, especially one that was small, there would very likely be deviation eiather side of this <em>expected</em> proportion. In the same way, if we had a fair coin, we would <em>expect</em> to get heads roughly 50% 0f the time if we tossed it a million or a squillion times, but would not be phased if we got a number slightly different from that when we tossed it a few times. Each toss could go either way.</p>
+<p>The thing is, how far off the <em>expected</em> number of AA alleles, coin tosses that turned up heads or whatever can we get in our <em>observed</em> numbers before we can no longer credibly hold on to our belief that the hedgehogs are in Hardy-Weinberg equilibrium or that the coin is not fair?</p>
+<p>That is what we turn to next.</p>
+</div>
+</div>
+<p>The expected number of homozygous aa individuals would likewise be <em>N</em> x <em>q</em><sup>2</sup> = 50 x 0.45 x 0.45 = 10.125</p>
+<p>Heterozygous individuals can be formed by getting an A allele from the male gamete and an a allele from the female gamete, or the reverse. Either way, the probability of that happening if Hardy-Weinberg holds and the gametes are selected randomly from their respective bags is <em>pq</em>, so that the total probability of an individual being heterozygous is 2 <em>pq</em> and thus the <em>expected</em> number of heterozygous individuals would be <em>N</em> x 2 <em>pq</em> = 50 x 2 x 0.55 x 0.45 = 24.75</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Arithmetic check">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Arithmetic check
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Check that sum of the expected numbers of the three genotypes is equal to the populations size <em>N</em> = 50.</p>
+</div>
+</div>
+<p>So, in summary, the expected numbers for each genotype are:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Genotype</th>
+<th style="text-align: center;">Calculation</th>
+<th style="text-align: center;">Expected number <em>E</em></th>
+<th style="text-align: center;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">AA</td>
+<td style="text-align: center;"><em>N</em> x <em>p</em><sup>2</sup> = 50 x 0.55 x 0.55</td>
+<td style="text-align: center;">15.125</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Aa</td>
+<td style="text-align: center;"><em>N</em> x 2 <em>pq</em> = 50 x 2 x 0.55 x 0.45</td>
+<td style="text-align: center;">24.75</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">aa</td>
+<td style="text-align: center;"><em>N</em> x <em>q</em><sup>2</sup> = 50 x 0.45 x 0.45</td>
+<td style="text-align: center;">10.125</td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="compare-observed-with-expected-numbers" class="level3" data-number="4.3.3">
+<h3 data-number="4.3.3" class="anchored" data-anchor-id="compare-observed-with-expected-numbers"><span class="header-section-number">4.3.3</span> Compare observed with expected numbers</h3>
+<p>So now we have our <em>expected</em> counts <em>E</em> for the three genotypes, if the population is in Hardy-Weiberg equilibrium, that we can compare with the actual <em>observed</em> counts <em>O</em>:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Genotype</th>
+<th style="text-align: center;">Phenotype</th>
+<th style="text-align: center;">Observed count <em>O</em></th>
+<th style="text-align: center;">Expected count <em>E</em></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">AA</td>
+<td style="text-align: center;">dark</td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">15.125</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Aa</td>
+<td style="text-align: center;">dark</td>
+<td style="text-align: center;">23</td>
+<td style="text-align: center;">24.75</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">aa</td>
+<td style="text-align: center;">light</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">10.125</td>
+</tr>
+</tbody>
+</table>
+<p>The observed and the expected countss for each genotype are not exactly equal, but we should not be surprised by that. Are they, though, so far apart that we can no longer credibly believe that this hedgehog population is in Hardy-Weinberg equilibrium for the gene for spine colouration?</p>
+<p>To find out, we need to use a <strong>Chi-Square Goodness of Fit Test</strong>.</p>
+</section>
+<section id="chi-square-goodness-of-fit-test" class="level3" data-number="4.3.4">
+<h3 data-number="4.3.4" class="anchored" data-anchor-id="chi-square-goodness-of-fit-test"><span class="header-section-number">4.3.4</span> Chi-Square Goodness of Fit Test</h3>
+<p>The idea of this test is, first, to create a measure, the so-called chi-square statistic, of how far the observed genotype counts are from the expected counts, under a null hypothesis that the Hardy-Weinberg conditions are met and, second, to determine how likely it is that that difference would be as large as it is, or larger, if the null hypothesis were true.</p>
+<p>Let us calculate the Chi-square statistic, denoted as <span class="math inline">\(\chi^2\)</span>. To do this we take the difference betwen the observed and expected number for each of the genotypes, we square this difference and then we divide by the expected number for the genotype. Then we add all these terms together:</p>
+<p><span class="math display">\[
+\begin{align*}
+\chi^2 &amp;= {\frac{(O-E)^2}{E}}_\text{AA} + {\frac{(O-E)^2}{E}}_\text{Aa} + {\frac{(O-E)^2}{E}}_\text{aa}\\
+&amp;=\frac{(16-15.125)^2}{15.125} +\frac{(23-24.75)^2}{24.75} + \frac{(11-10.125)^2}{10.125}\\
+&amp;= 0.0506 + 0.124 + 0.076\\
+&amp;= 0.250
+\end{align*}\\
+\]</span> Note that this expression for <span class="math inline">\(\chi^2\)</span> is indeed a measure of how far the observed counts differ from the expected values, under the null of HW being true for this case. The more the observed counts differ from the expected values, the bigger <span class="math inline">\(\chi^2\)</span> becomes. If they were exactly equal to the expected values then <span class="math inline">\(\chi^2\)</span> would be equal to zero. Note too that <span class="math inline">\(\chi^2\)</span> can never be zero, since it is the sum of terms that must each be positive.</p>
+<p>This <span class="math inline">\(\chi^2\)</span> follows a distribution, known as a <span class="math inline">\(\chi^2\)</span> distribution for (in this case) 1 degree of freedom. It is plotted below in <a href="#fig-chi-square-pdf" class="quarto-xref">Figure&nbsp;<span>4.1</span></a> as a ‘probability density function’. You may have met one of these before, for the normal distribution. The way to understand it is that the area under the curve between and two values of <span class="math inline">\(\chi^2\)</span> on the x-axis gives the probability of <span class="math inline">\(\chi^2\)</span> being in that range. In particular, the area under the curve to the right of a given value of <span class="math inline">\(\chi^2\)</span> gives the probability that <span class="math inline">\(\chi^2\)</span> would have that value, or greater. This probability is the famous p-value: the probability of gettng data as different from the null prediction as ours is, or more different, if the null were true. In this case that means the probability of getting a <span class="math inline">\(\chi^2\)</span> value, as big or bigger than the one we got.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Degrees of freedom - optional">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Degrees of freedom - optional
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>tldr</strong>: In Hardy-Weinberg problems such as this, with two alleles and three genotypes, there is <strong>one</strong> degree of freedom.</p>
+<p>You see the term ‘degrees of freedom’ a lot in statistics. It refers to the number of independent ways that the data can deviate from the null. This opaque phrase translates as: the number of free dimensions in the observed data minus the number of free parameters fitted under the null.</p>
+<p>Let us consider the residual values for each genotype - that is, the difference O-E, for each genotype, between the observed and expected values.</p>
+<p>There are three residuals, one for each genotype - so our ‘free dimension’ number is three</p>
+<p>However, these residuals must satisfy two constraints:</p>
+<ul>
+<li>They sum to zero, because both sets of counts sum to <em>N</em>: <span class="math display">\[O_{AA} + O_{Aa} + O_{aa} - (E_{AA} +E_{Aa} +E{aa}) = 0\]</span></li>
+<li>Because, from the observed allele counts, the observed and expected counts of A alleles agree exactly: <span class="math display">\[2(O_{AA} − E_{AA} + (O_{Aa} − E_{Aa}) = 0\]</span></li>
+</ul>
+<p>Three residuals with two constraints leaves one free residual, hence 1 df.</p>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-chi-square-pdf" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-chi-square-pdf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="hardy-weinberg_files/figure-html/fig-chi-square-pdf-1.png" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chi-square-pdf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4.1: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of <span class="math inline">\(\\chi^2\)</span> is the probability of <span class="math inline">\(\\chi^2\)</span> being in that range. The area shaded blue is the area under the curve to the right of the <span class="math inline">\(\\chi^2\)</span> value of 0.25. This is the probability of getting a <span class="math inline">\(\\chi^2\)</span> value of 0.25 or greater, and thus is the probability of getting genotype counts as different, or more different, from the Hardy-Weinberg predictions as the ones we got
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>For our data, we find <span class="math inline">\(\chi^2\)</span> = 0.25. The area under a <span class="math inline">\(\chi^2\)</span> curve for one degree of freedom, to the right of this value of <span class="math inline">\(\chi^2\)</span> is 0.617. We call this value the p-value of the the <span class="math inline">\(\chi^2\)</span> test: the probability of getting a <span class="math inline">\(\chi^2\)</span> value this big or bigger if the null were true. I’ll repeat, this is the same thing as the probability of getting observed values as far or further from the expected values as oours were, if the null (Hardy-Winberg holds) were true.</p>
+</section>
+<section id="conclusion" class="level3" data-number="4.3.5">
+<h3 data-number="4.3.5" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">4.3.5</span> Conclusion</h3>
+<p>The p-value we get is 0.617. Remember that p is a probability, so can only have values in the range 0 to 1. Our p-value is (much) bigger than 0.05, the commonly used threshold (known as the significance level) for deciding whether or not to reject a null hypothesis. If p is less than the chosen signficance level, we reject the null. If it isn’t we do not reject the null. Here, p is much bigger than 0.05 so we emphatically do not reject the null. It is very likely that we could have got genotype counts as different as ours from the expected values predicted by Hardy-Weinberg equilibrium, even if all the assumptions of Hardy-Weinberg equlibrium are met.</p>
+<p>Thus our observations are consistent with Hardy-Weinberg. We find no evidence from the data that the hedgehog population is not in Hardy-Weinberg equilibrium for the spine colouration gene. That doesn’t mean that it definitely <em>is</em> in H-W equilibrium. It just means we have no evidence from this data that it <em>isn’t</em>.</p>
+<p>In the same way, if we tossed a coin 100 times and got 48 heads and 52 tails, that would not constitute evidence that the coin is not fair (that is, one for which heads and tails are equally likely) despite that we didn’t get exactly the <em>expected</em> results of 50 heads and 50 tails. If the coin is fair the probability of getting 48 or fewer heads and 52 or more tails turns out to be 0.76, so getting the results we got is quite likely even if the coin is fair. On the other hand, if we got 30 heads and 70 tails, the probability of that is very, very small with a fair coin, so we would reject the null and decide that the coin is not fair.</p>
+<p>So, don’t imagine that Hardy-Weinberg is not satisfied just because the observed countss of the different genotypes are not exactly the same as the <em>expected</em> values. The question is, by how much do they differ, and how likely would that be if Hardy-Weinberg holds. A chi-square analysis tells you that.</p>
+</section>
+<section id="doing-the-chi-square-analysis-using-r---optional" class="level3" data-number="4.3.6">
+<h3 data-number="4.3.6" class="anchored" data-anchor-id="doing-the-chi-square-analysis-using-r---optional"><span class="header-section-number">4.3.6</span> Doing the chi-square analysis using R - optional</h3>
+<p>To actually calculate the <span class="math inline">\(\chi^2\)</span> statistic and p-value in a Hardy-Weinberg problem we would now almost always use software. Here is one way to do it using R.</p>
+<p>For this to work, you will need to have installed <a href="https://cloud.r-project.org">R</a> and <a href="https://docs.posit.co/ide/user/download.html">RStudio</a>. Then, open RStudio.</p>
+<p>In the console pane (bottom left of the RStudio window) we can type in the following code, one line at a time. Don’t bother with the comments, which are those lines that begin with a # symbol.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># observed counts</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>observed <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">AA =</span> <span class="dv">16</span>, <span class="at">Aa =</span>  <span class="dv">23</span>, <span class="at">aa =</span>  <span class="dv">11</span>)   </span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="fu">sum</span>(observed)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># allele frequencies</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> (<span class="dv">2</span> <span class="sc">*</span> observed[<span class="st">"AA"</span>] <span class="sc">+</span> observed[<span class="st">"Aa"</span>]) <span class="sc">/</span> (<span class="dv">2</span> <span class="sc">*</span> N)</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>q <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="sc">-</span> p</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co"># expected counts</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>expected <span class="ot">&lt;-</span> N <span class="sc">*</span> <span class="fu">c</span>(p<span class="sc">^</span><span class="dv">2</span>, <span class="dv">2</span> <span class="sc">*</span> p <span class="sc">*</span> q, q<span class="sc">^</span><span class="dv">2</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="co"># calculate chi-squared (X2 )statistic</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>X2 <span class="ot">&lt;-</span> <span class="fu">sum</span>((observed <span class="sc">-</span> expected)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> expected)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># calculate p-value</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="fu">pchisq</span>(X2, <span class="at">df =</span> <span class="dv">1</span>, <span class="at">lower.tail =</span> <span class="cn">FALSE</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.617</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="hardy-weinberg-example-two-eider-ducks" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="hardy-weinberg-example-two-eider-ducks"><span class="header-section-number">4.4</span> Hardy-Weinberg example two: Eider ducks</h2>
+<p>We assume here that you have already followed the previous exercise on hedgehog spine colouration.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-eider-ducks" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-eider-ducks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="../../figures/eider-ducks-m-f.jpg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-eider-ducks-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4.2: A male and female Eider. Source: RSPB
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>An iconic study by Milne and Robertson <span class="citation" data-cites="milne1965">[-@milne1965]</span> used starch-gel electrophoresis to show that a population of more than 3000 Scottish Eider ducks (<em>Somateria mollissima</em>) at Forvie, by the estuary of the river Ythan in north-east Scotland, has two codominant alleles of a gene that codes for egg-white protein. One variant of the protein migrates quickly through the gel used in the electrophoresis and one migrates slowly. In the following, we use F to denote the allele that codes for the fast protein and S for the one that codes for the slow. (In the original paper, the alleles were named a and b).</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Eider duck albumen polymorphism">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Eider duck albumen polymorphism
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Key details about the alleles and associated research</strong>:</p>
+<ul>
+<li>Alleles: The two primary alleles discovered through starch-gel electrophoresis are designated F (fast) and S (slow), referring to their migration speed during the process. (The researchers referred to the alleles as a and b.)</li>
+<li>Genotypes: The polymorphism results in three phenotypes (genotypes): FF, FS, and SS. The genes are co-dominant so that the phenotype FS is phenotypically distinguishable from the genotype SS.</li>
+<li>Population study: The Forvie colony in Scotland was used as a study site. It comprised two sub-populations. One, the so-called sedentary ducks that nested on the esturay side of the site and did not migrate annually, and two, the ducks that did migrate and nested on the seaward side of the site. Researchers compared the allele frequencies between these two groups and with eider duck populations from other areas, such as Vlieland (Netherlands).</li>
+<li>Behavioral Link: The research also investigated the potential link between these protein patterns and behavioural aspects, such as habitat preference for nesting sites, though no direct relationship was established in the Vlieland population study.</li>
+</ul>
+</div>
+</div>
+<section id="questions" class="level3" data-number="4.4.1">
+<h3 data-number="4.4.1" class="anchored" data-anchor-id="questions"><span class="header-section-number">4.4.1</span> Questions</h3>
+<p>Seveal questions about the birds can be answered by an analysis of the frequencies of the alleles F and S, around whether individual group of the Eider ducks are reproductively isolated from the other groups.</p>
+<p>In particular:</p>
+<ol type="1">
+<li>Do the sedentary and migratory ducks at Forvie interbreed?</li>
+<li>Do the migratory ducks at Forvie interbreed with ducks at the other sites included in the study, in Scotland, the Orkneys and in the Netherlands?</li>
+</ol>
+<p>In this exercise, we will see how the researchers addressed question 1 by analysing allele frequencies of F and S for the migrant ducks at Forvie.</p>
+<p>By studying the frequencies of the alleles F and S and comparing the results with the expectations under Hardy-Weinberg (HW) equilibrium, they could hope to establish whether this population of Eiders met the assumptions of HW - large population, random mating, no mutation, no natural selection and no gene flow in or out of the population. They already knew that the population was large, and most likely randomly mating within itself, and knew too that in the short term natural selection and mutation would have a minimal impact, so this analysis really addressed the question - was there evidence for gene flow in or out of this population. If no then the migratory ducks could be said to be reproductively isolated, not only from ducks at other sites that they might meet through migration, but also from the sedentary ducks on the other side of their own site.</p>
+<p>They studied 67 individual migratory ducks at Forvie and found</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 71%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Genotype</th>
+<th style="text-align: left;">Phenotype</th>
+<th style="text-align: left;">Observed Count</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FF</td>
+<td style="text-align: left;">Fast moving ovalbumin variant synthesised</td>
+<td style="text-align: left;">37</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FS</td>
+<td style="text-align: left;">Fast and slow moving ovalbumin variant synthesised</td>
+<td style="text-align: left;">24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SS</td>
+<td style="text-align: left;">Slow moving ovalbumin variant synthesised</td>
+<td style="text-align: left;">6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Is this population of ducks in Hardy-Weinberg equlibrium?</strong> To answer that, we need to find out what counts would be <em>expected</em> under Hardy-Weinberg equilibrium, based on the probabilities that any individual would have any one of the three possible genotypes.</p>
+</section>
+<section id="calculation-of-frequencies-of-f-and-s-alleles." class="level3" data-number="4.4.2">
+<h3 data-number="4.4.2" class="anchored" data-anchor-id="calculation-of-frequencies-of-f-and-s-alleles."><span class="header-section-number">4.4.2</span> Calculation of frequencies of F and S alleles.</h3>
+<p>Let us use <em>p</em> to denote the frequency of the F allele and <em>q</em> to denote the frequency of the S allele.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Frequency">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Frequency
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In this context, ‘frequency’ means proportion. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one.</p>
+</div>
+</div>
+<p>We know</p>
+<p><span class="math display">\[
+\begin{align*}
+p&amp;=\frac{\text{Total number of F alleles}}{\text{Total number of alleles}}\\
+&amp;=\frac{2 FF + FS}{2N}\\
+&amp;=\frac{2\times 37 + 24}{2\times 67}\\
+&amp;=\frac{98}{134}\\
+&amp;=0.7313
+\end{align*}
+\]</span></p>
+<p>We know that <span class="math inline">\(q = p-1 = 0.2687\)</span>, but let’s caclulate it here from first principles just as we did for p, as a check on our arithmetic:</p>
+<p><span class="math display">\[
+\begin{align*}
+q&amp;=\frac{\text{Total number of S alleles}}{\text{Total number of alleles}}\\
+&amp;=\frac{2 SS + FS}{2N}\\
+&amp;=\frac{2\times 6 + 24}{2\times 67}\\
+&amp;=\frac{36}{134}\\
+&amp;=0.2687
+\end{align*}
+\]</span></p>
+<p>Note that <span class="math inline">\(p + q = 1\)</span>, as they must. There are two alleles, so their respective proportions must add up to one.</p>
+</section>
+<section id="calculate-expected-number-of-each-genotype-under-h-w" class="level3" data-number="4.4.3">
+<h3 data-number="4.4.3" class="anchored" data-anchor-id="calculate-expected-number-of-each-genotype-under-h-w"><span class="header-section-number">4.4.3</span> Calculate expected number of each genotype under H-W</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Genotype</th>
+<th style="text-align: left;">Expected frequency</th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Expected count <em>E</em></th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">FF</td>
+<td style="text-align: left;"><em>p</em><sup>2</sup></td>
+<td style="text-align: left;">= 0.7313 x 0.7313</td>
+<td style="text-align: left;">= 0.5349</td>
+<td style="text-align: left;"><em>N</em> x <em>p</em><sup>2</sup></td>
+<td style="text-align: left;">= 67 x 0.5349</td>
+<td style="text-align: left;">= 35.84</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">FS</td>
+<td style="text-align: left;">2 <em>pq</em></td>
+<td style="text-align: left;">= 2 x 0.7313 x 0.2687</td>
+<td style="text-align: left;">= 0.3930</td>
+<td style="text-align: left;"><em>N</em> x 2 <em>pq</em></td>
+<td style="text-align: left;">= 67 x 0.3930</td>
+<td style="text-align: left;">= 26.33</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SS</td>
+<td style="text-align: left;"><em>q</em><sup>2</sup></td>
+<td style="text-align: left;">= 0.2687 x 0.2687</td>
+<td style="text-align: left;">= 0.07218</td>
+<td style="text-align: left;"><em>N</em> x <em>q</em><sup>2</sup></td>
+<td style="text-align: left;">= 67 x 0.07218</td>
+<td style="text-align: left;">= 4.84</td>
+</tr>
+</tbody>
+</table>
+<p>Note that <span class="math inline">\(p^2 + 2pq + q^2 = 1\)</span>, as must also be the case. There are three genotypes, so their respective proportions under HW (or any other scenario) must add up to 1.</p>
+</section>
+<section id="compare-observed-and-expected-numbers" class="level3" data-number="4.4.4">
+<h3 data-number="4.4.4" class="anchored" data-anchor-id="compare-observed-and-expected-numbers"><span class="header-section-number">4.4.4</span> Compare observed and expected numbers</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Genotype</th>
+<th style="text-align: center;">Observed count</th>
+<th style="text-align: center;">Expected count</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">FF.</td>
+<td style="text-align: center;">37</td>
+<td style="text-align: center;">35.84</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">FS.</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">26.33</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">SS.</td>
+<td style="text-align: center;">6.</td>
+<td style="text-align: center;">4.84.</td>
+</tr>
+</tbody>
+</table>
+<p>These look very similar. It looks as though the duck population is in Hardy-Weinberg equilibrium for this gene. To check, we carry out a Chi-square goodness of fit test, with one degree of freedom</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># observed counts</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>observed <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="at">AA =</span> <span class="dv">37</span>, <span class="at">Aa =</span>  <span class="dv">24</span>, <span class="at">aa =</span>  <span class="dv">6</span>)   </span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="fu">sum</span>(observed)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co"># allele frequencies</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> (<span class="dv">2</span> <span class="sc">*</span> observed[<span class="st">"AA"</span>] <span class="sc">+</span> observed[<span class="st">"Aa"</span>]) <span class="sc">/</span> (<span class="dv">2</span> <span class="sc">*</span> N)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>q <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="sc">-</span> p</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Allele Frequencies:</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>p (F allele) = 0.7313</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>q (S allele) = 0.2687</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>p + q = 1.0000</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Expected genotype frequencies under HW</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>expected_frequencies <span class="ot">&lt;-</span> <span class="fu">c</span>(p<span class="sc">^</span><span class="dv">2</span>, <span class="dv">2</span> <span class="sc">*</span> p <span class="sc">*</span> q, q<span class="sc">^</span><span class="dv">2</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Expected genotype Frequencies:</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>p^2 (FF genotype) = 0.5349</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>2pq (FS genotype) = 0.3930</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>q^2 (SS genotype) = 0.0722</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>p^2 + 2pq + q^2 = 1.0000</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># expected counts</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>expected <span class="ot">&lt;-</span> N <span class="sc">*</span> <span class="fu">c</span>(p<span class="sc">^</span><span class="dv">2</span>, <span class="dv">2</span> <span class="sc">*</span> p <span class="sc">*</span> q, q<span class="sc">^</span><span class="dv">2</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>Observed counts: </code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>37 24 6</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Expected counts: </code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>35.84 26.33 4.84</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># calculate chi-squared (X2 )statistic</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>X2 <span class="ot">&lt;-</span> <span class="fu">sum</span>((observed <span class="sc">-</span> expected)<span class="sc">^</span><span class="dv">2</span> <span class="sc">/</span> expected)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>χ² statistic: 0.5240</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># calculate p-value</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>p_value <span class="ot">&lt;-</span> <span class="fu">pchisq</span>(X2, <span class="at">df =</span> <span class="dv">1</span>, <span class="at">lower.tail =</span> <span class="cn">FALSE</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>p-value: 0.4691</code></pre>
+</div>
+</div>
+<p><a href="#fig-chi-square-pdf-eider" class="quarto-xref">Figure&nbsp;<span>4.3</span></a> shows what this results looks like:</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-chi-square-pdf-eider" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-chi-square-pdf-eider-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="hardy-weinberg_files/figure-html/fig-chi-square-pdf-eider-1.png" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-chi-square-pdf-eider-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4.3: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of <span class="math inline">\(\\chi^2\)</span> is the probability of <span class="math inline">\(\\chi^2\)</span> being in that range. The area shaded blue is the area under the curve to the right of the <span class="math inline">\(\\chi^2\)</span> value of 0.524. This is the probsbility of getting a <span class="math inline">\(\\chi^2\)</span> value of 0.524 or greater, and thus is the probability of getting genotype numbers as different, or more different, from the Hardy-Weinberg predictions as the ones we got
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="conclusion-1" class="level3" data-number="4.4.5">
+<h3 data-number="4.4.5" class="anchored" data-anchor-id="conclusion-1"><span class="header-section-number">4.4.5</span> Conclusion</h3>
+<p>The Chi-square goodness of fit test gives a p-value of 0.469. This is much greater than 0.05, so we do not reject the null hypothesis, which is that the migratory Eider duck population at Forvie is in Hardy-Weinberg equilibrium. We would normally expect this for any large outbreeding population but this result tells us in particular that the migratory ducks at Forvie are not interbreeding with the sedentary Eider ducks on the other side of the same site, or with Eider ducks at any other colony. If mutation or natural selection are occurring (they must be, at some pace or other) then their effects must be small.</p>
+</section>
+</section>
+<section id="is-christmas-under-threat" class="level2" data-number="4.5">
+<h2 data-number="4.5" class="anchored" data-anchor-id="is-christmas-under-threat"><span class="header-section-number">4.5</span> Is Christmas under threat?</h2>
+<p>Please advise Santa as to whether his population of magic flying reindeer are in danger :</p>
+<p>Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!</p>
+<p>Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.</p>
+<p>The reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.</p>
+<p>Among Santa’s herd, the genotype numbers are:</p>
+<p>FF: 20 FS: 79 SS:22</p>
+<p>Calculate the frequencies p and q of the alleles F and S</p>
+<p>Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.</p>
+<p>Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.</p>
+<p>On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.</p>
+<p>Then, tell us, is Christmas as we know it safe?</p>
+<p>You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.</p>
+
+
 </section>
 
 </main> <!-- /main -->
@@ -956,8 +1503,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../notebooks/hardy-weinberg/hardy-weinberg_example.html" class="pagination-link" aria-label="Hardy-Weinberg example one: hedgehog spines">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example one: hedgehog spines</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../notebooks/heterozygosity.html" class="pagination-link" aria-label="Heterozygosity">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

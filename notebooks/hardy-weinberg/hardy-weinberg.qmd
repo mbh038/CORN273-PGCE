@@ -1,5 +1,7 @@
 # Hardy-Weinberg Equilibrium
 
+## The assummptions of Hardy-Weinberg Equilibrium
+
 -   When a population is in Hardy-Weinberg equilibrium for a gene, it is not evolving for that gene, and allele frequencies for that gene will stay the same across generations.
 
 -   For a population to actually be in Hardy-Weinberg equilibrium, five things must be at least approximately true at once:
@@ -12,7 +14,7 @@
     
 These are often referred to as the Hardy-Weinberg assumptions.
 
-## Violation of HW assumptions
+### Violation of HW assumptions
 
 -   If the assumptions are not met for a gene, the population may evolve for that gene (the gene's allele frequencies may change).
 
@@ -24,14 +26,14 @@ These are often referred to as the Hardy-Weinberg assumptions.
     -   finite population size (genetic drift)
     -   natural selection
 
-## Evolution is the Norm
+### Evolution is the Norm
 
 -   In nature, populations are usually evolving.
 -   All of these populations are likely to be evolving for at least some of their genes.
 -   Evolution means that a population is changing in its genetic makeup over generations.
 -   Sometimes, this type of change is due to natural selection. Other times, it comes from migration of new organisms into the population, or from random events—the evolutionary "luck of the draw."
 
-## Hardy-Weinberg Equilibrium
+### Hardy-Weinberg Equilibrium
 
 What does it look like when a population is not evolving?
 
@@ -39,7 +41,7 @@ What does it look like when a population is not evolving?
 -   They will also satisfy the Hardy-Weinberg equation.
 -   Evolution is a change in allele frequencies in a population over time - so a population in Hardy-Weinberg equilibrium is not evolving.
 
-## Beetle example
+### Beetle example
 
 Imagine we have a large population of beetles.
 
@@ -48,18 +50,18 @@ Imagine we have a large population of beetles.
 -   Their colour is determined by the A gene.
 -   **Genotype**: AA and Aa beetles are dark grey, and aa beetles are light grey.
 
-## Allele Frequencies
+### Allele Frequencies
 
 Suppose the A allele has a frequency of 0.3, while the a allele has a frequency of 0.7.
 
 -   If a population is in Hardy-Weinberg equilibrium, genotype frequencies will be related to allele frequencies by the Hardy-Weinberg equation, which we will soon meet.
 -   So, we can predict the genotype frequencies we'd expect to see (if the population is in Hardy-Weinberg equilibrium) by plugging in allele frequencies as shown below:
 
-## Hardy Weinberg Equation
+### Hardy Weinberg Equation
 
 ![](images/hardy_weinberg1.png)
 
-## The next generation?
+### The next generation?
 
 Let's imagine that these are, in fact, the genotype frequencies we see in our beetle population:
 
@@ -69,17 +71,17 @@ $$9\% \text{AA}, \quad 42\% \text{Aa}, \quad 49\% \text{aa}$$
 -   Now, let's imagine that the beetles reproduce to make a next generation.
 -   What will the allele and genotype frequencies will be in that generation?
 
-## Assumptions made
+### Assumptions made
 
 -   **None of the genotypes is any better than the others at surviving or getting mates**. ie the frequency of A and a alleles in the pool of gametes (sperm and eggs) that meet to make the next
 
 -   **The beetles mate randomly (as opposed to, say, black beetles preferring other black beetles)**. ie reproduction is the result of two random events: selection of a sperm from the population's gene pool and selection of an egg from the same gene pool. The probability of getting any offspring genotype is just the probability of getting the egg and sperm combinations that produce that genotype.
 
-## The next generation
+### The next generation
 
 ![](images/hardy_weinberg2.png)
 
-## In summary
+**In summary**
 
 What we've just seen is the essence of Hardy-Weinberg equilibrium.
 
@@ -88,13 +90,13 @@ What we've just seen is the essence of Hardy-Weinberg equilibrium.
 
 there is no reason—in fact, no way—for allele and genotype frequencies to change from one generation to the next.
 
-## A population in Hardy-Weinberg equilibrium is not evolving
+### A population in Hardy-Weinberg equilibrium is not evolving
 
 -   In the absence of other factors, you can imagine this process repeating over and over, generation after generation, keeping allele and genotype frequencies the same.
 
 -   Since evolution is a change in allele frequencies in a population over generations, a population in Hardy-Weinberg equilibrium is, by definition, not evolving.
 
-## Is Hardy-Weinburg equilibrium realistic?
+### Is Hardy-Weinburg equilibrium realistic?
 
 -   Populations are usually not in Hardy-Weinberg equilibrium (at least, not for all of the genes in their genome).
 
@@ -102,7 +104,7 @@ there is no reason—in fact, no way—for allele and genotype frequencies to ch
 
 -   If a population’s allele and genotype frequencies are changing over generations (or if the allele and genotype frequencies don't match the predictions of the Hardy-Weinberg equation), the question is: why?
 
-## Hardy-Weinberg assumptions
+### Hardy-Weinberg assumptions
 
 -   **No mutation**. No new alleles are generated by mutation, nor are genes duplicated or deleted.
 -   **Random mating**. Organisms mate randomly with each other, with no preference for particular genotypes.
@@ -110,7 +112,7 @@ there is no reason—in fact, no way—for allele and genotype frequencies to ch
 -   **Very large population size**. The population should be effectively infinite in size.
 -   **No natural selection**. All alleles confer equal fitness (make organisms equally likely to survive and reproduce).
 
-## What if the assumptions are not met?
+### What if the assumptions are not met?
 
 -   If any one of these assumptions is not met, the population will not be in Hardy-Weinberg equilibrium.
 -   Instead, it may evolve: allele frequencies may change from one generation to the next.
@@ -125,7 +127,7 @@ We can think about Hardy-Weinberg equilibrium in two ways: for just one gene, or
 
 So, while a population may be in Hardy-Weinberg equilibrium for some genes (not evolving for those genes), it’s unlikely to be in Hardy-Weinberg equilibrium for all of its genes (not evolving at all).
 
-## Mechanisms of evolution : Mutation {.smaller}
+### Mechanisms of evolution : Mutation {.smaller}
 
 ![](images/hardy_weinburg3.png)
 
@@ -133,31 +135,31 @@ So, while a population may be in Hardy-Weinberg equilibrium for some genes (not 
 -   So, the impact of brand-new mutations on allele frequencies from one generation to the next is usually not large.
 -   However, natural selection acting on the results of a mutation can be a powerful mechanism of evolution!
 
-## Non-random mating. {.smaller}
+### Non-random mating. {.smaller}
 
 ![](images/hardy_weinburg4.png)
 
 In non-random mating, organisms may prefer to mate with others of the same genotype or of different genotypes. Non-random mating won't make allele frequencies in the population change by itself, though it can alter genotype frequencies. This keeps the population from being in Hardy-Weinberg equilibrium, but it’s debatable whether it counts as evolution, since the allele frequencies are staying the same.
 
-## Gene flow. {.smaller}
+### Gene flow. {.smaller}
 
 Gene flow involves the movement of genes into or out of a population, due to either the movement of individual organisms or their gametes (eggs and sperm, e.g., through pollen dispersal by a plant). Organisms and gametes that enter a population may have new alleles, or may bring in existing alleles but in different proportions than those already in the population. Gene flow can be a strong agent of evolution.
 
 ![](images/hardy_weinburg5.png)
 
-## Non-infinite population size (genetic drift). {.smaller}
+### Non-infinite population size (genetic drift). {.smaller}
 
 Genetic drift involves changes in allele frequency due to chance events – literally, "sampling error" in selecting alleles for the next generation. Drift can occur in any population of non-infinite size, but it has a stronger effect on small populations.
 
 ![](images/hardy_weinberg6.png)
 
-## Natural selection. {.smaller}
+### Natural selection. {.smaller}
 
 Finally, the most famous mechanism of evolution! Natural selection occurs when one allele (or combination of alleles of different genes) makes an organism more or less fit, that is, able to survive and reproduce in a given environment. If an allele reduces fitness, its frequency will tend to drop from one generation to the next.
 
 ![](images/hardy_weinberg7.png)
 
-## Example calculations
+### Example calculations
 
 ### Calculate allele frequencies from phenotype frequencies
 
@@ -181,43 +183,559 @@ We cannot calculate the allele frequencies knowing only the frequencies of the t
 
 If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be $p^2$, $2pq$ and $q^2$ respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele $q^2 = 5/15 = 0.333$. Hence $q=\sqrt{5/15} = 0.5774$. In turn, this means that $p = 1- q = 1 - 0.5774 = 0.4226$. Thus the frequency of the OO genotype $= p^2 = 0.179$ and that of the Ow genotype $= 2pq = 0.488$.
 
+## Hardy-Weinberg example one: hedgehog spines
 
 ```{r}
-pf = 0.8
-qf = 1-pf
+#| include: false
+source(here::here("_common.R"))
+```
 
-pm = 0.4
-qm = 1 - pm
+```{r, include = FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, echo = FALSE)
+```
+
+Suppose hedgehogs have a gene for spine colouration that has two alleles, A and a. Let allele A be dominant and give dark coloured spines, while allele a is recessive and gives light coloured spines.
+
+Hence there are two **phenotypes** - hedgehogs with dark spines and hedgehogs with light coloured spines.
+
+A sample of *N* = 50 hedgehogs is gathered, through arrivals at a local rescue centre. Of these it is found that 39 have dark spines and 11 have light spines. 
+
+What about the **genotypes** of these hedgehogs? Given that there are two alleles of this gene, and that each individual has two copies of the allele, three genotypes are possible: Homozygous AA, heterozygous Aa and homozygous aa. Further, the total number of alleles in the sample must be 2* _N_ = 100
+
+
+
+We know that the hedgehogs with light coloured spines must be homozygous in the recessive allele aa. If they had even a single copy of the dominant A allele, they would have dark coloured spines.
+
+The 39 dark coloured hedgehogs must have genotype AA or Aa, but we cannot tell from simple observation how many of each there are among all 39. 
+
+To determine the genotype counts among the dark hedgehogs, we send genetic material away to a genetics lab. They tell us that there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs. We know already that the other 11 hedgehogs, the ones that have light coloured spines, are of genotype aa, the only possible other genotype. So, in summary, our populations consists of
+ 
+
+| Genotype | Phenotype | Count |
+| :---------:| :---------: |:-----------:| 
+| AA       | dark      | 16 |
+| Aa       | dark      | 23 |
+| aa       | light     | 11 |.
+
+
+### Allele frequencies *p* and *q*
+
+:::{.callout-note title="Frequency"}
+In this context, 'frequency' means proportion and we will sometimes use the terms interchangeably. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as  p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one. 
+:::
+
+Nor do we know how many alleles of type A there are, and how many of type a there are among the total of 100 alleles altogether. We will find it more useful to think anyway not of the number of A or of a alleles in the sample, but of the *proportion* of all of them that are A and the proportion that are a. Following convention, we will use *p* to denote the proportion of all the alleles that is the dominant one, A in this case, and *q* to denote the proportion of all alleles that are the recessive allele (a, in this case). Since every allele is either A or a, we know that the two proportions must add up to 1:
+
+$$p+q = 1$$
+
+To determine each of p and q, we need to divide the total number of A alleles by the total number of alleles of either type. This latter number, we know, is 2N = 100, since each hedgehog has two alleles, either AA, Aa or aa. To determine the number of A alleles, we recall that each dark hedgehog that is homozygous AA will have two of these, while each hedgehog that is heterozygous Aa will have one.  Thus,
+
+$$
+\begin{align*}
+p&=\frac{\text{Total number of A alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 AA + Aa}{2N}\\
+&=\frac{2\times 16 + 23}{2\times 50}\\
+&=\frac{55}{100}\\
+&=0.55
+\end{align*}
+$$
+
+where, here, AA denotes the number of individuals with genotype AA, Aa the number with genotype Aa and aa the number with genotype aa. A similar calculation for the a allele yields:
+
+$$
+\begin{align*}
+q&=\frac{\text{Total number of a alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 aa + Aa}{2N}\\
+&=\frac{2\times 11 + 23}{2\times 50}\\
+&=\frac{45}{100}\\
+&=0.45
+\end{align*}
+$$
+We note that our values for p and q do add up to one, as they should..
+
+### Hardy-Weinberg expected values for the genotype counts
+
+So far, all the numberss observed or calculated are true for this population of hedgehogs, whether that is the number of each phenotype or genotype, or the allele propotions p and q.
+
+Now we calculate the genotype numbers we would *expect* if the Hardy-Weinberg assumptions hold. To imagine what this means, it helps here to think of the population of hedgehogs as arising from two big bags, one full of *N* male gametes, the other full of *N* female gametes. Each of the gametes will contain one copy of the chromosome on which our gene for spine colour sits (and also one copy of all the other chromosomes, but we can ignore them here). A proportion p of these gametes will have the A allele for our gene and a proportion q will have the a allele. This is true overall, and if the population is very large (another Hardy-Weinberg assumption) this will be separately true for both the female and the male gametes.  Each hedgehog arises from the union of one female and one male gamete. Under the Hardy-Weinberg assumption of random mating throughout the population, each of these gametes is chosen randomly from its respective bag. The probability that any female gamete drawn from its bag has allele A is p. The same is true for the male gamete. Hence the probability that a hedgehog in our population has genotype AA is p^2^. Hence the proportion of the population that we can *expect* to have this genotype is also p^2^, and hence too, the number of hedgehogs we would expect to have this genotype is this proportion multiplied by the total size N of the population. 
+
+Hence, if the Hardy-Weinberg assumptions hold, we would *expect* to have *N* x *p*^2^ = 50 x 0.55 x 0.55 = 15.125 homozygous AA hedgehogs.
+
+::: {.callout-note title="Meaning of the term 'expected' "}
+Note the usage of the word *expected*. Just because we say we *expect* 15.1 homozygous AA hedgehogs, that does not mean we would necessarily get exactly that many (even if fractional hedgehogs were possible!) even if the Hardy-Weinberg assumptions were met. It works probablistically. If a proportion p of the gametes of each sex contain allele A, then the probability that an individual hedgehog will have genotype AA is p^2^ = 0.303, assuming the H-W assumptions apply. In an infinitely large population of hedgehogs, the proportion that actually had that genotype would also be  *p*^2^, but in a finate population, especially one that was small, there would very likely be deviation eiather side of this *expected* proportion. In the same way, if we had a fair coin, we would *expect* to get heads roughly 50% 0f the time if we tossed it  a million or a squillion times, but would not be phased if we got a number slightly different from that when we tossed it a few times. Each toss could go either way.
+
+The thing is, how far off the *expected* number of AA alleles, coin tosses that turned up heads or whatever can we get in our *observed* numbers before we can no longer credibly hold on to our belief that the hedgehogs are in Hardy-Weinberg equilibrium or that the coin is not fair? 
+
+That is what we turn to next.
+:::
+
+
+The expected number of homozygous aa individuals would likewise be *N* x *q*^2^ = 50 x 0.45 x 0.45 = 10.125
+
+Heterozygous individuals can be formed by getting an A allele from the male gamete and an a allele from the female gamete, or the reverse. Either way, the probability of that happening if Hardy-Weinberg holds and the gametes are selected randomly from their respective bags is *pq*, so that the total probability of an individual being heterozygous is 2 *pq* and thus the *expected* number of heterozygous individuals would be *N* x 2 *pq* = 50 x 2 x 0.55 x 0.45 = 24.75
+
+::: {.callout-note title="Arithmetic check"}
+Check that sum of the expected numbers of the three genotypes is equal to the populations size *N* = 50.
+::: 
+
+So, in summary, the expected numbers for each genotype are:
+
+| Genotype | Calculation| Expected number *E* |
+| :---------:| :---------: |:-----------:| :-------------: |
+| AA         | *N* x *p*^2^ = 50 x 0.55 x 0.55 | 15.125 |
+| Aa         | *N* x 2 *pq* = 50 x 2 x 0.55 x 0.45 | 24.75 |
+| aa         | *N* x *q*^2^ = 50 x 0.45 x 0.45 | 10.125 |
+
+
+### Compare observed with expected numbers
+
+So now we have our *expected* counts *E* for the three genotypes, if the population is in Hardy-Weiberg equilibrium, that we can compare with the actual *observed* counts *O*:
+
+
+| Genotype | Phenotype | Observed count *O* | Expected count *E*|
+| :---------:| :---------: |:-----------:| :-------------: |
+| AA       | dark      | 16              | 15.125           |
+| Aa       | dark      | 23              | 24.75            |
+| aa       | light     | 11              | 10.125            |
+
+
+The observed and the expected countss for each genotype are not exactly equal, but we should not be surprised by that. Are they, though, so far apart that we can no longer credibly believe that this hedgehog population is in Hardy-Weinberg equilibrium for the gene for spine colouration? 
+
+To find out, we need to use a **Chi-Square Goodness of Fit Test**.
+
+### Chi-Square Goodness of Fit Test
+
+The idea of this test is, first,  to create a measure, the so-called chi-square statistic, of how far the observed genotype counts are from the expected counts, under a null hypothesis that the Hardy-Weinberg conditions are met and, second, to determine how likely it is that that difference would be as large as it is, or larger, if the null hypothesis were true.
+
+Let us calculate the Chi-square statistic, denoted as $\chi^2$. To do this we take the difference betwen the observed and expected number for each of the genotypes, we square this difference and then we divide by the expected number for the genotype. Then we add all these terms together:
+
+$$
+\begin{align*}
+\chi^2 &= {\frac{(O-E)^2}{E}}_\text{AA} + {\frac{(O-E)^2}{E}}_\text{Aa} + {\frac{(O-E)^2}{E}}_\text{aa}\\
+&=\frac{(16-15.125)^2}{15.125} +\frac{(23-24.75)^2}{24.75} + \frac{(11-10.125)^2}{10.125}\\
+&= 0.0506 + 0.124 + 0.076\\
+&= 0.250
+\end{align*}\\
+$$
+Note that this expression for $\chi^2$ is indeed a measure of how far the observed counts differ from the expected values, under the null of HW being true for this case. The more the observed counts differ from the expected values, the bigger $\chi^2$ becomes. If they were exactly equal to the expected values then $\chi^2$ would be equal to zero. Note too that $\chi^2$ can never be zero, since it is the sum of terms that must each be positive.
+
+This $\chi^2$ follows a distribution, known as a $\chi^2$ distribution for (in this case) 1 degree of freedom. It is plotted below in @fig-chi-square-pdf as a 'probability density function'. You may have met one of these before, for the normal distribution. The way to understand it is that the area under the curve between and two values of $\chi^2$ on the x-axis gives the probability of $\chi^2$ being in that range. In particular, the area under the curve to the right of a given value of $\chi^2$ gives the probability that $\chi^2$ would have that value, or greater. This probability is the famous p-value: the probability of gettng data as different from the null prediction as ours is, or more different, if the null were true. In this case that means the probability of getting a $\chi^2$ value, as big or bigger than the one we got.
+
+::: {.callout-note title="Degrees of freedom - optional"}
+
+**tldr**: In Hardy-Weinberg problems such as this, with two alleles and three genotypes, there is **one** degree of freedom.
+
+You see the term 'degrees of freedom' a lot in statistics. It refers to the number of independent ways that the data can deviate from the null. This opaque phrase translates as: the number of free dimensions in the observed data minus the number of free parameters fitted under the null. 
+
+Let us consider the residual values for each genotype - that is, the difference O-E, for each genotype, between the observed and expected values.
+
+There are three residuals, one for each genotype - so our 'free dimension' number is three
+
+However, these residuals must satisfy two constraints:
+
+* They sum to zero, because both sets of counts sum to *N*: 
+$$O_{AA} + O_{Aa} + O_{aa} - (E_{AA} +E_{Aa} +E{aa}) = 0$$
+* Because, from the observed allele counts, the observed and expected counts of A alleles agree exactly: 
+$$2(O_{AA} − E_{AA} + (O_{Aa} − E_{Aa}) = 0$$
+
+Three residuals with two constraints leaves one free residual, hence 1 df.
+:::
+
+```{r, echo = FALSE}
+#| label: fig-chi-square-pdf
+#| fig-cap: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of $\\chi^2$ is the probability of $\\chi^2$ being in that range. The area shaded blue is the area under the curve to the right of the $\\chi^2$ value of 0.25. This is the probability of getting a $\\chi^2$ value of 0.25 or greater, and thus is the probability of getting genotype counts as different, or more different, from the Hardy-Weinberg predictions as the ones we got
+
+ggplot() +
+  scale_x_continuous(limits=c(0,8), breaks = seq(0,8,1)) +
+  scale_y_continuous(limits=c(0,1.1), breaks = seq(0,1,0.5)) +
+  stat_function(
+    fun = dchisq,
+    args = list(df =1),
+    geom = "area",
+    xlim = c(0.25, 8),
+    fill = "steelblue",
+    alpha = 0.5
+  ) +
+  geom_function(fun = dchisq, args = list(df = 1), linewidth = 1) +
+  labs(x = bquote("Test statistic"~(chi^2)), y = "Density") +
+  # scale_x_continuous(limits=c(0,12), breaks = seq(0,12,1)) +
+  geom_segment(aes(x = 0.25, y = 0, xend = 0.25, yend = 1.0), colour = "red", linetype = "dashed") +
+  # scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  annotate(geom = "text", x = 1.1, y = 0.08, label = "p-value = 0.617", size = 3) +
+  annotate(geom = "text", x = .4, y = 1.0, label = "chi^2 == 0.25", parse = TRUE, hjust = 0) +
+  annotate(geom = "text", x = 4, y = 0.6, label = "Total area under the curve = 1\n  Area shaded blue = 0.617\nThis is the p-value") +
+  theme_cowplot()
+```
+For our data, we find $\chi^2$ = 0.25. The area under a $\chi^2$ curve for one degree of freedom, to the right of this value of $\chi^2$ is 0.617. We call this value the p-value of the the $\chi^2$ test: the probability of getting a $\chi^2$ value this big or bigger if the null were true. I'll repeat, this is the same thing as the probability of getting observed values as far or further from the expected values as oours were, if the null (Hardy-Winberg holds) were true.
+
+### Conclusion
+
+The p-value we get is 0.617. Remember that p is a probability, so can only have values in the range 0 to 1. Our p-value is (much) bigger than 0.05, the commonly used threshold (known as the significance level) for deciding whether or not to reject a null hypothesis. If p is less than the chosen signficance level, we reject the null. If it isn't we do not reject the null.  Here, p is much bigger than 0.05 so we emphatically do not reject the null. It is very likely that we could have got genotype counts as different as ours from the expected values predicted by Hardy-Weinberg equilibrium, even if all the assumptions of Hardy-Weinberg equlibrium are met.
+
+Thus our observations are consistent with Hardy-Weinberg. We find no evidence from the data that the hedgehog population is not in Hardy-Weinberg equilibrium for the spine colouration gene. That doesn't mean that it definitely *is* in H-W equilibrium. It just means we have no evidence from this data that it *isn't*.
+
+In the same way, if we tossed a coin 100 times and got 48 heads and 52 tails, that would not constitute evidence that the coin is not fair (that is, one for which heads and tails are equally likely) despite that we didn't get exactly the *expected* results of 50 heads and 50 tails. If the coin is fair the probability of getting 48 or fewer heads and 52 or more tails turns out to be 0.76, so getting the results we got is quite likely even if the coin is fair. On the other hand, if we got 30 heads and 70 tails, the probability of that is very, very small with a fair coin, so we would reject the null and decide that the coin is not fair.
+
+So, don't imagine that Hardy-Weinberg is not satisfied just because the observed countss of the different genotypes are not exactly the same as the *expected* values. The question is, by how much do they differ, and how likely would that be if Hardy-Weinberg holds. A chi-square analysis tells you that. 
+
+```{r, include = FALSE}
+trials <- 1000
+tosses <- 100
+a<- rbinom(trials,tosses,0.5)
+(sum(a<=30) + sum(a>=70))/trials
+
 ```
 
 
-```{r}
-p_pop = (pf + pm) / 2
-q_pop = (qf + qm) / 2
+### Doing the chi-square analysis using R - optional
+
+To actually calculate the $\chi^2$ statistic and p-value in a Hardy-Weinberg problem we would now almost always use software. Here is one way to do it using R.
+
+For this to work, you will need to have installed [R](https://cloud.r-project.org) and [RStudio](https://docs.posit.co/ide/user/download.html). Then, open RStudio.
+
+In the console pane (bottom left of the RStudio window) we can type in the following code, one line at a time. Don't bother with the comments, which are those lines that begin with a # symbol.
+
+```{r, echo = TRUE}
+# observed counts
+observed <- c(AA = 16, Aa =  23, aa =  11)   
+N <- sum(observed)
+
+# allele frequencies
+p <- (2 * observed["AA"] + observed["Aa"]) / (2 * N)
+q <- 1 - p
+
+# expected counts
+expected <- N * c(p^2, 2 * p * q, q^2)
+
+# calculate chi-squared (X2 )statistic
+X2 <- sum((observed - expected)^2 / expected)
+
+# calculate p-value
+pchisq(X2, df = 1, lower.tail = FALSE)
 ```
 
 
-```{r}
-p_pop^2
-2*p_pop*q_pop
-q_pop^2
-
-```
-
-gen 1
-```{r}
-pAA = pm*pf
-paa = qm *qf
-pAa = pm*qf + qm*pf
-pAA
-pAa
-paa
-
-```
+## Hardy-Weinberg example two: Eider ducks
 
 ```{r}
-
-
+#| include: false
+source(here::here("_common.R"))
 ```
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, echo = FALSE)
+```
+
+We assume here that you have already followed the previous exercise on hedgehog spine colouration.
+
+```{r, echo = FALSE}
+#| label: fig-eider-ducks
+#| fig-cap: "A male and female Eider. Source: RSPB"
+
+knitr::include_graphics(here::here("figures", "eider-ducks-m-f.jpg"))
+```
+
+An iconic study by Milne and Robertson [-@milne1965] used starch-gel electrophoresis to show that a population of more than 3000 Scottish Eider ducks (*Somateria mollissima*) at Forvie, by the estuary of the river Ythan in north-east Scotland, has two codominant alleles of a gene that codes for egg-white protein. One variant of the protein migrates quickly through the gel used in the electrophoresis and one migrates slowly. In the following, we use F to denote the allele that codes for the fast protein and S for the one that codes for the slow. (In the original paper, the alleles were named a and b).
+
+:::{.callout-note title = "Eider duck albumen polymorphism"}
+
+**Key details about the alleles and associated research**:
+
+* Alleles: The two primary alleles discovered through starch-gel electrophoresis are designated F (fast) and S (slow), referring to their migration speed during the process. (The researchers referred to the alleles as a and b.)
+* Genotypes: The polymorphism results in three phenotypes (genotypes): FF, FS, and SS. The genes are co-dominant so that the phenotype FS is phenotypically distinguishable from the genotype SS.
+* Population study: The Forvie colony in Scotland was used as a study site. It comprised two sub-populations. One, the so-called sedentary ducks that nested on the esturay side of the site and did not migrate annually, and two, the ducks that did migrate and nested on the seaward side of the site. Researchers compared the allele frequencies between these two groups and with eider duck populations from other areas, such as Vlieland (Netherlands). 
+* Behavioral Link: The research also investigated the potential link between these protein patterns and behavioural aspects, such as habitat preference for nesting sites, though no direct relationship was established in the Vlieland population study.
+
+:::
+
+### Questions
+
+Seveal questions about the birds can be answered by an analysis of the frequencies of the alleles F and S, around whether individual group of the Eider ducks are reproductively isolated from the other groups.
+
+In particular:
+
+1. Do the sedentary and migratory ducks at Forvie interbreed?
+2. Do the migratory ducks at Forvie interbreed with ducks at the other sites included in the study, in Scotland, the Orkneys and in the Netherlands?
+
+In this exercise, we will see how the researchers addressed question 1 by analysing allele frequencies of F and S for the migrant ducks at Forvie. 
+
+By studying the frequencies of the alleles F and S and comparing the results with the expectations under Hardy-Weinberg (HW) equilibrium, they could hope to establish whether this population of Eiders met the assumptions of HW - large population, random mating, no mutation, no natural selection and no gene flow in or out of the population. They already knew that the population was large, and most likely randomly mating within itself, and knew too that in the short term natural selection and mutation would have a minimal impact, so this analysis really addressed the question - was there evidence for gene flow in or out of this population. If no then the migratory ducks could be said to be reproductively isolated, not only from ducks at other sites that they might meet through migration, but also from the sedentary ducks on the other side of their own site.
+
+
+They studied 67 individual migratory ducks at Forvie and found
+
+| Genotype | Phenotype                                          | Observed Count     |
+|:---------|:---------------------------------------------------|:----------|
+| FF       | Fast moving ovalbumin variant synthesised          | 37        |
+| FS       | Fast and slow moving ovalbumin variant synthesised | 24        |
+| SS       | Slow moving ovalbumin variant synthesised          | 6         |
+
+**Is this population of ducks in Hardy-Weinberg equlibrium?** To answer that, we need to find out what counts would be *expected* under Hardy-Weinberg equilibrium, based on the probabilities that any individual would have any one of the three possible genotypes.
+
+### Calculation of frequencies of F and S alleles.
+
+Let us use *p* to denote the frequency of the F allele and *q* to denote the frequency of the S allele. 
+
+:::{.callout-note title="Frequency"}
+In this context, 'frequency' means proportion. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as  p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one. 
+:::
+
+We know
+
+$$
+\begin{align*}
+p&=\frac{\text{Total number of F alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 FF + FS}{2N}\\
+&=\frac{2\times 37 + 24}{2\times 67}\\
+&=\frac{98}{134}\\
+&=0.7313
+\end{align*}
+$$
+
+We know that $q = p-1 = 0.2687$, but let's caclulate it here from first principles just as we did for p, as a check on our arithmetic:
+
+$$
+\begin{align*}
+q&=\frac{\text{Total number of S alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 SS + FS}{2N}\\
+&=\frac{2\times 6 + 24}{2\times 67}\\
+&=\frac{36}{134}\\
+&=0.2687
+\end{align*}
+$$
+
+Note that $p + q = 1$, as they must. There are two alleles, so their respective proportions must add up to one.
+
+### Calculate expected number of each genotype under H-W
+
+| Genotype | Expected frequency |   |   | Expected count *E* |   |   |
+|:---|:---|:---|:---|:---|:---|:---|
+| FF | *p*^2^ | = 0.7313 x 0.7313 | = 0.5349 | *N* x *p*^2^ | = 67 x 0.5349 | = 35.84 |
+| FS | 2 *pq* | = 2 x 0.7313 x 0.2687 | = 0.3930 | *N* x 2 *pq* | = 67 x 0.3930 | = 26.33 |
+| SS | *q*^2^ | = 0.2687 x 0.2687 | = 0.07218 | *N* x *q*^2^ | = 67 x 0.07218 | = 4.84 |
+
+
+Note that $p^2 + 2pq + q^2 = 1$, as must also be the case. There are three genotypes, so their respective proportions under HW (or any other scenario) must add up to 1.
+
+### Compare observed and expected numbers
+
+| Genotype | Observed count  | Expected count  |
+|:--------:|:---------------:|:---------------:|
+|   FF.    |       37        |      35.84      |
+|   FS.    |       24        |      26.33      |
+|   SS.    |       6\.       |      4.84.      |
+
+These look very similar. It looks as though the duck population is in Hardy-Weinberg equilibrium for this gene. To check, we carry out a Chi-square goodness of fit test, with one degree of freedom
+
+```{r, echo = TRUE}
+# observed counts
+observed <- c(AA = 37, Aa =  24, aa =  6)   
+N <- sum(observed)
+
+# allele frequencies
+p <- (2 * observed["AA"] + observed["Aa"]) / (2 * N)
+q <- 1 - p
+```
+
+```{r, echo = FALSE}
+cat("Allele Frequencies:\n")
+cat(sprintf("p (F allele) = %.4f\n", p))
+cat(sprintf("q (S allele) = %.4f\n", q))
+cat(sprintf("p + q = %.4f\n\n", p + q))
+```
+```{r, echo = TRUE}
+# Expected genotype frequencies under HW
+expected_frequencies <- c(p^2, 2 * p * q, q^2)
+```
+
+```{r, echo = FALSE}
+cat("Expected genotype Frequencies:\n")
+cat(sprintf("p^2 (FF genotype) = %.4f\n", p^2))
+cat(sprintf("2pq (FS genotype) = %.4f\n", 2*p*q))
+cat(sprintf("q^2 (SS genotype) = %.4f\n", q^2))
+cat(sprintf("p^2 + 2pq + q^2 = %.4f\n\n", p^2 + 2*p*q + q^2))
+```
+
+
+```{r, echo = TRUE}
+# expected counts
+expected <- N * c(p^2, 2 * p * q, q^2)
+```
+
+```{r, echo = FALSE}
+cat(sprintf("Observed counts: "))
+cat(sprintf("%.0f", observed))
+cat(sprintf("\n\n"))
+cat(sprintf("Expected counts: "))
+cat(sprintf("%.2f", expected))
+```
+
+```{r, echo = TRUE}
+# calculate chi-squared (X2 )statistic
+X2 <- sum((observed - expected)^2 / expected)
+```
+
+```{r, echo = FALSE}
+cat(sprintf("χ² statistic: %.4f\n", X2))
+```
+
+```{r, echo = TRUE}
+# calculate p-value
+p_value <- pchisq(X2, df = 1, lower.tail = FALSE)
+```
+
+```{r, echo = FALSE}
+cat(sprintf("p-value: %.4f\n", p_value))
+```
+
+@fig-chi-square-pdf-eider shows what this results looks like:
+
+```{r, echo = FALSE}
+#| label: fig-chi-square-pdf-eider
+#| fig-cap: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of $\\chi^2$ is the probability of $\\chi^2$ being in that range. The area shaded blue is the area under the curve to the right of the $\\chi^2$ value of 0.524. This is the probsbility of getting a $\\chi^2$ value of 0.524 or greater, and thus is the probability of getting genotype numbers as different, or more different, from the Hardy-Weinberg predictions as the ones we got
+
+ggplot() +
+  scale_x_continuous(limits=c(0,8), breaks = seq(0,8,1)) +
+  scale_y_continuous(limits=c(0,1.1), breaks = seq(0,1,0.5)) +
+  stat_function(
+    fun = dchisq,
+    args = list(df =1),
+    geom = "area",
+    xlim = c(0.524, 8),
+    fill = "steelblue",
+    alpha = 0.5
+  ) +
+  geom_function(fun = dchisq, args = list(df = 1), linewidth = 1) +
+  labs(x = bquote("Test statistic"~(chi^2)), y = "Density") +
+  # scale_x_continuous(limits=c(0,12), breaks = seq(0,12,1)) +
+  geom_segment(aes(x = 0.524, y = 0, xend = 0.524, yend = 1.0), colour = "red", linetype = "dashed") +
+  # scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  annotate(geom = "text", x = 1.3, y = 0.07, label = "p-value = 0.469", size = 3) +
+  annotate(geom = "text", x = .6, y = 1.0, label = "chi^2 == 0.524", parse = TRUE, hjust = 0) +
+  annotate(geom = "text", x = 4, y = 0.6, label = "Total area under the curve = 1\n  Area shaded blue = 0.469\nThis is the p-value") +
+  theme_cowplot()
+```
+
+### Conclusion
+
+The Chi-square goodness of fit test gives a p-value of 0.469. This is much greater than 0.05, so we do not reject the null hypothesis, which is that the migratory Eider duck population at Forvie is in Hardy-Weinberg equilibrium. We would normally expect this for any large outbreeding population but this result tells us in particular that the migratory ducks at Forvie are not interbreeding with the sedentary Eider ducks on the other side of the same site, or with Eider ducks at any other colony. If mutation or natural selection are occurring (they must be, at some pace or other) then their effects must be small.
+
+
+
+```{r, include = FALSE}
+# Hardy-Weinberg Equilibrium Chi-Squared Test
+# Eider duck protein polymorphism data
+
+# Observed genotype counts
+obs_FF <- 37
+obs_FS <- 24
+obs_SS <- 6
+N <- obs_FF + obs_FS + obs_SS  # Total individuals = 67
+
+# Step 1: Calculate allele frequencies
+total_alleles <- 2 * N
+freq_F <- (2 * obs_FF + obs_FS) / total_alleles  # p
+freq_S <- (obs_FS + 2 * obs_SS) / total_alleles  # q
+
+cat("Allele Frequencies:\n")
+cat(sprintf("p (F allele) = %.4f\n", freq_F))
+cat(sprintf("q (S allele) = %.4f\n", freq_S))
+cat(sprintf("p + q = %.4f\n\n", freq_F + freq_S))
+
+# Step 2: Calculate expected genotype frequencies under HWE
+exp_FF <- N * freq_F^2
+exp_FS <- N * 2 * freq_F * freq_S
+exp_SS <- N * freq_S^2
+
+cat("Expected Genotype Counts (under HWE):\n")
+cat(sprintf("FF: %.2f\n", exp_FF))
+cat(sprintf("FS: %.2f\n", exp_FS))
+cat(sprintf("SS: %.2f\n\n", exp_SS))
+
+# Step 3: Chi-squared test using chisq.test()
+observed <- c(obs_FF, obs_FS, obs_SS)
+expected <- c(exp_FF, exp_FS, exp_SS)
+
+# Create a summary table
+results_table <- data.frame(
+  Genotype = c("FF", "FS", "SS"),
+  Observed = observed,
+  Expected = round(expected, 2),
+  Difference = observed - expected,
+  Chi_sq_component = (observed - expected)^2 / expected
+)
+
+cat("Chi-Squared Analysis Table:\n")
+print(results_table)
+cat("\n")
+
+# Perform chi-squared test
+# Note: We use df = 1 because we estimated 1 parameter (p) from the data
+chi_test <- chisq.test(observed, p = expected/N, rescale.p = TRUE)
+
+cat("Chi-Squared Test Results:\n")
+cat(sprintf("χ² statistic: %.4f\n", chi_test$statistic))
+cat(sprintf("Degrees of freedom: %d\n", chi_test$parameter))
+cat(sprintf("P-value: %.4f\n\n", chi_test$p.value))
+
+# Alternative: Manual calculation
+chi_sq_manual <- sum((observed - expected)^2 / expected)
+p_value_manual <- pchisq(chi_sq_manual, df = 1, lower.tail = FALSE)
+
+cat("Manual Calculation (for verification):\n")
+cat(sprintf("χ² statistic: %.4f\n", chi_sq_manual))
+cat(sprintf("P-value (df=1): %.4f\n\n", p_value_manual))
+
+# Conclusion
+alpha <- 0.05
+critical_value <- qchisq(1 - alpha, df = 1)
+
+cat("Statistical Decision:\n")
+cat(sprintf("Significance level (α): %.2f\n", alpha))
+cat(sprintf("Critical value (χ²₀.₀₅,₁): %.3f\n", critical_value))
+
+if (chi_sq_manual < critical_value) {
+  cat("\nConclusion: Fail to reject the null hypothesis.\n")
+  cat("The population appears to be in Hardy-Weinberg equilibrium.\n")
+} else {
+  cat("\nConclusion: Reject the null hypothesis.\n")
+  cat("The population shows significant deviation from Hardy-Weinberg equilibrium.\n")
+}
+```
+
+## Is Christmas under threat?
+
+Please advise Santa as to whether his population of magic flying reindeer are in danger :
+
+Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying  reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!
+
+Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.
+
+The reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.
+
+Among Santa’s herd, the genotype numbers are:
+
+FF: 20
+FS: 79
+SS:22
+
+Calculate the frequencies p and q of the alleles F and S
+
+Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.
+
+Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.
+
+On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.
+
+Then, tell us, is Christmas as we know it safe?
+
+You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.
+
+
+
+
+
+
+
 
 

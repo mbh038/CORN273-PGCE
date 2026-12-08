@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>7&nbsp; Heterozygosity – CORN273 Population Genetics and Community Ecology</title>
+<title>5&nbsp; Heterozygosity – CORN273 Population Genetics and Community Ecology</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -31,7 +31,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../notebooks/genetic-drift.html" rel="next">
-<link href="../notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.html" rel="prev">
+<link href="../notebooks/hardy-weinberg/hardy-weinberg.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -110,7 +110,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/heterozygosity.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Heterozygosity</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../notebooks/heterozygosity.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Heterozygosity</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -161,44 +161,32 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../notebooks/hardy-weinberg/hardy-weinberg_example.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example one: hedgehog spines</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example two: Eider ducks</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../notebooks/heterozygosity.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notebooks/genetic-drift.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notebooks/metapopulations.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notebooks/PVA/PVA.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../notebooks/PVA/PVA_grizzly.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
   </div>
 </li>
     </ul>
@@ -211,11 +199,11 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#genotype-of-rare-alleles" id="toc-genotype-of-rare-alleles" class="nav-link active" data-scroll-target="#genotype-of-rare-alleles"><span class="header-section-number">7.1</span> Genotype of rare alleles</a></li>
-  <li><a href="#focus-on-heterozygosity" id="toc-focus-on-heterozygosity" class="nav-link" data-scroll-target="#focus-on-heterozygosity"><span class="header-section-number">7.2</span> Focus on heterozygosity</a></li>
-  <li><a href="#general-expression-for-heterozygositiy" id="toc-general-expression-for-heterozygositiy" class="nav-link" data-scroll-target="#general-expression-for-heterozygositiy"><span class="header-section-number">7.3</span> General expression for heterozygositiy</a></li>
-  <li><a href="#calculating-heterozgysoities" id="toc-calculating-heterozgysoities" class="nav-link" data-scroll-target="#calculating-heterozgysoities"><span class="header-section-number">7.4</span> Calculating heterozgysoities</a></li>
-  <li><a href="#is-christmas-under-threat" id="toc-is-christmas-under-threat" class="nav-link" data-scroll-target="#is-christmas-under-threat"><span class="header-section-number">7.5</span> Is Christmas under threat?</a></li>
+  <li><a href="#genotype-of-rare-alleles" id="toc-genotype-of-rare-alleles" class="nav-link active" data-scroll-target="#genotype-of-rare-alleles"><span class="header-section-number">5.1</span> Genotype of rare alleles</a></li>
+  <li><a href="#focus-on-heterozygosity" id="toc-focus-on-heterozygosity" class="nav-link" data-scroll-target="#focus-on-heterozygosity"><span class="header-section-number">5.2</span> Focus on heterozygosity</a></li>
+  <li><a href="#general-expression-for-heterozygositiy" id="toc-general-expression-for-heterozygositiy" class="nav-link" data-scroll-target="#general-expression-for-heterozygositiy"><span class="header-section-number">5.3</span> General expression for heterozygositiy</a></li>
+  <li><a href="#calculating-heterozgysoities" id="toc-calculating-heterozgysoities" class="nav-link" data-scroll-target="#calculating-heterozgysoities"><span class="header-section-number">5.4</span> Calculating heterozgysoities</a></li>
+  <li><a href="#is-christmas-under-threat" id="toc-is-christmas-under-threat" class="nav-link" data-scroll-target="#is-christmas-under-threat"><span class="header-section-number">5.5</span> Is Christmas under threat?</a></li>
   </ul>
 </nav>
     </div>
@@ -224,7 +212,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Heterozygosity</span></h1>
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Heterozygosity</span></h1>
 </div>
 
 
@@ -242,7 +230,7 @@ window.Quarto = {
 
 
 <p>For a gene with two alleles A and a, with frequenceeis p and q = 1-p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p<sup>2</sup> for AA, q<sup>2</sup> for aa and 2pq for Aa.</p>
-<p>It is instructive to see how these frequencies vary for different values of p, as shown in <a href="#fig-heterozygosity" class="quarto-xref">Figure&nbsp;<span>7.1</span></a></p>
+<p>It is instructive to see how these frequencies vary for different values of p, as shown in <a href="#fig-heterozygosity" class="quarto-xref">Figure&nbsp;<span>5.1</span></a></p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-heterozygosity" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -251,28 +239,28 @@ window.Quarto = {
 <img src="heterozygosity_files/figure-html/fig-heterozygosity-1.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-heterozygosity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7.1: The variation under HWE of the split between homoygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5
+Figure&nbsp;5.1: The variation under HWE of the split between homoygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 <p>Note that the heterozygosity is maximised when the dominant and recessive alleles are more less equally common i e, when p = q.</p>
-<section id="genotype-of-rare-alleles" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="genotype-of-rare-alleles"><span class="header-section-number">7.1</span> Genotype of rare alleles</h2>
+<section id="genotype-of-rare-alleles" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="genotype-of-rare-alleles"><span class="header-section-number">5.1</span> Genotype of rare alleles</h2>
 <p>Whwn one allele is very rare the it mostly exists in heterozygotes and not in homozygotes.</p>
 <p>Suppose the allele a has frequency q and that q is very small, and therefore p, the frequency of the other allele is very big In that case. The ratio of the heterozygotes Aa to the homozygotes aa of the rate allele is given by</p>
 <p><span class="math display">\[
 \frac{2pq}{q^2} = \frac{2p}{q} \approx \frac{2}{q}
 \]</span> where we have used the approximation <span class="math inline">\(2p \approx 2\)</span>, which is true when q is very small and so p is cloe to 1. When q = 0.01, then the allele a is about 200 times more likely to be in a heterozygote than in a homezygote, and if q = 0.001 then this ratio climbs to about 2000. Hence we see that rare alleles mostly find themselves in heterozygotes, and thus their fate is bound up with the issue of dominance - is a dominant, is A dominant or are they codominant? The answe will affect the evolutionary fitness of the individual.</p>
 </section>
-<section id="focus-on-heterozygosity" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="focus-on-heterozygosity"><span class="header-section-number">7.2</span> Focus on heterozygosity</h2>
+<section id="focus-on-heterozygosity" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="focus-on-heterozygosity"><span class="header-section-number">5.2</span> Focus on heterozygosity</h2>
 <p>When investigating compliance or not with Hardy-Weinberg equilibrium, it is sufficient to consider only the heterozygosity of a popolulation, and to ignore the homozygotes. THis is because knowing the frequency of one group tells you the frequency of the other.</p>
 <p>Moreover, heterozygosity tends to fall in small, inbreeding populations, so its value can be a useful indicator for that.</p>
 </section>
-<section id="general-expression-for-heterozygositiy" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="general-expression-for-heterozygositiy"><span class="header-section-number">7.3</span> General expression for heterozygositiy</h2>
+<section id="general-expression-for-heterozygositiy" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="general-expression-for-heterozygositiy"><span class="header-section-number">5.3</span> General expression for heterozygositiy</h2>
 <p>If a gene has <span class="math inline">\(k\)</span> alleles, with frequencies p, q, r, s etc we can say that after random mating, the genotype frequencies of homozygotes at that locus will be p<sup>2</sup>, q<sup>2</sup> and so on, allowing us to define the homozygosity at a locus as</p>
 <p><span class="math display">\[
 G = \sum_{i=1}^k p_i^2
@@ -292,15 +280,15 @@ H = 1 - G =1 - \sum_{i=1}^k p_i^2 = 1- (p^2 + q^2)
 <img src="heterozygosity_files/figure-html/fig-prop-het-1.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-prop-het-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7.2: The proportion of a
+Figure&nbsp;5.2: The proportion of a
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="calculating-heterozgysoities" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="calculating-heterozgysoities"><span class="header-section-number">7.4</span> Calculating heterozgysoities</h2>
+<section id="calculating-heterozgysoities" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="calculating-heterozgysoities"><span class="header-section-number">5.4</span> Calculating heterozgysoities</h2>
 <p>A gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2.</p>
 <ol type="1">
 <li>Calculate the heterozygosity of this gene at this locus.</li>
@@ -344,8 +332,8 @@ H = 1-(p^2 + q^2) = 1 - (0.2^2 + 0.8^2) = 0.32
 </table>
 <p>What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?</p>
 </section>
-<section id="is-christmas-under-threat" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="is-christmas-under-threat"><span class="header-section-number">7.5</span> Is Christmas under threat?</h2>
+<section id="is-christmas-under-threat" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="is-christmas-under-threat"><span class="header-section-number">5.5</span> Is Christmas under threat?</h2>
 <p>Please advise Santa as to whether his population of magic flying reindeer are in danger :</p>
 <p>Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!</p>
 <p>Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.</p>
@@ -782,13 +770,13 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.html" class="pagination-link" aria-label="Hardy-Weinberg example two: Eider ducks">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Hardy-Weinberg example two: Eider ducks</span></span>
+      <a href="../notebooks/hardy-weinberg/hardy-weinberg.html" class="pagination-link" aria-label="Hardy-Weinberg Equilibrium">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Hardy-Weinberg Equilibrium</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../notebooks/genetic-drift.html" class="pagination-link" aria-label="Genetic drift">
-        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Genetic drift</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Genetic drift</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

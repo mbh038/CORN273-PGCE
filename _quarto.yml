@@ -10,8 +10,8 @@ book:
     - notebooks/speciation/speciation-presentation.qmd
     - notebooks/darwins-lizards/darwins-lizards.qmd
     - notebooks/hardy-weinberg/hardy-weinberg.qmd
-    - notebooks/hardy-weinberg/hardy-weinberg_example.qmd
-    - notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.qmd
+    # - notebooks/hardy-weinberg/hardy-weinberg_example.qmd
+    # - notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.qmd
     - notebooks/heterozygosity.qmd
     - notebooks/genetic-drift.qmd
     - notebooks/metapopulations.qmd
