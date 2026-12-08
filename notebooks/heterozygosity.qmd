@@ -9,5 +9,120 @@ source(here::here("_common.R"))
 knitr::opts_chunk$set(message = FALSE, warning = FALSE, echo = FALSE)
 ```
 
+For a gene with two alleles A and a, with frequenceeis p and q = 1-p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p^2^ for AA, q^2^ for aa and 2pq for Aa.
+
+It is instructive to see how these frequencies vary for different values of p, as shown in @fig-heterozygosity
+
+```{r}
+p<-seq(0,1,0.01)
+q<-1-p
+
+AA <- p^2
+Aa <- 2*p*q
+aa <- q^2
+
+allele_freqs <- data.frame(freqA = p, freqa = q)
+genotypes <-data.frame(freqA = p, freqa = q,freqAA = AA, freqAa = Aa, freqaa = aa) |>
+  pivot_longer(3:5, names_to = "genotype", values_to = "frequency")
+
+heterozygosity <-data.frame(freqA = p, freqa = q,freqAA = AA, freqAa = Aa, freqaa = aa, ratio = Aa/aa)
+```
+
+```{r}
+#| label: fig-heterozygosity
+#| fig-cap: "The variation under HWE of the split between homoygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5"
+genotypes |>
+  ggplot(aes(x = freqA, y = frequency, colour = genotype)) +
+  geom_line() +
+  scale_x_continuous(
+    name = "Allele frequency (p)",
+    limits = c(0, 1),
+    breaks = seq(0, 1, by = 0.2),
+    sec.axis = sec_axis(
+      transform = ~ 1 - .,
+      name = "Allele frequency (q = 1 - p)",
+      breaks = seq(0, 1, by = 0.2)
+    )
+  ) +
+  labs(y = "Genotype frequency") +
+  annotate(geom = "text", x = 0.08, y = 0.95, label = "aa %~% q^2", parse = TRUE) +
+  annotate(geom = "text", x = 0.92, y = 0.95, label = "AA %~% p^2", parse = TRUE) +
+  annotate(geom = "text", x = 0.5, y = 0.55, label = "Aa ~ 2pq") +
+  theme_bw() +
+  theme(legend.position = "none")
+```
+
+
+Note that the heterozygosity is maximised when the dominant and recessive alleles are more less equally common i e, when p = q.
+
+## Genotype of rare alleles
+
+Whwn one allele is very rare the it mostly exists in heterozygotes and not in homozygotes.
+
+Suppose the allele a has frequency q and that q is very small, and therefore p, the frequency of the other allele is very big In that case. The  ratio of the heterozygotes Aa to the homozygotes aa of the rate allele is given by
+
+$$
+\frac{2pq}{q^2} = \frac{2p}{q} \approx \frac{2}{q}
+$$
+where we have used the approximation $2p \approx 2$, which is true when q is very small and so p is cloe to 1. When q = 0.01, then the allele a is about 200 times more likely to be in a heterozygote than in a homezygote, and if q = 0.001 then this ratio climbs to about 2000. Hence we see that rare alleles mostly find themselves in heterozygotes, and thus their fate is bound up with the issue of dominance - is a dominant, is A dominant or are they codominant? The answe will affect the evolutionary fitness of the individual.
+
+
+## Focus on heterozygosity
+
+When investigating compliance or not with Hardy-Weinberg equilibrium, it is sufficient to consider only the heterozygosity of a popolulation, and to ignore the homozygotes. THis is because knowing the frequency of one group tells you the frequency of the other.
+
+Moreover, heterozygosity tends to fall in small, inbreeding populations, so its value can be a useful indicator for that.
+
+## General expression for heterozygositiy
+
+If a gene has $k$ alleles, with frequencies p, q, r, s etc we can say that after random mating, the genotype frequencies of homozygotes at that locus will be p^2^, q^2^ and so on, allowing us to define the homozygosity at a locus as
+
+$$
+G = \sum_{i=1}^k p_i^2
+$$
+where the sum is over the k alleles, and we are summing the squared values of each of the allele frequencies. Every individual that isn't a homozygote must be a heterozygote, so we can define the heterozygosity at a locus as 
+
+$$
+H = 1 - G =1 - \sum_{i=1}^k p_i^2
+$$
+
+
+
+
+```{r}
+#| label: fig-prop-het
+#| fig-cap: "The proportion of a "
+
+heterozygosity |>
+  ggplot(aes(x = freqA, y = ratio)) +
+  geom_line() +
+  scale_x_continuous(
+    name = "Allele frequency (p)",
+    limits = c(0, 1),
+    breaks = seq(0, 1, by = 0.2),
+    sec.axis = sec_axis(
+      transform = ~ 1 - .,
+      name = "Allele frequency (q = 1 - p)",
+      breaks = seq(0, 1, by = 0.2)
+    )
+  ) +
+  labs(y = bquote('2pq /'~q^2)) +
+  
+  theme_bw()
+```
+
+## Calculating heterozgysoities
+
+A gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2. 
+
+Calculate the heterozygosity of this gene at this locus. 
+Calculate the ratio of the proportion of heterozygotes Aa to homozygotes aa
+
+Now repeat these calculations supposing that the gene frequences were
+* p = 0.9, q = 0.1
+* p = 0.99, q = 0.01
+
+What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?
+
 
 

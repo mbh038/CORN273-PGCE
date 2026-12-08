@@ -20,6 +20,40 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -173,26 +207,32 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../notebooks/heterozygosity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Heterozygosity</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../notebooks/genetic-drift.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Genetic drift</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/metapopulations.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Metapoplations</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/PVA/PVA.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Population Viability Analysis (PVA)</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../notebooks/PVA/PVA_grizzly.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Grizzly bear PVA example</span></span></a>
   </div>
 </li>
     </ul>
@@ -394,7 +434,7 @@ window.Quarto = {
 </section>
 <section id="mechanisms-of-evolution-mutation" class="level2 smaller" data-number="4.16">
 <h2 class="smaller anchored" data-number="4.16" data-anchor-id="mechanisms-of-evolution-mutation"><span class="header-section-number">4.16</span> Mechanisms of evolution : Mutation</h2>
-<p><img src="images/hardy weinburg3.png" class="img-fluid"></p>
+<p><img src="images/hardy_weinburg3.png" class="img-fluid"></p>
 <ul>
 <li>Mutation is the original source of all genetic variation, but the mutation rate for most organisms is pretty low.</li>
 <li>So, the impact of brand-new mutations on allele frequencies from one generation to the next is usually not large.</li>
@@ -403,13 +443,13 @@ window.Quarto = {
 </section>
 <section id="non-random-mating." class="level2 smaller" data-number="4.17">
 <h2 class="smaller anchored" data-number="4.17" data-anchor-id="non-random-mating."><span class="header-section-number">4.17</span> Non-random mating.</h2>
-<p><img src="images/hardy weinburg4.png" class="img-fluid"></p>
+<p><img src="images/hardy_weinburg4.png" class="img-fluid"></p>
 <p>In non-random mating, organisms may prefer to mate with others of the same genotype or of different genotypes. Non-random mating won’t make allele frequencies in the population change by itself, though it can alter genotype frequencies. This keeps the population from being in Hardy-Weinberg equilibrium, but it’s debatable whether it counts as evolution, since the allele frequencies are staying the same.</p>
 </section>
 <section id="gene-flow." class="level2 smaller" data-number="4.18">
 <h2 class="smaller anchored" data-number="4.18" data-anchor-id="gene-flow."><span class="header-section-number">4.18</span> Gene flow.</h2>
 <p>Gene flow involves the movement of genes into or out of a population, due to either the movement of individual organisms or their gametes (eggs and sperm, e.g., through pollen dispersal by a plant). Organisms and gametes that enter a population may have new alleles, or may bring in existing alleles but in different proportions than those already in the population. Gene flow can be a strong agent of evolution.</p>
-<p><img src="images/hardy weinburg5.png" class="img-fluid"></p>
+<p><img src="images/hardy_weinburg5.png" class="img-fluid"></p>
 </section>
 <section id="non-infinite-population-size-genetic-drift." class="level2 smaller" data-number="4.19">
 <h2 class="smaller anchored" data-number="4.19" data-anchor-id="non-infinite-population-size-genetic-drift."><span class="header-section-number">4.19</span> Non-infinite population size (genetic drift).</h2>
@@ -425,13 +465,67 @@ window.Quarto = {
 <h2 data-number="4.21" class="anchored" data-anchor-id="example-calculations"><span class="header-section-number">4.21</span> Example calculations</h2>
 <section id="calculate-allele-frequencies-from-phenotype-frequencies" class="level3" data-number="4.21.1">
 <h3 data-number="4.21.1" class="anchored" data-anchor-id="calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.21.1</span> Calculate allele frequencies from phenotype frequencies</h3>
-<p>Suppose in tigers there is a gene for fur colour with alleles <em>O</em> and <em>w</em>, <em>O</em> being dominant and <em>w</em> being recessive. Individuals with genotype <em>AA</em> or <em>Aw</em> have orange fur, while only those individuals that are homozygous in the recessive gene <em>ww</em> have white fur.</p>
+<p>Suppose in tigers there is a gene for fur colour with alleles <em>O</em> and <em>w</em>, <em>O</em> being dominant and <em>w</em> being recessive. Individuals with genotype <em>OO</em> or <em>Ow</em> have orange fur, while only those individuals that are homozygous in the recessive gene <em>ww</em> have white fur.</p>
 <p>Consider a small population of 15 of these tigers, 10 of which have orange fur, while 5 have white fur.</p>
-<p>!. What are the possible genotypes of the orange tigers? 2. What are the possible genotypes of the white tigers?</p>
 <ol type="1">
-<li><p>What are the allele frequencies? That is, for the fur colour gene, what proportion of the alleles in the population is the dominant type <em>W</em> and what proportion is the recessive type <em>w</em></p></li>
-<li><p>If this population was in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes <em>AA</em>, <em>Aw</em> and <em>ww</em>?</p></li>
+<li>What are the possible genotypes of the orange tigers?</li>
 </ol>
+<p>They could be either homozygous OO or heterozygous Ow, since O is the dominant allele</p>
+<ol start="2" type="1">
+<li>What are the possible genotypes of the white tigers?</li>
+</ol>
+<p>THey must be homozygous ww, since w is the recessive allele.</p>
+<ol start="3" type="1">
+<li>Can we calculate the allele frequencies? That is, for the fur colour gene, what proportion of the alleles in the population is the dominant type <em>O</em> and what proportion is the recessive type <em>w</em></li>
+</ol>
+<p>We cannot calculate the allele frequencies knowing only the frequencies of the two phenotypes orange and white, since we do not know how many of the orange tigers are homozygous OO or heterozygous Ow. Their appearances will be the same.</p>
+<ol start="4" type="1">
+<li>If this population were in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes <em>OO</em>, <em>Ow</em> and <em>ww</em>?</li>
+</ol>
+<p>If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be <span class="math inline">\(p^2\)</span>, <span class="math inline">\(2pq\)</span> and <span class="math inline">\(q^2\)</span> respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele <span class="math inline">\(q^2 = 5/15 = 0.333\)</span>. Hence <span class="math inline">\(q=\sqrt{5/15} = 0.5774\)</span>. In turn, this means that <span class="math inline">\(p = 1- q = 1 - 0.5774 = 0.4226\)</span>. Thus the frequency of the OO genotype <span class="math inline">\(= p^2 = 0.179\)</span> and that of the Ow genotype <span class="math inline">\(= 2pq = 0.488\)</span>.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>pf <span class="ot">=</span> <span class="fl">0.8</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>qf <span class="ot">=</span> <span class="dv">1</span><span class="sc">-</span>pf</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>pm <span class="ot">=</span> <span class="fl">0.4</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>qm <span class="ot">=</span> <span class="dv">1</span> <span class="sc">-</span> pm</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>p_pop <span class="ot">=</span> (pf <span class="sc">+</span> pm) <span class="sc">/</span> <span class="dv">2</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>q_pop <span class="ot">=</span> (qf <span class="sc">+</span> qm) <span class="sc">/</span> <span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>p_pop<span class="sc">^</span><span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.36</code></pre>
+</div>
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="dv">2</span><span class="sc">*</span>p_pop<span class="sc">*</span>q_pop</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.48</code></pre>
+</div>
+<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>q_pop<span class="sc">^</span><span class="dv">2</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.16</code></pre>
+</div>
+</div>
+<p>gen 1</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>pAA <span class="ot">=</span> pm<span class="sc">*</span>pf</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>paa <span class="ot">=</span> qm <span class="sc">*</span>qf</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>pAa <span class="ot">=</span> pm<span class="sc">*</span>qf <span class="sc">+</span> qm<span class="sc">*</span>pf</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>pAA</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.32</code></pre>
+</div>
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>pAa</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.56</code></pre>
+</div>
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>paa</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.12</code></pre>
+</div>
+</div>
 
 
 </section>

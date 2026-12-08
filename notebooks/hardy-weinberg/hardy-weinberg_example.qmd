@@ -23,7 +23,7 @@ We know that the hedgehogs with light coloured spines must be homozygous in the 
 
 The 39 dark coloured hedgehogs must have genotype AA or Aa, but we cannot tell from simple observation how many of each there are among all 39. 
 
-To determine the genotype counts among the dark hedgehogs, we send genetic material away to a genetic sequencing lab.They tell us that there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs. We know already that the other 11 hedgehogs, the ones that have light coloured spines, are of genotype aa, the only psossibl other genotype. So, in summary, our populations consists of
+To determine the genotype counts among the dark hedgehogs, we send genetic material away to a genetics lab. They tell us that there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs. We know already that the other 11 hedgehogs, the ones that have light coloured spines, are of genotype aa, the only possible other genotype. So, in summary, our populations consists of
  
 
 | Genotype | Phenotype | Count |

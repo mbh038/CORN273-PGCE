@@ -127,7 +127,7 @@ So, while a population may be in Hardy-Weinberg equilibrium for some genes (not 
 
 ## Mechanisms of evolution : Mutation {.smaller}
 
-![](images/hardy%20weinburg3.png)
+![](images/hardy_weinburg3.png)
 
 -   Mutation is the original source of all genetic variation, but the mutation rate for most organisms is pretty low.
 -   So, the impact of brand-new mutations on allele frequencies from one generation to the next is usually not large.
@@ -135,7 +135,7 @@ So, while a population may be in Hardy-Weinberg equilibrium for some genes (not 
 
 ## Non-random mating. {.smaller}
 
-![](images/hardy%20weinburg4.png)
+![](images/hardy_weinburg4.png)
 
 In non-random mating, organisms may prefer to mate with others of the same genotype or of different genotypes. Non-random mating won't make allele frequencies in the population change by itself, though it can alter genotype frequencies. This keeps the population from being in Hardy-Weinberg equilibrium, but it’s debatable whether it counts as evolution, since the allele frequencies are staying the same.
 
@@ -143,7 +143,7 @@ In non-random mating, organisms may prefer to mate with others of the same genot
 
 Gene flow involves the movement of genes into or out of a population, due to either the movement of individual organisms or their gametes (eggs and sperm, e.g., through pollen dispersal by a plant). Organisms and gametes that enter a population may have new alleles, or may bring in existing alleles but in different proportions than those already in the population. Gene flow can be a strong agent of evolution.
 
-![](images/hardy%20weinburg5.png)
+![](images/hardy_weinburg5.png)
 
 ## Non-infinite population size (genetic drift). {.smaller}
 
@@ -161,12 +161,63 @@ Finally, the most famous mechanism of evolution! Natural selection occurs when o
 
 ### Calculate allele frequencies from phenotype frequencies
 
-Suppose in tigers there is a gene for fur colour with alleles *O* and *w*, *O* being dominant and *w* being recessive. Individuals with genotype *AA* or *Aw* have orange fur, while only those individuals that are homozygous in the recessive gene *ww* have white fur.
+Suppose in tigers there is a gene for fur colour with alleles *O* and *w*, *O* being dominant and *w* being recessive. Individuals with genotype *OO* or *Ow* have orange fur, while only those individuals that are homozygous in the recessive gene *ww* have white fur.
 
 Consider a small population of 15 of these tigers, 10 of which have orange fur, while 5 have white fur.
 
-!. What are the possible genotypes of the orange tigers? 2. What are the possible genotypes of the white tigers?
+1. What are the possible genotypes of the orange tigers? 
 
-1.  What are the allele frequencies? That is, for the fur colour gene, what proportion of the alleles in the population is the dominant type *W* and what proportion is the recessive type *w*
+They could be either homozygous OO or heterozygous Ow, since O is the dominant allele
 
-2.  If this population was in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes *AA*, *Aw* and *ww*?
+2. What are the possible genotypes of the white tigers?
+
+THey must be homozygous ww, since w is the recessive allele.
+
+3.  Can we calculate the allele frequencies? That is, for the fur colour gene, what proportion of the alleles in the population is the dominant type *O* and what proportion is the recessive type *w*
+
+We cannot calculate the allele frequencies knowing only the frequencies of the two phenotypes orange and white, since we do not know how many of the orange tigers are homozygous OO or heterozygous Ow. Their appearances will be the same.
+
+4. If this population were in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes *OO*, *Ow* and *ww*?
+
+If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be $p^2$, $2pq$ and $q^2$ respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele $q^2 = 5/15 = 0.333$. Hence $q=\sqrt{5/15} = 0.5774$. In turn, this means that $p = 1- q = 1 - 0.5774 = 0.4226$. Thus the frequency of the OO genotype $= p^2 = 0.179$ and that of the Ow genotype $= 2pq = 0.488$.
+
+
+```{r}
+pf = 0.8
+qf = 1-pf
+
+pm = 0.4
+qm = 1 - pm
+```
+
+
+```{r}
+p_pop = (pf + pm) / 2
+q_pop = (qf + qm) / 2
+```
+
+
+```{r}
+p_pop^2
+2*p_pop*q_pop
+q_pop^2
+
+```
+
+gen 1
+```{r}
+pAA = pm*pf
+paa = qm *qf
+pAa = pm*qf + qm*pf
+pAA
+pAa
+paa
+
+```
+
+```{r}
+
+
+```
+
+

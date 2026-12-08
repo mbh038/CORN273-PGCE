@@ -112,7 +112,7 @@ Note that $p^2 + 2pq + q^2 = 1$, as must also be the case. There are three genot
 |   FS.    |       24        |      26.33      |
 |   SS.    |       6\.       |      4.84.      |
 
-These look very similar. It looks as though the duck population is in Hardy-Weinberg equilibrium. To check, we carry out a Chi-square goodness of fit test, with one degree of freedom
+These look very similar. It looks as though the duck population is in Hardy-Weinberg equilibrium for this gene. To check, we carry out a Chi-square goodness of fit test, with one degree of freedom
 
 ```{r, echo = TRUE}
 # observed counts
