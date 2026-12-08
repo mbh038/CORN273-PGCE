@@ -2,9 +2,7 @@
 
 ## The assummptions of Hardy-Weinberg Equilibrium
 
--   When a population is in Hardy-Weinberg equilibrium for a gene, it is not evolving for that gene, and allele frequencies for that gene will stay the same across generations.
-
--   For a population to actually be in Hardy-Weinberg equilibrium, five things must be at least approximately true at once:
+When a population is in Hardy-Weinberg equilibrium for a gene, it is not evolving for that gene, and allele frequencies for that gene will stay the same across generations. For a population to actually be in Hardy-Weinberg equilibrium, five things must be at least approximately true at once:
 
     -   no mutation
     -   random mating
@@ -16,9 +14,7 @@ These are often referred to as the Hardy-Weinberg assumptions.
 
 ### Violation of HW assumptions
 
--   If the assumptions are not met for a gene, the population may evolve for that gene (the gene's allele frequencies may change).
-
--   Reasons for evolution correspond to violations of different Hardy-Weinberg assumptions. They are:
+If the assumptions are not met for a gene, the population may evolve for that gene (the gene's allele frequencies may change). Reasons for evolution correspond to violations of different Hardy-Weinberg assumptions. They are:
 
     -   mutation
     -   non-random mating
@@ -45,7 +41,7 @@ What does it look like when a population is not evolving?
 
 Imagine we have a large population of beetles.
 
--   This population is infinitely large. Or, at least, large enough that it can be treated as such.
+This population is infinitely large. Or, at least, large enough that it can be treated as such.
 -   **Phenotype**: The beetles of our infinitely large population come in two colours, dark grey and light grey.
 -   Their colour is determined by the A gene.
 -   **Genotype**: AA and Aa beetles are dark grey, and aa beetles are light grey.
@@ -118,7 +114,7 @@ there is no reason—in fact, no way—for allele and genotype frequencies to ch
 -   Instead, it may evolve: allele frequencies may change from one generation to the next.
 -   Allele and genotype frequencies within a single generation may also fail to satisfy the Hardy-Weinberg equation
 
-## Would all genes satisfy H-W? {.smaller}
+### Would all genes satisfy H-W? {.smaller}
 
 We can think about Hardy-Weinberg equilibrium in two ways: for just one gene, or for all the genes in the genome.
 
@@ -159,7 +155,7 @@ Finally, the most famous mechanism of evolution! Natural selection occurs when o
 
 ![](images/hardy_weinberg7.png)
 
-### Example calculations
+### Example calculation: Tiger colour
 
 ### Calculate allele frequencies from phenotype frequencies
 
@@ -183,7 +179,7 @@ We cannot calculate the allele frequencies knowing only the frequencies of the t
 
 If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be $p^2$, $2pq$ and $q^2$ respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele $q^2 = 5/15 = 0.333$. Hence $q=\sqrt{5/15} = 0.5774$. In turn, this means that $p = 1- q = 1 - 0.5774 = 0.4226$. Thus the frequency of the OO genotype $= p^2 = 0.179$ and that of the Ow genotype $= 2pq = 0.488$.
 
-## Hardy-Weinberg example one: hedgehog spines
+## Hardy-Weinberg example: hedgehog spines
 
 ```{r}
 #| include: false
@@ -201,8 +197,6 @@ Hence there are two **phenotypes** - hedgehogs with dark spines and hedgehogs wi
 A sample of *N* = 50 hedgehogs is gathered, through arrivals at a local rescue centre. Of these it is found that 39 have dark spines and 11 have light spines. 
 
 What about the **genotypes** of these hedgehogs? Given that there are two alleles of this gene, and that each individual has two copies of the allele, three genotypes are possible: Homozygous AA, heterozygous Aa and homozygous aa. Further, the total number of alleles in the sample must be 2* _N_ = 100
-
-
 
 We know that the hedgehogs with light coloured spines must be homozygous in the recessive allele aa. If they had even a single copy of the dominant A allele, they would have dark coloured spines.
 
@@ -715,9 +709,11 @@ The reindeer have two alleles for the flight gene X. These are F and S. Animals 
 
 Among Santa’s herd, the genotype numbers are:
 
-FF: 20
-FS: 79
-SS:22
+|Genotype|Phenotype|Count|
+|:---:|:---:|:---:|
+|FF| Flying | 20 |
+|FS| Not flying| 79 |
+|SS| Not flying| 22|
 
 Calculate the frequencies p and q of the alleles F and S
 
