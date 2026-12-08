@@ -215,6 +215,7 @@ window.Quarto = {
   <li><a href="#focus-on-heterozygosity" id="toc-focus-on-heterozygosity" class="nav-link" data-scroll-target="#focus-on-heterozygosity"><span class="header-section-number">7.2</span> Focus on heterozygosity</a></li>
   <li><a href="#general-expression-for-heterozygositiy" id="toc-general-expression-for-heterozygositiy" class="nav-link" data-scroll-target="#general-expression-for-heterozygositiy"><span class="header-section-number">7.3</span> General expression for heterozygositiy</a></li>
   <li><a href="#calculating-heterozgysoities" id="toc-calculating-heterozgysoities" class="nav-link" data-scroll-target="#calculating-heterozgysoities"><span class="header-section-number">7.4</span> Calculating heterozgysoities</a></li>
+  <li><a href="#is-christmas-under-threat" id="toc-is-christmas-under-threat" class="nav-link" data-scroll-target="#is-christmas-under-threat"><span class="header-section-number">7.5</span> Is Christmas under threat?</a></li>
   </ul>
 </nav>
     </div>
@@ -279,6 +280,10 @@ G = \sum_{i=1}^k p_i^2
 <p><span class="math display">\[
 H = 1 - G =1 - \sum_{i=1}^k p_i^2
 \]</span></p>
+<p>FOr a gene twith two alleles with frequencies p and q, rh heterozygosity is given by:</p>
+<p><span class="math display">\[
+H = 1 - G =1 - \sum_{i=1}^k p_i^2 = 1- (p^2 + q^2)
+\]</span></p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-prop-het" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -297,9 +302,62 @@ Figure&nbsp;7.2: The proportion of a
 <section id="calculating-heterozgysoities" class="level2" data-number="7.4">
 <h2 data-number="7.4" class="anchored" data-anchor-id="calculating-heterozgysoities"><span class="header-section-number">7.4</span> Calculating heterozgysoities</h2>
 <p>A gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2.</p>
-<p>Calculate the heterozygosity of this gene at this locus. Calculate the ratio of the proportion of heterozygotes Aa to homozygotes aa</p>
-<p>Now repeat these calculations supposing that the gene frequences were * p = 0.9, q = 0.1 * p = 0.99, q = 0.01</p>
+<ol type="1">
+<li>Calculate the heterozygosity of this gene at this locus.</li>
+<li>Calculate the ratio of the proportion of heterozygotes Aa to homozygotes aa if HWE applies</li>
+</ol>
+<p>Answer:</p>
+<p><span class="math display">\[
+H = 1-(p^2 + q^2) = 1 - (0.2^2 + 0.8^2) = 0.32
+\]</span></p>
+<p>The ratio of heterozygous Aa to homozygous aa is given by</p>
+<p><span class="math display">\[
+\frac{2pq}{q^2} = \frac{2p}{q} =\frac{2\times 0.8}{0.2} = 8
+\]</span></p>
+<p>Now repeat these calculations supposing that the gene frequencies were * p = 0.9, q = 0.1 * p = 0.99, q = 0.01</p>
+<p>For all three allele frequencies we find</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>p</th>
+<th>q</th>
+<th>Ratio Aa/aa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.8</td>
+<td>0.2</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>0.9</td>
+<td>0.1</td>
+<td>18</td>
+</tr>
+<tr class="odd">
+<td>0.99</td>
+<td>0.01</td>
+<td>198</td>
+</tr>
+</tbody>
+</table>
 <p>What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?</p>
+</section>
+<section id="is-christmas-under-threat" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="is-christmas-under-threat"><span class="header-section-number">7.5</span> Is Christmas under threat?</h2>
+<p>Please advise Santa as to whether his population of magic flying reindeer are in danger :</p>
+<p>Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!</p>
+<p>Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.</p>
+<p>The reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.</p>
+<p>Among Santa’s herd, the genotype numbers are:</p>
+<p>FF: 20 FS: 79 SS:22</p>
+<p>Calculate the frequencies p and q of the alleles F and S</p>
+<p>Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.</p>
+<p>Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.</p>
+<p>On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.</p>
+<p>Then, tell us, is Christmas as we know it safe?</p>
+<p>You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.</p>
 
 
 </section>

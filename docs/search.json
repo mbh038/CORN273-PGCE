@@ -784,7 +784,7 @@
     "href": "notebooks/heterozygosity.html#general-expression-for-heterozygositiy",
     "title": "7  Heterozygosity",
     "section": "7.3 General expression for heterozygositiy",
-    "text": "7.3 General expression for heterozygositiy\nIf a gene has \\(k\\) alleles, with frequencies p, q, r, s etc we can say that after random mating, the genotype frequencies of homozygotes at that locus will be p2, q2 and so on, allowing us to define the homozygosity at a locus as\n\\[\nG = \\sum_{i=1}^k p_i^2\n\\] where the sum is over the k alleles, and we are summing the squared values of each of the allele frequencies. Every individual that isn’t a homozygote must be a heterozygote, so we can define the heterozygosity at a locus as\n\\[\nH = 1 - G =1 - \\sum_{i=1}^k p_i^2\n\\]\n\n\n\n\n\n\n\n\nFigure 7.2: The proportion of a",
+    "text": "7.3 General expression for heterozygositiy\nIf a gene has \\(k\\) alleles, with frequencies p, q, r, s etc we can say that after random mating, the genotype frequencies of homozygotes at that locus will be p2, q2 and so on, allowing us to define the homozygosity at a locus as\n\\[\nG = \\sum_{i=1}^k p_i^2\n\\] where the sum is over the k alleles, and we are summing the squared values of each of the allele frequencies. Every individual that isn’t a homozygote must be a heterozygote, so we can define the heterozygosity at a locus as\n\\[\nH = 1 - G =1 - \\sum_{i=1}^k p_i^2\n\\]\nFOr a gene twith two alleles with frequencies p and q, rh heterozygosity is given by:\n\\[\nH = 1 - G =1 - \\sum_{i=1}^k p_i^2 = 1- (p^2 + q^2)\n\\]\n\n\n\n\n\n\n\n\nFigure 7.2: The proportion of a",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Heterozygosity</span>"
     ]
@@ -794,7 +794,17 @@
     "href": "notebooks/heterozygosity.html#calculating-heterozgysoities",
     "title": "7  Heterozygosity",
     "section": "7.4 Calculating heterozgysoities",
-    "text": "7.4 Calculating heterozgysoities\nA gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2.\nCalculate the heterozygosity of this gene at this locus. Calculate the ratio of the proportion of heterozygotes Aa to homozygotes aa\nNow repeat these calculations supposing that the gene frequences were * p = 0.9, q = 0.1 * p = 0.99, q = 0.01\nWhat does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?",
+    "text": "7.4 Calculating heterozgysoities\nA gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2.\n\nCalculate the heterozygosity of this gene at this locus.\nCalculate the ratio of the proportion of heterozygotes Aa to homozygotes aa if HWE applies\n\nAnswer:\n\\[\nH = 1-(p^2 + q^2) = 1 - (0.2^2 + 0.8^2) = 0.32\n\\]\nThe ratio of heterozygous Aa to homozygous aa is given by\n\\[\n\\frac{2pq}{q^2} = \\frac{2p}{q} =\\frac{2\\times 0.8}{0.2} = 8\n\\]\nNow repeat these calculations supposing that the gene frequencies were * p = 0.9, q = 0.1 * p = 0.99, q = 0.01\nFor all three allele frequencies we find\n\n\n\np\nq\nRatio Aa/aa\n\n\n\n\n0.8\n0.2\n8\n\n\n0.9\n0.1\n18\n\n\n0.99\n0.01\n198\n\n\n\nWhat does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Heterozygosity</span>"
+    ]
+  },
+  {
+    "objectID": "notebooks/heterozygosity.html#is-christmas-under-threat",
+    "href": "notebooks/heterozygosity.html#is-christmas-under-threat",
+    "title": "7  Heterozygosity",
+    "section": "7.5 Is Christmas under threat?",
+    "text": "7.5 Is Christmas under threat?\nPlease advise Santa as to whether his population of magic flying reindeer are in danger :\nClimate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!\nYour job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.\nThe reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.\nAmong Santa’s herd, the genotype numbers are:\nFF: 20 FS: 79 SS:22\nCalculate the frequencies p and q of the alleles F and S\nCalculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.\nCompare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.\nOn the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.\nThen, tell us, is Christmas as we know it safe?\nYou can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Heterozygosity</span>"
     ]
@@ -804,7 +814,7 @@
     "href": "notebooks/genetic-drift.html",
     "title": "8  Genetic drift",
     "section": "",
-    "text": "8.1 Marbles in a jar example\nSee Wikipedia\nN&lt;- 10\npopulation &lt;- tibble(ID = 1:(2*N), allele = c(rep(\"blue\", N), rep(\"red\",N)), value=c(rep(0,N),rep(1,N)))\ngeneration&lt;-0\nnew_population&lt;-slice_sample(population,n=nrow(population), replace = TRUE)\nn_red &lt;- sum(new_population$value)\nwhile (n_red&gt;0 & n_red&lt;2*N){\n  generation &lt;- generation + 1\n  n_red &lt;- sum(new_population$value)\n  print(paste(generation, n_red))\n  new_population&lt;-slice_sample(new_population,n=nrow(population), replace = TRUE)\n}\n\n[1] \"1 12\"\n[1] \"2 7\"\n[1] \"3 7\"\n[1] \"4 9\"\n[1] \"5 7\"\n[1] \"6 5\"\n[1] \"7 5\"\n[1] \"8 2\"\n[1] \"9 0\"",
+    "text": "8.1 Marbles in a jar example\nSee Wikipedia\nN&lt;- 10\npopulation &lt;- tibble(ID = 1:(2*N), allele = c(rep(\"blue\", N), rep(\"red\",N)), value=c(rep(0,N),rep(1,N)))\ngeneration&lt;-0\nnew_population&lt;-slice_sample(population,n=nrow(population), replace = TRUE)\nn_red &lt;- sum(new_population$value)\nwhile (n_red&gt;0 & n_red&lt;2*N){\n  generation &lt;- generation + 1\n  n_red &lt;- sum(new_population$value)\n  print(paste(generation, n_red))\n  new_population&lt;-slice_sample(new_population,n=nrow(population), replace = TRUE)\n}\n\n[1] \"1 6\"\n[1] \"2 8\"\n[1] \"3 10\"\n[1] \"4 10\"\n[1] \"5 8\"\n[1] \"6 5\"\n[1] \"7 5\"\n[1] \"8 2\"\n[1] \"9 2\"\n[1] \"10 2\"\n[1] \"11 2\"\n[1] \"12 1\"\n[1] \"13 2\"\n[1] \"14 1\"\n[1] \"15 0\"",
     "crumbs": [
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Genetic drift</span>"
     ]
