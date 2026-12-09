@@ -257,7 +257,7 @@ window.Quarto = {
   <li><a href="#example-calculation-tiger-colour" id="toc-example-calculation-tiger-colour" class="nav-link" data-scroll-target="#example-calculation-tiger-colour"><span class="header-section-number">4.1.20</span> Example calculation: Tiger colour</a></li>
   <li><a href="#calculate-allele-frequencies-from-phenotype-frequencies" id="toc-calculate-allele-frequencies-from-phenotype-frequencies" class="nav-link" data-scroll-target="#calculate-allele-frequencies-from-phenotype-frequencies"><span class="header-section-number">4.1.21</span> Calculate allele frequencies from phenotype frequencies</a></li>
   </ul></li>
-  <li><a href="#hardy-weinberg-example-hedgehog-spines" id="toc-hardy-weinberg-example-hedgehog-spines" class="nav-link" data-scroll-target="#hardy-weinberg-example-hedgehog-spines"><span class="header-section-number">4.2</span> Hardy-Weinberg example: hedgehog spines</a>
+  <li><a href="#sec-hedgehog-spine-colours" id="toc-sec-hedgehog-spine-colours" class="nav-link" data-scroll-target="#sec-hedgehog-spine-colours"><span class="header-section-number">4.2</span> Hardy-Weinberg example: hedgehog spines</a>
   <ul class="collapse">
   <li><a href="#allele-frequencies-p-and-q" id="toc-allele-frequencies-p-and-q" class="nav-link" data-scroll-target="#allele-frequencies-p-and-q"><span class="header-section-number">4.2.1</span> Allele frequencies <em>p</em> and <em>q</em></a></li>
   <li><a href="#hardy-weinberg-expected-values-for-the-genotype-counts" id="toc-hardy-weinberg-expected-values-for-the-genotype-counts" class="nav-link" data-scroll-target="#hardy-weinberg-expected-values-for-the-genotype-counts"><span class="header-section-number">4.2.2</span> Hardy-Weinberg expected values for the genotype counts</a></li>
@@ -477,8 +477,8 @@ window.Quarto = {
 <p>If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be <span class="math inline">\(p^2\)</span>, <span class="math inline">\(2pq\)</span> and <span class="math inline">\(q^2\)</span> respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele <span class="math inline">\(q^2 = 5/15 = 0.333\)</span>. Hence <span class="math inline">\(q=\sqrt{5/15} = 0.5774\)</span>. In turn, this means that <span class="math inline">\(p = 1- q = 1 - 0.5774 = 0.4226\)</span>. Thus the frequency of the OO genotype <span class="math inline">\(= p^2 = 0.179\)</span> and that of the Ow genotype <span class="math inline">\(= 2pq = 0.488\)</span>.</p>
 </section>
 </section>
-<section id="hardy-weinberg-example-hedgehog-spines" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="hardy-weinberg-example-hedgehog-spines"><span class="header-section-number">4.2</span> Hardy-Weinberg example: hedgehog spines</h2>
+<section id="sec-hedgehog-spine-colours" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="sec-hedgehog-spine-colours"><span class="header-section-number">4.2</span> Hardy-Weinberg example: hedgehog spines</h2>
 <p>Suppose hedgehogs have a gene for spine colouration that has two alleles, A and a. Let allele A be dominant and give dark coloured spines, while allele a is recessive and gives light coloured spines.</p>
 <p>Hence there are two <strong>phenotypes</strong> - hedgehogs with dark spines and hedgehogs with light coloured spines.</p>
 <p>A sample of <em>N</em> = 50 hedgehogs is gathered, through arrivals at a local rescue centre. Of these it is found that 39 have dark spines and 11 have light spines.</p>
@@ -1142,7 +1142,8 @@ q &amp;= 1-p = 0.508
 </table>
 <p>You should now carry out a Chi-squared goodness of fit test that will compare the observed with the expected counts, using a null hypothesis that th observed counts are consistent with the expected counts. You can do this in RStudio by downloading the R script <code>HWE.R</code>, changing to the observed genotype counts, and running it in RStudio. To do that, select thw whole script and press Ctrl-Enter (Windows) or Cmd-Enter (Mac).</p>
 <p><a href="../../scripts/HWE.R" download="HWE.R">Download the HWE.R script</a></p>
-<p>You should find that the Chi-squared statistic is 11.3 and the the p-value is 0.000758, which is much less than 0.5. Thus, at the 5% significance level we can condidently reject the null hypothesis tha the reindeer are in HWE. Santa is right to be worried ,and so should we be!</p>
+<p>If you want to calculate the Chi-squared statistic manually yourself, see how it is done in the example on hedgehog spine colouration in <a href="#sec-hedgehog-spine-colours" class="quarto-xref"><span>Section 4.2</span></a></p>
+<p>You should find that the Chi-squared statistic is 11.3 and that the p-value is 0.000758, which is much less than 0.5. Thus, at the 5% significance level we can condidently reject the null hypothesis tha the reindeer are in HWE. Santa is right to be worried ,and so should we be!</p>
 </div>
 </div>
 

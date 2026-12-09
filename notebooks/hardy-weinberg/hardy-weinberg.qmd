@@ -179,7 +179,7 @@ We cannot calculate the allele frequencies knowing only the frequencies of the t
 
 If the population is in Hardy-Weinberg equilibirium, then the expected frequencies of the three genotypes OO, Ow and ww would be $p^2$, $2pq$ and $q^2$ respectively, where p and q are the frequencies of the O allele and the w allele. We do know that 5 of the 15 tigers have white fur, and thus that the frequency under HWE of the ww allele $q^2 = 5/15 = 0.333$. Hence $q=\sqrt{5/15} = 0.5774$. In turn, this means that $p = 1- q = 1 - 0.5774 = 0.4226$. Thus the frequency of the OO genotype $= p^2 = 0.179$ and that of the Ow genotype $= 2pq = 0.488$.
 
-## Hardy-Weinberg example: hedgehog spines
+## Hardy-Weinberg example: hedgehog spines {#sec-hedgehog-spine-colours}
 
 ```{r}
 #| include: false
@@ -756,7 +756,9 @@ You should now carry out a Chi-squared goodness of fit test that will compare th
 
 [Download the HWE.R script](/scripts/HWE.R){download="HWE.R"}
 
-You should find that the Chi-squared statistic is 11.3 and the the p-value is 0.000758, which is much less than 0.5. Thus, at the 5% significance level we can condidently reject the null hypothesis tha the reindeer are in HWE. Santa is right to be worried ,and so should we be!
+If you want to calculate the Chi-squared statistic manually yourself, see how it is done in the example on hedgehog spine colouration in @sec-hedgehog-spine-colours
+
+You should find that the Chi-squared statistic is 11.3 and that the p-value is 0.000758, which is much less than 0.5. Thus, at the 5% significance level we can condidently reject the null hypothesis tha the reindeer are in HWE. Santa is right to be worried ,and so should we be!
 :::
 
 
