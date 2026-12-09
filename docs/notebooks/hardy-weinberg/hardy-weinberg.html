@@ -846,7 +846,7 @@ p&amp;=\frac{\text{Total number of F alleles}}{\text{Total number of alleles}}\\
 &amp;=0.7313
 \end{align*}
 \]</span></p>
-<p>We know that <span class="math inline">\(q = p-1 = 0.2687\)</span>, but let’s caclulate it here from first principles just as we did for p, as a check on our arithmetic:</p>
+<p>We know that <span class="math inline">\(q = p-1 = 0.2687\)</span>, but let’s calculate it here from first principles just as we did for p, as a check on our arithmetic:</p>
 <p><span class="math display">\[
 \begin{align*}
 q&amp;=\frac{\text{Total number of S alleles}}{\text{Total number of alleles}}\\
@@ -1085,6 +1085,43 @@ Figure&nbsp;4.3: A Chi-square probability density function for one degree of fre
 </ul>
 <p>Then, tell us, is Christmas as we know it safe?</p>
 <p>You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.</p>
+<p>:::{.callout-note title=“Solution to Santa’s problem}</p>
+<p><strong>Allele Frequencies</strong></p>
+<p>First we note that there are <span class="math inline">\(N = 121\)</span> reindeer and so <span class="math inline">\(2N = 242\)</span> alleles altogether</p>
+<p><span class="math display">\[
+\begin{align*}
+p &amp;= \frac{2\times FF + FS}{2\times N} = \frac{2\times 20 + 79}{242} = 0.492\\
+q &amp;= 1-p = 0.508
+\end{align*}
+\]</span></p>
+<p><strong>Expected genotype numbers under HWE</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Genotype</th>
+<th style="text-align: center;">HWE expected frequency</th>
+<th style="text-align: center;">HWE expected number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">FF</td>
+<td style="text-align: center;"><span class="math inline">\(p^2\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(N\times p^2\)</span> = <span class="math inline">\(121\times 0.492^2\)</span> = 29.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">FS</td>
+<td style="text-align: center;"><span class="math inline">\(2pq\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(N\times 2pq\)</span> = <span class="math inline">\(121\times 2\times 0.492\times 0.508\)</span> = 60.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">SS</td>
+<td style="text-align: center;"><span class="math inline">\(q^2\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(N\times q^2\)</span> = <span class="math inline">\(121\times 0.508^2\)</span> = 31.2</td>
+</tr>
+</tbody>
+</table>
+<p>:::</p>
 
 
 </section>

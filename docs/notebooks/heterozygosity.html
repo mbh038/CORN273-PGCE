@@ -202,7 +202,7 @@ window.Quarto = {
   <li><a href="#genotype-of-rare-alleles" id="toc-genotype-of-rare-alleles" class="nav-link active" data-scroll-target="#genotype-of-rare-alleles"><span class="header-section-number">5.1</span> Genotype of rare alleles</a></li>
   <li><a href="#focus-on-heterozygosity" id="toc-focus-on-heterozygosity" class="nav-link" data-scroll-target="#focus-on-heterozygosity"><span class="header-section-number">5.2</span> Focus on heterozygosity</a></li>
   <li><a href="#general-expression-for-heterozygositiy" id="toc-general-expression-for-heterozygositiy" class="nav-link" data-scroll-target="#general-expression-for-heterozygositiy"><span class="header-section-number">5.3</span> General expression for heterozygositiy</a></li>
-  <li><a href="#calculating-heterozgysoities" id="toc-calculating-heterozgysoities" class="nav-link" data-scroll-target="#calculating-heterozgysoities"><span class="header-section-number">5.4</span> Calculating heterozgysoities</a></li>
+  <li><a href="#calculating-heterozygosities" id="toc-calculating-heterozygosities" class="nav-link" data-scroll-target="#calculating-heterozygosities"><span class="header-section-number">5.4</span> Calculating heterozygosities</a></li>
   </ul>
 </nav>
     </div>
@@ -228,7 +228,7 @@ window.Quarto = {
 </header>
 
 
-<p>For a gene with two alleles A and a, with frequenceeis p and q = 1-p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p<sup>2</sup> for AA, q<sup>2</sup> for aa and 2pq for Aa.</p>
+<p>For a gene with two alleles A and a, with frequenceeis p and q = 1 - p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p<sup>2</sup> for AA, q<sup>2</sup> for aa and 2pq for Aa.</p>
 <p>It is instructive to see how these frequencies vary for different values of p, as shown in <a href="#fig-heterozygosity" class="quarto-xref">Figure&nbsp;<span>5.1</span></a></p>
 <div class="cell">
 <div class="cell-output-display">
@@ -238,13 +238,13 @@ window.Quarto = {
 <img src="heterozygosity_files/figure-html/fig-heterozygosity-1.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-heterozygosity-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5.1: The variation under HWE of the split between homoygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5
+Figure&nbsp;5.1: The variation under HWE of the split between homozygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Note that the heterozygosity is maximised when the dominant and recessive alleles are more less equally common i e, when p = q.</p>
+<p>Note that the heterozygosity ( = the proportion of heterozygotes) is maximised when the dominant and recessive alleles are more less equally common i e, when p = q. In that case the proportion of heterozygotes is 0.5.</p>
 <section id="genotype-of-rare-alleles" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="genotype-of-rare-alleles"><span class="header-section-number">5.1</span> Genotype of rare alleles</h2>
 <p>Whwn one allele is very rare the it mostly exists in heterozygotes and not in homozygotes.</p>
@@ -267,7 +267,7 @@ G = \sum_{i=1}^k p_i^2
 <p><span class="math display">\[
 H = 1 - G =1 - \sum_{i=1}^k p_i^2
 \]</span></p>
-<p>FOr a gene twith two alleles with frequencies p and q, rh heterozygosity is given by:</p>
+<p>For a gene with two alleles with frequencies p and q, the heterozygosity <em>H</em> is given by:</p>
 <p><span class="math display">\[
 H = 1 - G =1 - \sum_{i=1}^k p_i^2 = 1- (p^2 + q^2)
 \]</span></p>
@@ -286,8 +286,8 @@ Figure&nbsp;5.2: The proportion of a
 </div>
 </div>
 </section>
-<section id="calculating-heterozgysoities" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="calculating-heterozgysoities"><span class="header-section-number">5.4</span> Calculating heterozgysoities</h2>
+<section id="calculating-heterozygosities" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="calculating-heterozygosities"><span class="header-section-number">5.4</span> Calculating heterozygosities</h2>
 <p>A gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2.</p>
 <ol type="1">
 <li>Calculate the heterozygosity of this gene at this locus.</li>
@@ -299,10 +299,9 @@ H = 1-(p^2 + q^2) = 1 - (0.2^2 + 0.8^2) = 0.32
 \]</span></p>
 <p>The ratio of heterozygous Aa to homozygous aa is given by</p>
 <p><span class="math display">\[
-\frac{2pq}{q^2} = \frac{2p}{q} =\frac{2\times 0.8}{0.2} = 8
-\]</span></p>
-<p>Now repeat these calculations supposing that the gene frequencies were * p = 0.9, q = 0.1 * p = 0.99, q = 0.01</p>
-<p>For all three allele frequencies we find</p>
+\frac{2pq}{q^2} = \frac{2p}{q} \approx \frac{2}{q}=\frac{2}{0.2} = 10
+\]</span> where we use the approximation that <span class="math inline">\(p\approx 1\)</span> which is true when <span class="math inline">\(q\)</span> is very small. When q = 0.2 as in the above example, this approximation give a roughly 20% error in the final result, but for very rate alleles, when q is very small, then the error becoems 1% or less</p>
+<p>Now we repeat this calculation for increasingly low values of q and find</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -315,21 +314,26 @@ H = 1-(p^2 + q^2) = 1 - (0.2^2 + 0.8^2) = 0.32
 <tr class="odd">
 <td>0.8</td>
 <td>0.2</td>
-<td>8</td>
+<td>10</td>
 </tr>
 <tr class="even">
 <td>0.9</td>
 <td>0.1</td>
-<td>18</td>
+<td>20</td>
 </tr>
 <tr class="odd">
 <td>0.99</td>
 <td>0.01</td>
-<td>198</td>
+<td>200</td>
+</tr>
+<tr class="even">
+<td>0.999</td>
+<td>0.001</td>
+<td>2000</td>
 </tr>
 </tbody>
 </table>
-<p>What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?</p>
+<p>The ratio Aa/aa becomes very large as the allele a becomes increasing rare. This tells us that a very rare allele is much more likely to be found in a heterozygote than it is to be found in a homozygote.</p>
 
 
 </section>

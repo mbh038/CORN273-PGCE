@@ -9,7 +9,7 @@ source(here::here("_common.R"))
 knitr::opts_chunk$set(message = FALSE, warning = FALSE, echo = FALSE)
 ```
 
-For a gene with two alleles A and a, with frequenceeis p and q = 1-p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p^2^ for AA, q^2^ for aa and 2pq for Aa.
+For a gene with two alleles A and a, with frequenceeis p and q = 1 - p, three genotypes are possible, the two homozygotes AA and aa, and the heterozygote Aa. If a population is in Hardy-Weinberg equilibrium, then the frequencies of these are given by p^2^ for AA, q^2^ for aa and 2pq for Aa.
 
 It is instructive to see how these frequencies vary for different values of p, as shown in @fig-heterozygosity
 
@@ -30,7 +30,7 @@ heterozygosity <-data.frame(freqA = p, freqa = q,freqAA = AA, freqAa = Aa, freqa
 
 ```{r}
 #| label: fig-heterozygosity
-#| fig-cap: "The variation under HWE of the split between homoygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5"
+#| fig-cap: "The variation under HWE of the split between homozygotes and heterozygotes for a bi-allelic gene with two alleles A and a, for different frequencies p of allele A. Note that heterozygosity is maximised when p = q = 0.5"
 genotypes |>
   ggplot(aes(x = freqA, y = frequency, colour = genotype)) +
   geom_line() +
@@ -53,7 +53,7 @@ genotypes |>
 ```
 
 
-Note that the heterozygosity is maximised when the dominant and recessive alleles are more less equally common i e, when p = q.
+Note that the heterozygosity ( = the proportion of heterozygotes) is maximised when the dominant and recessive alleles are more less equally common i e, when p = q. In that case the proportion of heterozygotes is 0.5.
 
 ## Genotype of rare alleles
 
@@ -86,7 +86,7 @@ $$
 H = 1 - G =1 - \sum_{i=1}^k p_i^2
 $$
 
-FOr a gene twith two alleles with frequencies p and q, rh heterozygosity is given by:
+For a gene with two alleles with frequencies p and q, the heterozygosity *H* is given by:
 
 $$
 H = 1 - G =1 - \sum_{i=1}^k p_i^2 = 1- (p^2 + q^2)
@@ -115,7 +115,7 @@ heterozygosity |>
   theme_bw()
 ```
 
-## Calculating heterozgysoities
+## Calculating heterozygosities
 
 A gene has two alleles A and a at a locus. In a population of grey wolves they appear with frequencies p = 0.8 and q = 0.2. 
 
@@ -131,24 +131,21 @@ $$
 The ratio of heterozygous Aa to homozygous aa is given by
 
 $$ 
-\frac{2pq}{q^2} = \frac{2p}{q} =\frac{2\times 0.8}{0.2} = 8
+\frac{2pq}{q^2} = \frac{2p}{q} \approx \frac{2}{q}=\frac{2}{0.2} = 10
 $$
+where we use the approximation that $p\approx 1$ which is true when $q$ is very small. When q = 0.2 as in the above example, this approximation give a roughly 20% error in the final result, but for very rate alleles, when q is very small, then the error becoems 1% or less
 
 
-Now repeat these calculations supposing that the gene frequencies were
-* p = 0.9, q = 0.1
-* p = 0.99, q = 0.01
+Now we repeat this calculation for increasingly low values of q and find
 
-
-For all three allele frequencies we find
 
 |p|q|Ratio Aa/aa|
 |--|--|--|
-|0.8|0.2|8|
-|0.9|0.1|18|
-|0.99|0.01|198|
+|0.8|0.2|10|
+|0.9|0.1|20|
+|0.99|0.01|200|
+|0.999|0.001|2000|
 
 
-
-What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?
+The ratio Aa/aa becomes very large as the allele a becomes increasing rare. This tells us that a very rare allele is much more likely to be found in a heterozygote than it is to be found in a homozygote.
 

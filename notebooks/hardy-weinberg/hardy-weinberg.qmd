@@ -486,7 +486,7 @@ p&=\frac{\text{Total number of F alleles}}{\text{Total number of alleles}}\\
 \end{align*}
 $$
 
-We know that $q = p-1 = 0.2687$, but let's caclulate it here from first principles just as we did for p, as a check on our arithmetic:
+We know that $q = p-1 = 0.2687$, but let's calculate it here from first principles just as we did for p, as a check on our arithmetic:
 
 $$
 \begin{align*}
@@ -729,7 +729,27 @@ Then, tell us, is Christmas as we know it safe?
 
 You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.
 
+:::{.callout-note title="Solution to Santa's problem}
 
+**Allele Frequencies**
+
+First we note that there are $N = 121$ reindeer and so $2N = 242$ alleles altogether
+
+$$
+\begin{align*}
+p &= \frac{2\times FF + FS}{2\times N} = \frac{2\times 20 + 79}{242} = 0.492\\
+q &= 1-p = 0.508
+\end{align*}
+$$
+
+**Expected genotype numbers under HWE**
+
+|Genotype|HWE expected frequency|HWE expected number| 
+|:------:|:--------------------:|:-----------------:|
+|FF|$p^2$|$N\times p^2$ = $121\times 0.492^2$ = 29.3|
+|FS|$2pq$|$N\times 2pq$ = $121\times 2\times 0.492\times 0.508$ = 60.5|
+|SS|$q^2$|$N\times q^2$ = $121\times 0.508^2$ = 31.2|
+:::
 
 
 
