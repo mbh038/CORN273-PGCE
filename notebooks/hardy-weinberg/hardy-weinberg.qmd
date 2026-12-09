@@ -752,9 +752,9 @@ $$
 |FS|$2pq$|79|$N\times 2pq$ = $121\times 2\times 0.492\times 0.508$ = 60.5|
 |SS|$q^2$|22|$N\times q^2$ = $121\times 0.508^2$ = 31.2|
 
-You should now carry out a Chi-squared goodness of fit test that will compare the observed with the expected counts, suing a null hypothesis that th observed counts are consistent with the expected counts. You can do this in RStudio by downloading the R script `HWE.R` changing to the observed  genotype countss here, and running it in RStudio. To do that, select thw whole script and press Ctrl-Enter (Windows) or Cmd-Enter (Mac).
+You should now carry out a Chi-squared goodness of fit test that will compare the observed with the expected counts, using a null hypothesis that th observed counts are consistent with the expected counts. You can do this in RStudio by downloading the R script `HWE.R`, changing to the observed genotype counts, and running it in RStudio. To do that, select thw whole script and press Ctrl-Enter (Windows) or Cmd-Enter (Mac).
 
-[Download the script](scripts/HWE.R){download="HWE.R"}
+[Download the HWE.R script](scripts/HWE.R){download="HWE.R"}
 
 You should find that the Chi-squared statistic is 11.3 and the the p-value is 0.000758, which is much less than 0.5. Thus, at the 5% significance level we can condidently reject the null hypothesis tha the reindeer are in HWE. Santa is right to be worried ,and so should we be!
 :::
