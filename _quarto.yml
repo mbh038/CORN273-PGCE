@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - scripts/HWE.R
 
 book:
   title: "CORN273 Population Genetics and Community Ecology"
