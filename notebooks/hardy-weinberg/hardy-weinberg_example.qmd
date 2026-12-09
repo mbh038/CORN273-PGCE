@@ -191,7 +191,7 @@ Thus our observations are consistent with Hardy-Weinberg. We find no evidence fr
 
 In the same way, if we tossed a coin 100 times and got 48 heads and 52 tails, that would not constitute evidence that the coin is not fair (that is, one for which heads and tails are equally likely) despite that we didn't get exactly the *expected* results of 50 heads and 50 tails. If the coin is fair the probability of getting 48 or fewer heads and 52 or more tails turns out to be 0.76, so getting the results we got is quite likely even if the coin is fair. On the other hand, if we got 30 heads and 70 tails, the probability of that is very, very small with a fair coin, so we would reject the null and decide that the coin is not fair.
 
-So, don't imagine that Hardy-Weinberg is not satisfied just because the observed countss of the different genotypes are not exactly the same as the *expected* values. The question is, by how much do they differ, and how likely would that be if Hardy-Weinberg holds. A chi-square analysis tells you that. 
+So, don't imagine that Hardy-Weinberg is not satisfied just because the observed counts of the different genotypes are not exactly the same as the *expected* values. The question is, by how much do they differ, and how likely would that be if Hardy-Weinberg holds. A chi-square analysis tells you that. 
 
 ```{r, include = FALSE}
 trials <- 1000
