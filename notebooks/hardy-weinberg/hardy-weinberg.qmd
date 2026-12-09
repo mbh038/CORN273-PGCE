@@ -1,6 +1,6 @@
 # Hardy-Weinberg Equilibrium
 
-## The assummptions of Hardy-Weinberg Equilibrium
+## The assumptions of Hardy-Weinberg Equilibrium
 
 When a population is in Hardy-Weinberg equilibrium for a gene, it is not evolving for that gene, and allele frequencies for that gene will stay the same across generations. For a population to actually be in Hardy-Weinberg equilibrium, five things must be at least approximately true at once:
 
