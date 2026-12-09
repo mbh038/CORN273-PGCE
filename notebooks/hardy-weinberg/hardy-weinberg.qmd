@@ -699,9 +699,9 @@ if (chi_sq_manual < critical_value) {
 
 ## Is Christmas under threat?
 
-Please advise Santa as to whether his population of magic flying reindeer are in danger :
+Please advise Santa as to whether his population of magic flying reindeer are in danger:
 
-Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying  reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!
+Climate change has meant that reindeer migration patterns have shifted. Santa suspects that his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!
 
 Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.
 
@@ -715,13 +715,15 @@ Among Santa’s herd, the genotype numbers are:
 |FS| Not flying| 79 |
 |SS| Not flying| 22|
 
-Calculate the frequencies p and q of the alleles F and S
+* Calculate the frequencies p and q of the alleles F and S
 
-Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.
+* Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.
 
-Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.
+* Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.
 
-On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.
+* On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the non-flying reindeer.
+
+* Is this the end of Christmas as we know it?
 
 Then, tell us, is Christmas as we know it safe?
 
