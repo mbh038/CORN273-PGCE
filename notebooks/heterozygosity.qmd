@@ -152,34 +152,3 @@ For all three allele frequencies we find
 
 What does this tell you about the whether a rare allele is likely to find itself in a homozygote or a heterozygote?
 
-## Is Christmas under threat?
-
-Please advise Santa as to whether his population of magic flying reindeer are in danger :
-
-Climate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying  reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!
-
-Your job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.
-
-The reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.
-
-Among Santa’s herd, the genotype numbers are:
-
-FF: 20
-FS: 79
-SS:22
-
-Calculate the frequencies p and q of the alleles F and S
-
-Calculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.
-
-Compare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.
-
-On the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.
-
-Then, tell us, is Christmas as we know it safe?
-
-You can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.
-
-
-
-

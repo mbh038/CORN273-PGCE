@@ -500,21 +500,11 @@
     ]
   },
   {
-    "objectID": "notebooks/heterozygosity.html#is-christmas-under-threat",
-    "href": "notebooks/heterozygosity.html#is-christmas-under-threat",
-    "title": "5  Heterozygosity",
-    "section": "5.5 Is Christmas under threat?",
-    "text": "5.5 Is Christmas under threat?\nPlease advise Santa as to whether his population of magic flying reindeer are in danger :\nClimate change has meant that reindeer migration patterns have shifted. Santa suspects his magic flying reindeer have been interbreeding with non-magical, non-flying reindeer nearby. This could be the end of Christmas as we know it!\nYour job is to find out if there is evidence of interbreeding between the magic and non-magic reindeer.\nThe reindeer have two alleles for the flight gene X. These are F and S. Animals homozygous for F can fly.\nAmong Santa’s herd, the genotype numbers are:\nFF: 20 FS: 79 SS:22\nCalculate the frequencies p and q of the alleles F and S\nCalculate expected numbers under Hardy-Weinberg Equilibrium of the three genotypes.\nCompare the expected and observed numbers of the three genotypes using a Chi-Square goodness of fit test.\nOn the basis of the p-value that comes from this test, decide whether there is evidence for interbreeding between the magic deer and the onion-flying reindeer.\nThen, tell us, is Christmas as we know it safe?\nYou can use the exact methodology as was used for the Eider duck exercise, including the R code at the bottom.",
-    "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Heterozygosity</span>"
-    ]
-  },
-  {
     "objectID": "notebooks/genetic-drift.html",
     "href": "notebooks/genetic-drift.html",
     "title": "6  Genetic drift",
     "section": "",
-    "text": "6.1 Marbles in a jar example\nSee Wikipedia\nN&lt;- 10\npopulation &lt;- tibble(ID = 1:(2*N), allele = c(rep(\"blue\", N), rep(\"red\",N)), value=c(rep(0,N),rep(1,N)))\ngeneration&lt;-0\nnew_population&lt;-slice_sample(population,n=nrow(population), replace = TRUE)\nn_red &lt;- sum(new_population$value)\nwhile (n_red&gt;0 & n_red&lt;2*N){\n  generation &lt;- generation + 1\n  n_red &lt;- sum(new_population$value)\n  print(paste(generation, n_red))\n  new_population&lt;-slice_sample(new_population,n=nrow(population), replace = TRUE)\n}\n\n[1] \"1 8\"\n[1] \"2 8\"\n[1] \"3 7\"\n[1] \"4 5\"\n[1] \"5 5\"\n[1] \"6 5\"\n[1] \"7 7\"\n[1] \"8 8\"\n[1] \"9 5\"\n[1] \"10 6\"\n[1] \"11 8\"\n[1] \"12 6\"\n[1] \"13 9\"\n[1] \"14 10\"\n[1] \"15 12\"\n[1] \"16 14\"\n[1] \"17 15\"\n[1] \"18 18\"\n[1] \"19 19\"\n[1] \"20 18\"\n[1] \"21 19\"\n[1] \"22 19\"\n[1] \"23 19\"\n[1] \"24 19\"\n[1] \"25 20\"",
+    "text": "6.1 Marbles in a jar example\nSee Wikipedia\nN&lt;- 10\npopulation &lt;- tibble(ID = 1:(2*N), allele = c(rep(\"blue\", N), rep(\"red\",N)), value=c(rep(0,N),rep(1,N)))\ngeneration&lt;-0\nnew_population&lt;-slice_sample(population,n=nrow(population), replace = TRUE)\nn_red &lt;- sum(new_population$value)\nwhile (n_red&gt;0 & n_red&lt;2*N){\n  generation &lt;- generation + 1\n  n_red &lt;- sum(new_population$value)\n  print(paste(generation, n_red))\n  new_population&lt;-slice_sample(new_population,n=nrow(population), replace = TRUE)\n}\n\n[1] \"1 10\"\n[1] \"2 10\"\n[1] \"3 11\"\n[1] \"4 11\"\n[1] \"5 8\"\n[1] \"6 9\"\n[1] \"7 10\"\n[1] \"8 11\"\n[1] \"9 9\"\n[1] \"10 14\"\n[1] \"11 12\"\n[1] \"12 12\"\n[1] \"13 14\"\n[1] \"14 12\"\n[1] \"15 12\"\n[1] \"16 15\"\n[1] \"17 12\"\n[1] \"18 14\"\n[1] \"19 15\"\n[1] \"20 16\"\n[1] \"21 15\"\n[1] \"22 15\"\n[1] \"23 13\"\n[1] \"24 15\"\n[1] \"25 15\"\n[1] \"26 16\"\n[1] \"27 17\"\n[1] \"28 17\"\n[1] \"29 16\"\n[1] \"30 16\"\n[1] \"31 16\"\n[1] \"32 14\"\n[1] \"33 12\"\n[1] \"34 11\"\n[1] \"35 10\"\n[1] \"36 13\"\n[1] \"37 11\"\n[1] \"38 8\"\n[1] \"39 7\"\n[1] \"40 5\"\n[1] \"41 6\"\n[1] \"42 6\"\n[1] \"43 6\"\n[1] \"44 8\"\n[1] \"45 9\"\n[1] \"46 13\"\n[1] \"47 14\"\n[1] \"48 18\"\n[1] \"49 16\"\n[1] \"50 14\"\n[1] \"51 13\"\n[1] \"52 13\"\n[1] \"53 11\"\n[1] \"54 14\"\n[1] \"55 13\"\n[1] \"56 17\"\n[1] \"57 16\"\n[1] \"58 17\"\n[1] \"59 17\"\n[1] \"60 18\"\n[1] \"61 20\"",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Genetic drift</span>"
     ]
