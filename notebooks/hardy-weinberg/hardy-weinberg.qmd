@@ -752,7 +752,7 @@ $$
 |FS|79|$2pq$|$N\times 2pq$ = $121\times 2\times 0.492\times 0.508$ = 60.5|
 |SS|22|$q^2$|$N\times q^2$ = $121\times 0.508^2$ = 31.2|
 
-You should now carry out a Chi-squared goodness of fit test that will compare the observed with the expected counts, using a null hypothesis that th observed counts are consistent with the expected counts. You can do this in RStudio by downloading the R script `HWE.R`, changing to the observed genotype counts, and running it in RStudio. To do that, select thw whole script and press Ctrl-Enter (Windows) or Cmd-Enter (Mac).
+You should now carry out a Chi-squared goodness of fit test that will compare the observed with the expected counts, using a null hypothesis that the observed counts are consistent with the expected counts. You can do this in RStudio by downloading the R script `HWE.R`, changing to the observed genotype counts, and running it in RStudio. To do that, select the whole script and press Ctrl-Enter (Windows) or Cmd-Enter (Mac).
 
 [Download the HWE.R script](/scripts/HWE.R){download="HWE.R"}
 
