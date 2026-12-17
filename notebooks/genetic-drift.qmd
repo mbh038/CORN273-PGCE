@@ -32,6 +32,60 @@ Note that in our model, any changes are happening purely due to chance. Chance d
 
 What we discover is that when we have a small population, there are random fluctuations in p from one generation to the next, but that there is 'drift' whereby, within a small number of generations, it becomes "fixed" at 0 or 1. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no marbles of the opposite colour from which anything different could arise. That colour has been 'lost' and can never be recovered in this population without external input.
 
+## Binomial version
+
+Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.
+
+```{r}
+#| label: fig-gd-5pops
+#| fig-cap: "The change in the frequency p of an allele A that is one of a pair A or B at a specific locus of a gene, from one generation to the next. The initial value is p = 0.5. The changes are shown across generations for five populations each of size N = 100. Any changes are due to chance alone. Note that some of the populations drift towards p = 1 and some to p = 0. If they drift to p = 1 then individuals must be homozygous AA in all subsequent generations, and allele B has disappeared. Conversely, if the drift is to to p = 0 then it is allele B that has been fixed and allele A has disappeared, for ever. In this way, over a few tens of generations, in this case, allelic diversity has been reduced."
+#| 
+# Binomial Version
+
+set.seed(1730)
+
+# Initial state
+npops <- 5
+pop_size <- 100
+total_alleles <- 2 * pop_size
+p <- 0.5 # Frequency of allele A
+generations <- 200
+
+ps <- matrix(rep(0, npops * generations), ncol = npops)
+i <-0
+
+for (pop in 1:npops){
+  p <-0.5
+  for (i in 1:generations){
+      # Randomly draw 2N alleles based on frequency p
+      # Each draw is binomial sampling
+      num_A <- rbinom(1,total_alleles, p)
+      
+      # Update frequency
+      p <- num_A / total_alleles
+      ps[i,pop] <- p
+  }
+}
+
+ps_df <- as_tibble(ps)
+names(ps_df) <- LETTERS[1:npops] 
+ps_df <-   mutate(ps_df, generation = 1:generations) |>
+  select(generation,names(ps_df))
+
+ps_df |>
+  pivot_longer(A:E,names_to= "population", values_to = "allele_frequency") |>
+  ggplot(aes(x = generation, y = allele_frequency, colour = population)) +
+    # geom_point(size = 0.4) +
+    geom_line(linewidth = 0.3) +
+    labs(x = "Generation",
+         y = "Allele Frequency p",
+         colour = "Population") +
+  scale_x_continuous(breaks = seq(0,generations,50)) +
+  scale_y_continuous(breaks = seq(0,1,0.1), limits = c(0,1)) +
+  annotate("text", x = 20, y = 0.97, label = paste0("N = ", pop_size)) +
+  theme_bw()
+```
+
 ## Genetic Drift - is a mechanism of evolution
 
 What we are seeing here is evolution - the change in allele frequencies from one generation to the next. This mechanism of evolution, driven entirely by chance, is called **genetic drift**. The name refers to the tendency of allele frequencies to 'drift' towards one or zero, whereupon they are 'fixed' and can no longer change, meaning that an allele of a pair is removed from the population, never to return. The chance of an allele being fixed at 1 is its initial frequency, so if that was 0.4, there would be a 0.4 chance that that allele would be fixed at 1 and 0.6 chance that it would be fixed at 0. 
@@ -79,65 +133,7 @@ population |>
 
 
 
-## Binomial version
 
-Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.
-
-Suppose that the frequency of one of the alleles
-
-```{r}
-# Initial state
-npops <- 5
-pop_size <- 100
-total_alleles <- 2 * pop_size
-p <- 0.5 # Frequency of allele A
-generations <- 300
-```
-
-
-```{r}
-ps <- matrix(rep(0, npops*generations), ncol = npops)
-i <-0
-for (pop in 1:npops){
-  p <-0.5
-  for (i in 1:generations){
-      # Randomly draw 2N alleles based on frequency p
-      # Each draw is binomial sampling
-      num_A <- rbinom(1,total_alleles, p)
-      
-      # Update frequency
-      p <- num_A / total_alleles
-      ps[i,pop] <- p
-      
-      # print(f"Gen {gen+1}: Freq A = {p}")
-      
-      # If allele is fixed or lost, stop
-  }
-}
-```
-
-```{r}
-ps_df <- as_tibble(ps)
-names(ps_df) <- LETTERS[1:npops] 
-ps_df <-   mutate(ps_df, generation = 1:generations) |>
-  select(generation,names(ps_df))
-```
-
-```{r}
-ps_df |>
-  pivot_longer(A:E,names_to= "population", values_to = "allele_frequency") |>
-  ggplot(aes(x = generation, y = allele_frequency, colour = population)) +
-    # geom_point(size = 0.4) +
-    geom_line(linewidth = 0.3) +
-    labs(x = "Generation",
-         y = "Allele Frequency p",
-         colour = "Population") +
-  scale_x_continuous(breaks = seq(0,generations,50)) +
-  scale_y_continuous(breaks = seq(0,1,0.1), limits = c(0,1)) +
-  annotate("text", x = 5, y = 0.95, label = paste0("N = ", pop_size)) +
-  theme_bw()
-    
-```
 
 ## Diploid population
 

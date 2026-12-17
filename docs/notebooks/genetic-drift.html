@@ -171,8 +171,8 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#illustration-marbles-in-a-jar." id="toc-illustration-marbles-in-a-jar." class="nav-link active" data-scroll-target="#illustration-marbles-in-a-jar."><span class="header-section-number">6.1</span> Illustration: marbles in a jar.</a></li>
-  <li><a href="#genetic-drift---is-a-mechanism-of-evolution" id="toc-genetic-drift---is-a-mechanism-of-evolution" class="nav-link" data-scroll-target="#genetic-drift---is-a-mechanism-of-evolution"><span class="header-section-number">6.2</span> Genetic Drift - is a mechanism of evolution</a></li>
-  <li><a href="#binomial-version" id="toc-binomial-version" class="nav-link" data-scroll-target="#binomial-version"><span class="header-section-number">6.3</span> Binomial version</a></li>
+  <li><a href="#binomial-version" id="toc-binomial-version" class="nav-link" data-scroll-target="#binomial-version"><span class="header-section-number">6.2</span> Binomial version</a></li>
+  <li><a href="#genetic-drift---is-a-mechanism-of-evolution" id="toc-genetic-drift---is-a-mechanism-of-evolution" class="nav-link" data-scroll-target="#genetic-drift---is-a-mechanism-of-evolution"><span class="header-section-number">6.3</span> Genetic Drift - is a mechanism of evolution</a></li>
   <li><a href="#diploid-population" id="toc-diploid-population" class="nav-link" data-scroll-target="#diploid-population"><span class="header-section-number">6.4</span> Diploid population</a></li>
   <li><a href="#genetic-drift-only-applies-to-small-populations." id="toc-genetic-drift-only-applies-to-small-populations." class="nav-link" data-scroll-target="#genetic-drift-only-applies-to-small-populations."><span class="header-section-number">6.5</span> Genetic Drift only applies to small populations.</a></li>
   </ul>
@@ -224,8 +224,26 @@ Genetic drift simulation
 <p>Note that in our model, any changes are happening purely due to chance. Chance determines whether an individual has none, one or multiple offspring.</p>
 <p>What we discover is that when we have a small population, there are random fluctuations in p from one generation to the next, but that there is ‘drift’ whereby, within a small number of generations, it becomes “fixed” at 0 or 1. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no marbles of the opposite colour from which anything different could arise. That colour has been ‘lost’ and can never be recovered in this population without external input.</p>
 </section>
-<section id="genetic-drift---is-a-mechanism-of-evolution" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="genetic-drift---is-a-mechanism-of-evolution"><span class="header-section-number">6.2</span> Genetic Drift - is a mechanism of evolution</h2>
+<section id="binomial-version" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="binomial-version"><span class="header-section-number">6.2</span> Binomial version</h2>
+<p>Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-gd-5pops" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gd-5pops-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="genetic-drift_files/figure-html/fig-gd-5pops-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gd-5pops-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.1: The change in the frequency p of an allele A that is one of a pair A or B at a specific locus of a gene, from one generation to the next. The initial value is p = 0.5. The changes are shown across generations for five populations each of size N = 100. Any changes are due to chance alone. Note that some of the populations drift towards p = 1 and some to p = 0. If they drift to p = 1 then individuals must be homozygous AA in all subsequent generations, and allele B has disappeared. Conversely, if the drift is to to p = 0 then it is allele B that has been fixed and allele A has disappeared, for ever. In this way, over a few tens of generations, in this case, allelic diversity has been reduced.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="genetic-drift---is-a-mechanism-of-evolution" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="genetic-drift---is-a-mechanism-of-evolution"><span class="header-section-number">6.3</span> Genetic Drift - is a mechanism of evolution</h2>
 <p>What we are seeing here is evolution - the change in allele frequencies from one generation to the next. This mechanism of evolution, driven entirely by chance, is called <strong>genetic drift</strong>. The name refers to the tendency of allele frequencies to ‘drift’ towards one or zero, whereupon they are ‘fixed’ and can no longer change, meaning that an allele of a pair is removed from the population, never to return. The chance of an allele being fixed at 1 is its initial frequency, so if that was 0.4, there would be a 0.4 chance that that allele would be fixed at 1 and 0.6 chance that it would be fixed at 0.</p>
 <p>Thus, genetic drift can lead to loss of allelic diversity. Once fixation has occurred for a particular gene, all individuals in the population will be homozygous in the allele that remains.</p>
 <div class="cell">
@@ -233,20 +251,6 @@ Genetic drift simulation
 <div>
 <figure class="figure">
 <p><img src="genetic-drift_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="binomial-version" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="binomial-version"><span class="header-section-number">6.3</span> Binomial version</h2>
-<p>Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.</p>
-<p>Suppose that the frequency of one of the alleles</p>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="genetic-drift_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
@@ -260,7 +264,7 @@ Genetic drift simulation
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="genetic-drift_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="genetic-drift_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
