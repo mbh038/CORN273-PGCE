@@ -1,34 +1,89 @@
 # Genetic drift
 
+Genetic drift is a mechanism whereby allele frequencies can change entirely due to chance. In small populations it can lead to loss of allelic diversity in only a few generations. It happens much more slowly in large populations.
+
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, echo = FALSE)
+```
+
 ```{r}
 library(tidyverse)
 library(janitor)
 ```
 
-## Marbles in a jar example
+## Illustration: marbles in a jar.
 
-See Wikipedia
+This simple example illustrates the idea of genetic drift. Suppose we have a jar of marbles, with 5 blue ones and 5 red ones. Imagine that every year each marble might reproduce, giving a litter of one or more offspring the same colour as itself. A blue marble would have blue offspring, and a red one would have red offspring. However, the marble world is harsh. Some marbles die before they reproduce, and all die once they have had their litter. Let us suppose too that each generation is limited by available resources to ten individuals so that once there are ten offspring, any remaining parents all die. The process then starts again, with the offspring now being the parents of the next generation, and so on.
+
+:::{.callout-note title = "Genetic drift simulation"}
+We can simulate this by putting 5 blue marbles and 5 red marbles in a bag labelled Generation 1, so that p, the proportion of blues marbles, is 0.5 in that bag, then randomly selecting a marble from the bag ten times, *with replacement*. Each time we select a marble, we take a marble of the same colour from a big bag of spare marbles and put it in a new bag, labelled Generation 2. In this way, Generation 2 may well have a different mix of colours than generation 1, since an individual marble might hae been selected once, more than once, or not at all. We note the new value of p for Generation 2.
+
+Then we repeat the process multiple times, creating Generation 3, Generation 4 and so on, with each generation being drawn from the previous generation. or each generation, we note the value of p.
+
+We continue this process until we find that p = 1 (all the marbles are blue) or p = 0 (all the marbls are red).
+:::
+
+How does the mix of blue and red marbles change from one generation to the next? Let us characterise that mix by using p to denote the frequency (proportion) of the blue marbles. In our example we have started with five of the marbles being blue, so p = 0.5.
+
+We can certainly expect that the proportion of each colour might change between successive generations. For example, in one generation, two of the blues might not reproduce while the other three give one offspring each, while one of the reds may have three offspring and the other four have one each.. That would leave three blues and seven reds in the next generation, so the proportion of blues would have shifted from p = 0.5 to p = 0.3.
+
+Note that in our model, any changes are happening purely due to chance. Chance determines whether an individual has none, one or multiple offspring.
+
+What we discover is that when we have a small population, there are random fluctuations in p from one generation to the next, but that there is 'drift' whereby, within a small number of generations, it becomes "fixed" at 0 or 1. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no marbles of the opposite colour from which anything different could arise. That colour has been 'lost' and can never be recovered in this population without external input.
+
+## Genetic Drift - is a mechanism of evolution
+
+What we are seeing here is evolution - the change in allele frequencies from one generation to the next. This mechanism of evolution, driven entirely by chance, is called **genetic drift**. The name refers to the tendency of allele frequencies to 'drift' towards one or zero, whereupon they are 'fixed' and can no longer change, meaning that an allele of a pair is removed from the population, never to return. The chance of an allele being fixed at 1 is its initial frequency, so if that was 0.4, there would be a 0.4 chance that that allele would be fixed at 1 and 0.6 chance that it would be fixed at 0. 
+
+Thus, genetic drift can lead to loss of allelic diversity. Once fixation has occurred for a particular gene, all individuals in the population will be homozygous in the allele that remains.
+
+
+
+
+
+
+
 
 ```{r}
+
+population <- data.frame(gen=integer(), p=double(), q = double())
 N<- 10
-population <- tibble(ID = 1:(2*N), allele = c(rep("blue", N), rep("red",N)), value=c(rep(0,N),rep(1,N)))
-```
 
-```{r}
-generation<-0
-new_population<-slice_sample(population,n=nrow(population), replace = TRUE)
-n_red <- sum(new_population$value)
-while (n_red>0 & n_red<2*N){
-  generation <- generation + 1
-  n_red <- sum(new_population$value)
-  print(paste(generation, n_red))
-  new_population<-slice_sample(new_population,n=nrow(population), replace = TRUE)
+alleles <- c(rep("R",N),rep("B",N))
+gen <-0
+p <- length(alleles[alleles=="R"])/(2*N)
+q <- 1 - p
+
+population <- population |> add_row(gen,p,q)
+
+
+while(p > 0 & p < 1){
+  gen <- gen + 1
+  alleles <- sample(alleles, size = 2* N, replace = TRUE)
+  p <- length(alleles[alleles=="R"])/(2*N)
+  q <- 1 - p
+  population <-population |> add_row(gen,p,q)
 }
 
+population |>
+  ggplot(aes(x = gen, y = p)) +
+  geom_point() +
+  geom_line() +
+  labs(x = "Generation",
+       y = "Allele frequency (p)") +
+  scale_y_continuous(limits = c(0,1)) +
+  theme_bw()
 ```
+
+
 
 
 ## Binomial version
+
+Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.
+
+Suppose that the frequency of one of the alleles
 
 ```{r}
 # Initial state
@@ -62,7 +117,7 @@ for (pop in 1:npops){
 ```
 
 ```{r}
-ps_df <- as.tibble(ps)
+ps_df <- as_tibble(ps)
 names(ps_df) <- LETTERS[1:npops] 
 ps_df <-   mutate(ps_df, generation = 1:generations) |>
   select(generation,names(ps_df))
@@ -75,15 +130,85 @@ ps_df |>
     # geom_point(size = 0.4) +
     geom_line(linewidth = 0.3) +
     labs(x = "Generation",
-         y = "Allele A~1~ Frequency",
+         y = "Allele Frequency p",
          colour = "Population") +
   scale_x_continuous(breaks = seq(0,generations,50)) +
-  scale_y_continuous(breaks = seq(0,1,0.1)) +
-    theme_minimal()
+  scale_y_continuous(breaks = seq(0,1,0.1), limits = c(0,1)) +
+  annotate("text", x = 5, y = 0.95, label = paste0("N = ", pop_size)) +
+  theme_bw()
     
 ```
 
+## Diploid population
+
+Suppose we have a population of N individuals, each carrying two copies of a gene at a specific locus on a chromosome. The gene has two alleles A and B. We will denote the frequency of allele A as p and that of allele B as q. By this definition, we know that p + q = 1. 
+
+In a simple model, let us suppose that the population size stays the same from one generation to the next, and that each successive generation is constructed from the present one by 
+
+```{r}
+
+N <- 10
+
+NG1<-character()
+NG2<-character()
+
+ps <- double()
+
+alleles <- sample(c(rep("A",N), rep("B",N)), 2*N)
+
+ps[1] <- sum(alleles == "A") / (2 * N)
+
+A1 <- alleles[1:N]
+A2 <- alleles[(N+1):(2*N)]
+
+j = 1
+
+while(max(ps) < 1 & min(ps) > 0){
+  
+  j = j+ 1
+
+for (i in 1:N){
+  
+# genotypes <- data.frame(generation = rep(1,10), ID = 1:10, A1 = As[1:N], A2 = As [(N+1):(2*N)])
 
 
+# Select parents
+P1 <- sample(1:N,1)
+P2<- sample((1:N)[-P1],1)
 
+# Their offspring
 
+NG1[i] <- ifelse(runif(1) < 0.5, A1[P1], A2[P1])
+NG2[i] <- ifelse(runif(1) < 0.5, A1[P2], A2[P2])
+# NG1[i] <- genotypes |> mutate(A = (if_else(runif(n()) < 0.5, A1,A2))) |> filter (ID == P1) |> select(A) |> pull()
+# NG2[i] <- genotypes |> mutate(A = (if_else(runif(n()) < 0.5, A1,A2))) |> filter (ID == P2) |> select(A) |> pull()
+
+# ps[i] <- (sum(NG1 == "A") + sum(NG2 == "A")) / (2 * N)
+}
+
+ps[j] <- (sum(NG1 == "A") + sum(NG2 == "A")) / (2 * N)
+
+# AA[i] <-
+
+A1 <- NG1
+A2 <- NG2
+}
+
+df <- data.frame(generation = 1:j, p = ps)
+
+```
+
+```{r}
+df |>
+  ggplot(aes(x = generation, y = p)) +
+  geom_point() +
+  geom_line() +
+  labs(x = "Generation",
+       y = "Allele frequency (p)") +
+  scale_x_continuous(limits = c(0,2*nrow(df))) +
+  scale_y_continuous(limits = c(0,1)) +
+  theme_bw()
+```
+## Genetic Drift only applies to small populations.
+
+The fluctuations due to random events means that in small populations, one allele of a gene can completely disappear from a population within a few generations. The larger the population, the slower this process until, for large populations it becomes insignificant as a mechanism of evolution compared to evolution by natural selection.
