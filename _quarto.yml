@@ -15,7 +15,7 @@ book:
     # - notebooks/hardy-weinberg/hardy-weinberg_example.qmd
     # - notebooks/hardy-weinberg/hardy-weinberg-chisq-eider-duck.qmd
     - notebooks/heterozygosity.qmd
-    # - notebooks/genetic-drift.qmd
+    - notebooks/genetic-drift.qmd
     - notebooks/metapopulations.qmd
     - notebooks/PVA/PVA.qmd
     - notebooks/PVA/PVA_grizzly.qmd
