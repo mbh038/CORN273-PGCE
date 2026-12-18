@@ -171,10 +171,9 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#illustration-marbles-in-a-jar." id="toc-illustration-marbles-in-a-jar." class="nav-link active" data-scroll-target="#illustration-marbles-in-a-jar."><span class="header-section-number">6.1</span> Illustration: marbles in a jar.</a></li>
-  <li><a href="#binomial-version" id="toc-binomial-version" class="nav-link" data-scroll-target="#binomial-version"><span class="header-section-number">6.2</span> Binomial version</a></li>
+  <li><a href="#diploid-population" id="toc-diploid-population" class="nav-link" data-scroll-target="#diploid-population"><span class="header-section-number">6.2</span> Diploid population</a></li>
   <li><a href="#genetic-drift---is-a-mechanism-of-evolution" id="toc-genetic-drift---is-a-mechanism-of-evolution" class="nav-link" data-scroll-target="#genetic-drift---is-a-mechanism-of-evolution"><span class="header-section-number">6.3</span> Genetic Drift - is a mechanism of evolution</a></li>
-  <li><a href="#diploid-population" id="toc-diploid-population" class="nav-link" data-scroll-target="#diploid-population"><span class="header-section-number">6.4</span> Diploid population</a></li>
-  <li><a href="#genetic-drift-only-applies-to-small-populations." id="toc-genetic-drift-only-applies-to-small-populations." class="nav-link" data-scroll-target="#genetic-drift-only-applies-to-small-populations."><span class="header-section-number">6.5</span> Genetic Drift only applies to small populations.</a></li>
+  <li><a href="#genetic-drift-only-applies-to-small-populations." id="toc-genetic-drift-only-applies-to-small-populations." class="nav-link" data-scroll-target="#genetic-drift-only-applies-to-small-populations."><span class="header-section-number">6.4</span> Genetic Drift only applies to small populations.</a></li>
   </ul>
 </nav>
     </div>
@@ -200,10 +199,10 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Genetic drift is a mechanism whereby allele frequencies can change entirely due to chance. In small populations it can lead to loss of allelic diversity in only a few generations. It happens much more slowly in large populations.</p>
+<p>Genetic drift is a mechanism whereby allele frequencies can change from one gebneration to the next entirely due to chance factors that affect who breeds and how much, and who does not. It happens slowly in large populations but in small populations it can lead to loss of allelic diversity in only a few generations, making these populations more vulnerable to heritable diseases.</p>
 <section id="illustration-marbles-in-a-jar." class="level2" data-number="6.1">
 <h2 data-number="6.1" class="anchored" data-anchor-id="illustration-marbles-in-a-jar."><span class="header-section-number">6.1</span> Illustration: marbles in a jar.</h2>
-<p>This simple example illustrates the idea of genetic drift. Suppose we have a jar of marbles, with 5 blue ones and 5 red ones. Imagine that every year each marble might reproduce, giving a litter of one or more offspring the same colour as itself. A blue marble would have blue offspring, and a red one would have red offspring. However, the marble world is harsh. Some marbles die before they reproduce, and all die once they have had their litter. Let us suppose too that each generation is limited by available resources to ten individuals so that once there are ten offspring, any remaining parents all die. The process then starts again, with the offspring now being the parents of the next generation, and so on.</p>
+<p>This simple example illustrates the idea of genetic drift. Suppose we have a jar of marbles, with 5 blue ones and 5 red ones. Imagine that every year each marble might reproduce, giving a litter of one or more offspring the same colour as itself. A blue marble would have blue offspring, and a red one would have red offspring. However, the marble world is harsh. Some marbles die before they reproduce, and all die once they have had their litter. Let us suppose too that each generation is limited by available resources to ten individuals so that once there are ten offspring, any remaining parents all die. The process then starts again, with the offspring now being the parents of the next generation, and so on. (This rather unforgiving setup means that we have non-overlapping generations which are easier to analyse!)</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Genetic drift simulation">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -222,10 +221,26 @@ Genetic drift simulation
 <p>How does the mix of blue and red marbles change from one generation to the next? Let us characterise that mix by using p to denote the frequency (proportion) of the blue marbles. In our example we have started with five of the marbles being blue, so p = 0.5.</p>
 <p>We can certainly expect that the proportion of each colour might change between successive generations. For example, in one generation, two of the blues might not reproduce while the other three give one offspring each, while one of the reds may have three offspring and the other four have one each.. That would leave three blues and seven reds in the next generation, so the proportion of blues would have shifted from p = 0.5 to p = 0.3.</p>
 <p>Note that in our model, any changes are happening purely due to chance. Chance determines whether an individual has none, one or multiple offspring.</p>
-<p>What we discover is that when we have a small population, there are random fluctuations in p from one generation to the next, but that there is ‘drift’ whereby, within a small number of generations, it becomes “fixed” at 0 or 1. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no marbles of the opposite colour from which anything different could arise. That colour has been ‘lost’ and can never be recovered in this population without external input.</p>
+<p>There are random fluctuations in p from one generation to the next. These fluctuations are greater for small populations than for large, so much so that a few successive fluctuations in the same direction, a ‘drift’, can “fix” p at 0 or 1. For small populations this typically happens within a small number of generations. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no longer any marbles of the opposite colour from which anything different could arise. That colour has been ‘lost’ and can never be recovered in this population without external input. Diversity has been reduced.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-marbles" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-marbles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="genetic-drift_files/figure-html/fig-marbles-1.png" class="img-fluid figure-img" width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-marbles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.1: The changes in p over succesive generations of red and blue marbles, where p, the proportion of all the marbles that are blue, starts at 0.5. In each generaion, chance decides whether a marble has no offspring, one or several, but each offspring is always the same colour as its parent marble. That element of chance causes the proprotion of blue to red marbles to fluctuate, and, fairly soon, to arrive at either 0 or 1 where it must remain for ever afterward since the population at that point is either wholly red or whooly blue, and so all future offspring must also have that colour.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
 </section>
-<section id="binomial-version" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="binomial-version"><span class="header-section-number">6.2</span> Binomial version</h2>
+<section id="diploid-population" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="diploid-population"><span class="header-section-number">6.2</span> Diploid population</h2>
+<p>Suppose we have a population of N individuals, each carrying two copies of a gene at a specific locus on a chromosome. The gene has two alleles A and B. We will denote the frequency of allele A as p and that of allele B as q. By this definition, we know that p + q = 1.</p>
+<p>In a simple model, let us suppose that the population size stays the same from one generation to the next, and that each successive generation is constructed from the present one by</p>
 <p>Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -235,7 +250,7 @@ Genetic drift simulation
 <img src="genetic-drift_files/figure-html/fig-gd-5pops-1.png" class="img-fluid figure-img" width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gd-5pops-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6.1: The change in the frequency p of an allele A that is one of a pair A or B at a specific locus of a gene, from one generation to the next. The initial value is p = 0.5. The changes are shown across generations for five populations each of size N = 100. Any changes are due to chance alone. Note that some of the populations drift towards p = 1 and some to p = 0. If they drift to p = 1 then individuals must be homozygous AA in all subsequent generations, and allele B has disappeared. Conversely, if the drift is to to p = 0 then it is allele B that has been fixed and allele A has disappeared, for ever. In this way, over a few tens of generations, in this case, allelic diversity has been reduced.
+Figure&nbsp;6.2: The change in the frequency p of an allele A that is one of a pair A or B at a specific locus of a gene, from one generation to the next. The initial value is p = 0.5. The changes are shown across generations for five populations each of size N = 100. Any changes are due to chance alone. Note that some of the populations drift towards p = 1 and some to p = 0. If they drift to p = 1 then individuals must be homozygous AA in all subsequent generations, and allele B has disappeared. Conversely, if the drift is to to p = 0 then it is allele B that has been fixed and allele A has disappeared, for ever. In this way, over a few tens of generations, in this case, allelic diversity has been reduced.
 </figcaption>
 </figure>
 </div>
@@ -250,28 +265,14 @@ Figure&nbsp;6.1: The change in the frequency p of an allele A that is one of a p
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="genetic-drift_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="genetic-drift_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="diploid-population" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="diploid-population"><span class="header-section-number">6.4</span> Diploid population</h2>
-<p>Suppose we have a population of N individuals, each carrying two copies of a gene at a specific locus on a chromosome. The gene has two alleles A and B. We will denote the frequency of allele A as p and that of allele B as q. By this definition, we know that p + q = 1.</p>
-<p>In a simple model, let us suppose that the population size stays the same from one generation to the next, and that each successive generation is constructed from the present one by</p>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="genetic-drift_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="genetic-drift-only-applies-to-small-populations." class="level2" data-number="6.5">
-<h2 data-number="6.5" class="anchored" data-anchor-id="genetic-drift-only-applies-to-small-populations."><span class="header-section-number">6.5</span> Genetic Drift only applies to small populations.</h2>
+<section id="genetic-drift-only-applies-to-small-populations." class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="genetic-drift-only-applies-to-small-populations."><span class="header-section-number">6.4</span> Genetic Drift only applies to small populations.</h2>
 <p>The fluctuations due to random events means that in small populations, one allele of a gene can completely disappear from a population within a few generations. The larger the population, the slower this process until, for large populations it becomes insignificant as a mechanism of evolution compared to evolution by natural selection.</p>
 
 
