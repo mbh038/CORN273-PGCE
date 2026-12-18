@@ -30,7 +30,7 @@ We can certainly expect that the proportion of each colour might change between 
 
 Note that in our model, any changes are happening purely due to chance. Chance determines whether an individual has none, one or multiple offspring.
 
-There are random fluctuations in p from one generation to the next. These fluctuations are greater for small populations than for large, so much so that a few successive fluctuations in the same direction, a 'drift', can "fix" p at 0 or 1. For small populations this typically happens within a small number of generations. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no longer any marbles of the opposite colour from which anything different could arise. That colour has been 'lost' and can never be recovered in this population without external input. Diversity has been reduced.
+There are random fluctuations in p from one generation to the next. These fluctuations are greater for small populations than for large, so much so that a few successive fluctuations in the same direction, a 'drift', can "fix" p at 0 or 1. For small populations this typically happens within a small number of generations. The term fixed is apt because at that point all the marbles are the same colour - either red (p = 0) or blue (p = 1) and so individuals in succeeding generations must all be that colour for ever more. There are no longer any marbles of the opposite colour from which anything different could arise. That colour has been 'lost' and can never be recovered in this population without external input. Hence, diversity has been reduced.
 
 
 ```{r}
@@ -68,13 +68,6 @@ population |>
 ```
 
 
-## Diploid population
-
-Suppose we have a population of N individuals, each carrying two copies of a gene at a specific locus on a chromosome. The gene has two alleles A and B. We will denote the frequency of allele A as p and that of allele B as q. By this definition, we know that p + q = 1. 
-
-In a simple model, let us suppose that the population size stays the same from one generation to the next, and that each successive generation is constructed from the present one by 
-
-Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.
 
 ```{r}
 #| label: fig-gd-5pops
@@ -133,21 +126,18 @@ What we are seeing here is evolution - the change in allele frequencies from one
 Thus, genetic drift can lead to loss of allelic diversity. Once fixation has occurred for a particular gene, all individuals in the population will be homozygous in the allele that remains.
 
 
+## Diploid population
 
+Suppose we have a population of N individuals, each carrying two copies of a gene at a specific locus on a chromosome. The gene has two alleles A and B. We will denote the frequency of allele A as p and that of allele B as q. By this definition, we know that p + q = 1. 
 
+In a simple model, let us suppose that the population size stays the same from one generation to the next, and that each successive generation is constructed from the present one by 
 
-
-
-
-
-
-
-
-
-
+Consider 5 populations, each of size N, each with two alleles of a gene at a given locus.
 
 
 ```{r}
+# Diploid example. Start with p =0.5 biallelic population wuth some AA, AB and AB
+# Random mating. Mendelian inheritance. Constant population size.
 
 N <- 10
 
